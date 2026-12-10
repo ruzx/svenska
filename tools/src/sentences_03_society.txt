@@ -1,0 +1,91 @@
+# topic: authorities
+Jag måste ringa Försäkringskassan. | I have to call the Social Insurance Agency. | Мне нужно позвонить в Försäkringskassan.
+Det är lång kö i telefon. | There is a long queue on the phone. | По телефону длинная очередь.
+Du kan också logga in på deras webbplats. | You can also log in on their website. | Можно также зайти на их сайт.
+Logga in med bank-id. | Log in with BankID. | Войдите через BankID.
+Jag har ansökt om föräldrapenning. | I have applied for parental benefit. | Я подала заявление на родительское пособие.
+Ansökan har kommit in. | The application has been received. | Заявление получено.
+Ditt ärende handläggs just nu. | Your case is being processed right now. | Ваше дело сейчас рассматривается.
+Handläggningstiden är ungefär fyra veckor. | The processing time is about four weeks. | Срок рассмотрения — около четырёх недель.
+Du får ett beslut via brev. | You will get a decision by letter. | Решение придёт вам письмом.
+Beslutet kan överklagas. | The decision can be appealed. | Решение можно обжаловать.
+Jag förstår inte brevet från Skatteverket. | I don't understand the letter from the Tax Agency. | Я не понимаю письмо из налоговой.
+Kan du hjälpa mig att läsa det? | Can you help me read it? | Можешь помочь мне его прочитать?
+Det står att du ska betala tillbaka 2000 kronor. | It says that you have to pay back 2,000 kronor. | Тут написано, что ты должна вернуть 2000 крон.
+Deklarationen ska vara inne senast den andra maj. | The tax return must be in by the second of May. | Декларацию нужно подать не позднее второго мая.
+De flesta deklarerar via appen. | Most people file their tax return via the app. | Большинство подаёт декларацию через приложение.
+Om du har frågor kan du ringa till kundtjänst. | If you have questions you can call customer service. | Если есть вопросы, можно позвонить в службу поддержки.
+Vad är ditt personnummer? | What is your personal identity number? | Какой у вас персональный номер?
+Jag har bytt adress. | I've changed address. | Я сменила адрес.
+Flyttanmälan görs hos Skatteverket. | Change of address is reported to the Tax Agency. | О переезде сообщают в налоговую.
+Man ska anmäla flytten inom en vecka. | You should report the move within a week. | О переезде нужно сообщить в течение недели.
+Mitt barn är sjukt, så jag måste vabba. | My child is ill, so I have to stay home with him. | Мой ребёнок заболел, поэтому мне придётся сидеть с ним дома.
+Vab anmäls till Försäkringskassan och till arbetsgivaren. | Care of a sick child is reported to the agency and to the employer. | Об уходе за больным ребёнком сообщают в Försäkringskassan и работодателю.
+Från dag åtta behöver du ett läkarintyg. | From day eight you need a doctor's certificate. | С восьмого дня нужна справка от врача.
+Den första sjukdagen får man ett karensavdrag. | On the first day of illness you get a qualifying deduction. | За первый день болезни делается вычет.
+Sjuklönen betalas av arbetsgivaren de första fjorton dagarna. | Sick pay is paid by the employer for the first fourteen days. | Первые четырнадцать дней больничные платит работодатель.
+Därefter kan man ansöka om sjukpenning. | After that you can apply for sickness benefit. | После этого можно подать заявление на пособие по болезни.
+Barnbidraget betalas ut den tjugonde varje månad. | Child allowance is paid out on the twentieth of every month. | Детское пособие выплачивается двадцатого числа каждого месяца.
+Jag har varit inskriven på Arbetsförmedlingen i tre månader. | I have been registered with the Employment Service for three months. | Я три месяца состою на учёте в службе занятости.
+Min handläggare har gett mig några tips. | My case officer has given me some tips. | Мой куратор дал мне несколько советов.
+Jag ska gå en kurs i svenska för yrkesverksamma. | I'm going to take a Swedish course for professionals. | Я пойду на курс шведского для специалистов.
+Man måste rapportera sina aktiviteter varje månad. | You have to report your activities every month. | Каждый месяц нужно отчитываться о своих действиях.
+Jag har fått ett brev från kommunen. | I've received a letter from the municipality. | Я получила письмо из коммуны.
+Brevet handlar om förskoleplats. | The letter is about a preschool place. | Письмо о месте в детском саду.
+Ni har fått en plats på förskolan Solen. | You have been given a place at Solen preschool. | Вам выделено место в детском саду «Солнышко».
+Svara senast om två veckor. | Reply within two weeks at the latest. | Ответьте не позднее чем через две недели.
+Avgiften beror på hushållets inkomst. | The fee depends on the household income. | Плата зависит от дохода семьи.
+Blanketten finns på kommunens webbplats. | The form is on the municipality's website. | Бланк есть на сайте коммуны.
+Fyll i blanketten med svart penna. | Fill in the form with a black pen. | Заполните бланк чёрной ручкой.
+Glöm inte att skriva under. | Don't forget to sign. | Не забудьте подписать.
+Du behöver ta med en giltig legitimation. | You need to bring valid ID. | Нужно взять с собой действительное удостоверение личности.
+Passet måste förnyas vart femte år. | The passport has to be renewed every five years. | Паспорт нужно обновлять каждые пять лет.
+Ansökan om pass görs hos polisen. | Applications for passports are made at the police. | Заявление на паспорт подаётся в полицию.
+Man måste boka tid i förväg. | You have to book an appointment in advance. | Нужно записаться заранее.
+Det tog tre veckor innan jag fick svar. | It took three weeks before I got an answer. | Прошло три недели, прежде чем я получила ответ.
+Jag har väntat på beslutet i två månader. | I've been waiting for the decision for two months. | Я жду решения уже два месяца.
+Det är frustrerande att det tar så lång tid. | It is frustrating that it takes so long. | Досадно, что это занимает так много времени.
+# topic: home
+Vi bor i en trea i Vallentuna. | We live in a three-room flat in Vallentuna. | Мы живём в трёхкомнатной квартире в Валлентуне.
+Lägenheten ligger på tredje våningen. | The flat is on the third floor. | Квартира на третьем этаже.
+Huset har ingen hiss. | The building has no lift. | В доме нет лифта.
+Hyran är 9000 kronor i månaden. | The rent is 9,000 kronor a month. | Квартплата — 9000 крон в месяц.
+Hyran ska betalas senast den sista varje månad. | The rent must be paid by the last day of each month. | Квартплату нужно внести не позднее последнего дня месяца.
+Vi har stått i bostadskö i sju år. | We have been in the housing queue for seven years. | Мы стоим в очереди на жильё семь лет.
+Det är svårt att få ett förstahandskontrakt i Stockholm. | It's hard to get a first-hand lease in Stockholm. | В Стокгольме трудно получить прямой договор аренды.
+Vi hyr i andra hand just nu. | We're subletting at the moment. | Сейчас мы снимаем в субаренду.
+Kontraktet gäller till och med augusti. | The contract is valid until the end of August. | Договор действует до конца августа включительно.
+Kranen i köket läcker. | The tap in the kitchen is leaking. | Кран на кухне течёт.
+Jag har gjort en felanmälan till hyresvärden. | I've reported the fault to the landlord. | Я сообщила о неисправности арендодателю.
+En reparatör kommer på tisdag. | A repairman is coming on Tuesday. | Мастер придёт во вторник.
+Elementet i sovrummet är kallt. | The radiator in the bedroom is cold. | Батарея в спальне холодная.
+Det är kallt i lägenheten på vintern. | It's cold in the flat in winter. | Зимой в квартире холодно.
+Tvättstugan bokas på listan vid dörren. | The laundry room is booked on the list by the door. | Прачечную бронируют по списку у двери.
+Någon har tagit min tvättid! | Someone has taken my laundry slot! | Кто-то занял моё время в прачечной!
+Glöm inte att städa efter dig i tvättstugan. | Don't forget to clean up after yourself in the laundry room. | Не забудьте убрать за собой в прачечной.
+Grannen spelar hög musik varje kväll. | The neighbour plays loud music every evening. | Сосед каждый вечер громко слушает музыку.
+Efter klockan tio ska det vara tyst i huset. | After ten o'clock it should be quiet in the building. | После десяти в доме должно быть тихо.
+Jag skrev en lapp till grannen. | I wrote a note to the neighbour. | Я написала соседу записку.
+Det är bättre att prata direkt med grannen. | It's better to talk directly to the neighbour. | Лучше поговорить с соседом напрямую.
+Soporna ska sorteras. | The rubbish must be sorted. | Мусор нужно сортировать.
+Papper, plast och glas slängs i olika kärl. | Paper, plastic and glass are thrown into different bins. | Бумагу, пластик и стекло выбрасывают в разные контейнеры.
+Matavfall läggs i den bruna påsen. | Food waste is put in the brown bag. | Пищевые отходы кладут в коричневый пакет.
+Soprummet ligger på gården. | The rubbish room is in the courtyard. | Мусорная комната во дворе.
+Vi ska renovera badrummet nästa år. | We are going to renovate the bathroom next year. | В следующем году будем ремонтировать ванную.
+Vi har köpt en ny soffa till vardagsrummet. | We've bought a new sofa for the living room. | Мы купили новый диван в гостиную.
+Den gamla soffan gav vi bort. | The old sofa we gave away. | Старый диван мы отдали.
+Den nya soffan är mycket bekvämare. | The new sofa is much more comfortable. | Новый диван гораздо удобнее.
+Vi vill flytta till ett större hus. | We want to move to a bigger house. | Мы хотим переехать в дом побольше.
+Ett hus på landet vore drömmen. | A house in the countryside would be the dream. | Дом за городом — вот мечта.
+Det är dyrt att bo i Stockholm. | It's expensive to live in Stockholm. | Жить в Стокгольме дорого.
+Här är det lugnare än i stan. | It's calmer here than in town. | Здесь спокойнее, чем в городе.
+Vi har nära till naturen. | We are close to nature. | У нас рядом природа.
+Tåget till stan går var femtonde minut. | The train to town leaves every fifteen minutes. | Поезд в город ходит каждые пятнадцать минут.
+Jag har tappat min nyckel. | I've lost my key. | Я потеряла ключ.
+Låssmeden kostar flera tusen kronor. | The locksmith costs several thousand kronor. | Слесарь стоит несколько тысяч крон.
+Försäkringen täcker inte allt. | The insurance doesn't cover everything. | Страховка покрывает не всё.
+Har ni hemförsäkring? | Do you have home insurance? | У вас есть страховка жилья?
+Alla som hyr borde ha en hemförsäkring. | Everyone who rents should have home insurance. | Всем, кто снимает жильё, стоит иметь страховку.
+Elräkningen var högre än vanligt. | The electricity bill was higher than usual. | Счёт за электричество был выше обычного.
+Vi försöker spara på elen. | We are trying to save on electricity. | Мы стараемся экономить электричество.
+Släck lampan när du går ut. | Turn off the lamp when you go out. | Выключай свет, когда выходишь.

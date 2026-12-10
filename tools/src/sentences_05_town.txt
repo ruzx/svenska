@@ -1,0 +1,96 @@
+# topic: town
+Var ligger närmaste busshållplats? | Where is the nearest bus stop? | Где ближайшая автобусная остановка?
+Den ligger runt hörnet. | It's round the corner. | Она за углом.
+Gå rakt fram och sedan till vänster. | Go straight ahead and then left. | Идите прямо, а потом налево.
+Hur kommer jag till stationen? | How do I get to the station? | Как мне добраться до вокзала?
+Det tar ungefär tio minuter att gå. | It takes about ten minutes to walk. | Пешком примерно десять минут.
+Bussen var försenad på grund av snön. | The bus was delayed because of the snow. | Автобус опоздал из-за снега.
+Tåget är inställt idag. | The train is cancelled today. | Поезд сегодня отменён.
+Det går ersättningsbussar istället. | Replacement buses are running instead. | Вместо него ходят автобусы.
+Jag missade tåget med en minut. | I missed the train by a minute. | Я опоздала на поезд на одну минуту.
+Nästa tåg går om tjugo minuter. | The next train leaves in twenty minutes. | Следующий поезд через двадцать минут.
+Var köper man biljetter? | Where do you buy tickets? | Где покупают билеты?
+Man köper biljetter i appen. | You buy tickets in the app. | Билеты покупают в приложении.
+Ett månadskort kostar nästan tusen kronor. | A monthly pass costs almost a thousand kronor. | Месячный проездной стоит почти тысячу крон.
+Jag åker tunnelbana till jobbet. | I take the underground to work. | Я езжу на работу на метро.
+På sommaren cyklar jag istället. | In summer I cycle instead. | Летом я езжу на велосипеде.
+Min cykel blev stulen förra veckan. | My bike was stolen last week. | На прошлой неделе у меня украли велосипед.
+Har du anmält det till polisen? | Have you reported it to the police? | Ты заявила в полицию?
+Det är mycket trafik på morgonen. | There is a lot of traffic in the morning. | Утром много машин.
+Jag har inget körkort. | I don't have a driving licence. | У меня нет водительских прав.
+Det är dyrt att ta körkort i Sverige. | It's expensive to get a driving licence in Sweden. | Получить права в Швеции дорого.
+Vi parkerade bilen utanför affären. | We parked the car outside the shop. | Мы припарковали машину у магазина.
+Parkeringen kostar tjugo kronor i timmen. | Parking costs twenty kronor an hour. | Парковка стоит двадцать крон в час.
+Affären stänger klockan nio. | The shop closes at nine. | Магазин закрывается в девять.
+På söndagar är det öppet till sex. | On Sundays it's open until six. | По воскресеньям открыто до шести.
+Har ni de här skorna i storlek trettioåtta? | Do you have these shoes in size thirty-eight? | У вас есть эти туфли тридцать восьмого размера?
+Tyvärr är de slut. | Unfortunately they are sold out. | К сожалению, они закончились.
+Vi får in fler på torsdag. | We're getting more in on Thursday. | В четверг будет новое поступление.
+Får jag prova den här jackan? | May I try on this jacket? | Можно примерить эту куртку?
+Provrummen finns där borta. | The fitting rooms are over there. | Примерочные вон там.
+Jackan är för liten. Har ni en större? | The jacket is too small. Do you have a bigger one? | Куртка мала. У вас есть побольше?
+Den blå jackan är billigare än den svarta. | The blue jacket is cheaper than the black one. | Синяя куртка дешевле чёрной.
+Jag tar den blå. | I'll take the blue one. | Я возьму синюю.
+Vill du ha kvittot? | Do you want the receipt? | Вам нужен чек?
+Kan jag betala med kort? | Can I pay by card? | Можно расплатиться картой?
+Många ställen tar inte kontanter längre. | Many places don't take cash any more. | Многие места больше не принимают наличные.
+Jag swishar dig pengarna ikväll. | I'll Swish you the money tonight. | Я переведу тебе деньги через Swish вечером.
+Jag vill lämna tillbaka den här tröjan. | I want to return this jumper. | Я хочу вернуть этот свитер.
+Har du kvar kvittot? | Do you still have the receipt? | У тебя сохранился чек?
+Man har trettio dagars öppet köp. | You have thirty days' open purchase. | Можно вернуть товар в течение тридцати дней.
+Mjölken är slut, kan du köpa mer? | We're out of milk, can you buy more? | Молоко закончилось, можешь купить ещё?
+Jag handlar mat på vägen hem. | I'll buy food on the way home. | Я куплю еду по дороге домой.
+Det är rea på allt i butiken. | Everything in the shop is on sale. | В магазине распродажа на всё.
+Priserna har gått upp mycket i år. | Prices have gone up a lot this year. | В этом году цены сильно выросли.
+Maten är dyrare än förra året. | Food is more expensive than last year. | Еда дороже, чем в прошлом году.
+Vi försöker handla billigare. | We try to shop more cheaply. | Мы стараемся покупать дешевле.
+Systembolaget är stängt på söndagar. | Systembolaget is closed on Sundays. | Systembolaget по воскресеньям закрыт.
+Man måste vara tjugo år för att handla där. | You have to be twenty to shop there. | Чтобы там покупать, нужно быть старше двадцати.
+Kan jag få se legitimation? | May I see some ID? | Можно ваше удостоверение?
+Jag skulle vilja ha en kanelbulle och en kaffe. | I'd like a cinnamon bun and a coffee. | Мне, пожалуйста, булочку с корицей и кофе.
+Ska det vara något mer? | Anything else? | Что-нибудь ещё?
+Nej tack, det var allt. | No thanks, that's all. | Нет, спасибо, это всё.
+Äter du här eller tar du med? | Are you eating here or taking away? | Здесь или с собой?
+Vi har bokat bord för fyra personer. | We've booked a table for four. | Мы забронировали столик на четверых.
+Kan vi få menyn? | Can we have the menu? | Можно меню?
+Vad rekommenderar du? | What do you recommend? | Что вы порекомендуете?
+Dagens lunch är kycklinggryta. | Today's lunch is chicken stew. | Обед дня — тушёная курица.
+Ingår sallad och kaffe? | Are salad and coffee included? | Салат и кофе входят?
+Kan vi få notan, tack? | Can we have the bill, please? | Можно счёт, пожалуйста?
+Det var mycket gott. | It was very good. | Было очень вкусно.
+Biblioteket ligger mitt i centrum. | The library is right in the centre. | Библиотека в самом центре.
+Där kan man låna böcker gratis. | There you can borrow books for free. | Там можно бесплатно брать книги.
+Jag måste lämna tillbaka böckerna senast på fredag. | I have to return the books by Friday. | Мне нужно вернуть книги не позже пятницы.
+Postpaketet hämtas hos ombudet. | The parcel is collected at the service point. | Посылку забирают в пункте выдачи.
+Jag fick ett sms om att paketet har kommit. | I got a text saying that the parcel has arrived. | Мне пришло смс, что посылка прибыла.
+Paketet måste hämtas inom en vecka. | The parcel must be collected within a week. | Посылку нужно забрать в течение недели.
+Ta med legitimation när du hämtar paketet. | Bring ID when you collect the parcel. | Возьмите удостоверение, когда пойдёте за посылкой.
+Jag har bokat tid hos frisören. | I've booked an appointment at the hairdresser's. | Я записалась к парикмахеру.
+Badhuset är öppet till nio på kvällen. | The swimming baths are open until nine in the evening. | Бассейн открыт до девяти вечера.
+Vi går ofta till parken på helgerna. | We often go to the park at weekends. | По выходным мы часто ходим в парк.
+I parken finns en stor lekplats. | In the park there is a big playground. | В парке есть большая детская площадка.
+Stan är full av turister på sommaren. | The town is full of tourists in summer. | Летом город полон туристов.
+Gamla stan är den äldsta delen av Stockholm. | The Old Town is the oldest part of Stockholm. | Старый город — самая старая часть Стокгольма.
+Stockholm är byggt på fjorton öar. | Stockholm is built on fourteen islands. | Стокгольм построен на четырнадцати островах.
+Det tar en timme med båt ut till skärgården. | It takes an hour by boat out to the archipelago. | До шхер час на лодке.
+Vi tog färjan till Åland. | We took the ferry to Åland. | Мы плыли на пароме на Аланды.
+Flyget var försenat i tre timmar. | The flight was delayed by three hours. | Рейс задержали на три часа.
+Väskan kom aldrig fram. | The bag never arrived. | Сумка так и не прибыла.
+Jag har gjort en anmälan till flygbolaget. | I've made a claim to the airline. | Я подала жалобу в авиакомпанию.
+Vi fick pengarna tillbaka efter två månader. | We got the money back after two months. | Через два месяца нам вернули деньги.
+Hotellet låg nära stranden. | The hotel was close to the beach. | Отель был недалеко от пляжа.
+Frukost ingick i priset. | Breakfast was included in the price. | Завтрак входил в стоимость.
+Rummet var mindre än på bilderna. | The room was smaller than in the pictures. | Номер был меньше, чем на фотографиях.
+Vi åkte tåg hela vägen till Kiruna. | We went by train all the way to Kiruna. | Мы ехали на поезде до самой Кируны.
+Där såg vi norrsken för första gången. | There we saw the northern lights for the first time. | Там мы впервые увидели северное сияние.
+Det var minus trettio grader. | It was minus thirty degrees. | Было минус тридцать.
+Jag har aldrig frusit så mycket. | I've never been so cold. | Я никогда так не мёрзла.
+Vi vandrade i fjällen i en vecka. | We hiked in the mountains for a week. | Мы неделю ходили в походы по горам.
+Enligt allemansrätten får man tälta en natt i naturen. | Under the right of public access you may camp for a night in nature. | По праву свободного доступа можно поставить палатку в природе на одну ночь.
+Man får plocka bär och svamp i skogen. | You may pick berries and mushrooms in the forest. | В лесу можно собирать ягоды и грибы.
+Man ska inte störa djuren. | You shouldn't disturb the animals. | Нельзя беспокоить животных.
+Ta med dig skräpet hem. | Take your litter home with you. | Забирайте мусор с собой.
+I augusti plockar vi blåbär. | In August we pick blueberries. | В августе мы собираем чернику.
+Vi grillade korv vid sjön. | We grilled sausages by the lake. | Мы жарили сосиски у озера.
+Det var så tyst och lugnt i skogen. | It was so quiet and calm in the forest. | В лесу было так тихо и спокойно.
+Det är förbjudet att göra upp eld när det är torrt. | It is forbidden to light fires when it is dry. | Разводить костёр в сухую погоду запрещено.

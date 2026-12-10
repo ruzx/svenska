@@ -1,0 +1,63 @@
+# Listening: minimal pairs and sound sorting
+# pair | kind | word A | word B | en A | en B | ru A | ru B
+pair | length | tak | tack | roof | thanks | крыша | спасибо
+pair | length | glas | glass | glass | ice cream | стекло, стакан | мороженое
+pair | length | vila | villa | rest | detached house | отдыхать | вилла, дом
+pair | length | mat | matt | food | dull, faint | еда | матовый, вялый
+pair | length | hat | hatt | hatred | hat | ненависть | шляпа
+pair | length | ful | full | ugly | full | некрасивый | полный
+pair | length | väg | vägg | road | wall | дорога | стена
+pair | length | tal | tall | speech; number | pine | речь; число | сосна
+pair | length | hal | hall | slippery | hall | скользкий | зал, прихожая
+pair | length | dam | damm | lady | dust; pond | дама | пыль; пруд
+pair | length | mät | mätt | measure! | full (after eating) | измеряй! | сытый
+pair | length | byta | bytta | change | tub | менять | кадка
+pair | vowel | vi | vy | we | view | мы | вид
+pair | vowel | sil | syl | strainer | awl | сито | шило
+pair | vowel | rita | ryta | draw | roar | рисовать | рычать
+pair | vowel | sur | syr | sour | sews | кислый | шьёт
+pair | vowel | hus | hys | house | harbour (verb) | дом | питай (чувство)
+pair | vowel | duk | dyk | cloth | dive! | скатерть | ныряй!
+pair | vowel | mos | mås | mash | gull | пюре | чайка
+pair | vowel | kol | kål | coal | cabbage | уголь | капуста
+pair | vowel | ros | rås | rose | yard (of a ship) | роза | рей
+pair | vowel | fyra | föra | four | lead, carry | четыре | вести
+# sort | kind | word | answer | en | ru
+sort | accent | bilen | 1 | the car | машина |
+sort | accent | handen | 1 | the hand | рука |
+sort | accent | solen | 1 | the sun | солнце |
+sort | accent | boken | 1 | the book | книга |
+sort | accent | hunden | 1 | the dog | собака |
+sort | accent | armen | 1 | the arm | рука |
+sort | accent | huset | 1 | the house | дом |
+sort | accent | böcker | 1 | books | книги |
+sort | accent | händer | 1 | hands | руки |
+sort | accent | fötter | 1 | feet | ноги |
+sort | accent | vatten | 1 | water | вода |
+sort | accent | flicka | 2 | girl | девочка |
+sort | accent | gata | 2 | street | улица |
+sort | accent | pojke | 2 | boy | мальчик |
+sort | accent | skola | 2 | school | школа |
+sort | accent | bilar | 2 | cars | машины |
+sort | accent | hundar | 2 | dogs | собаки |
+sort | accent | flickan | 2 | the girl | девочка |
+sort | accent | sjukhus | 2 | hospital | больница |
+sort | accent | lärare | 2 | teacher | учитель |
+sort | accent | kaka | 2 | cake | печенье |
+sort | accent | tomte | 2 | Santa, elf | гном, Дед Мороз |
+sort | sjtj | sjö | sj | lake | озеро |
+sort | sjtj | sju | sj | seven | семь |
+sort | sjtj | skjorta | sj | shirt | рубашка |
+sort | sjtj | stjärna | sj | star | звезда |
+sort | sjtj | sked | sj | spoon | ложка |
+sort | sjtj | skön | sj | comfortable, nice | приятный |
+sort | sjtj | människa | sj | human | человек |
+sort | sjtj | station | sj | station | станция |
+sort | sjtj | kjol | tj | skirt | юбка |
+sort | sjtj | tjugo | tj | twenty | двадцать |
+sort | sjtj | kär | tj | in love | влюблённый |
+sort | sjtj | kyrka | tj | church | церковь |
+sort | sjtj | kök | tj | kitchen | кухня |
+sort | sjtj | tjej | tj | girl | девушка |
+sort | sjtj | känna | tj | feel | чувствовать |
+sort | sjtj | kille | tj | guy | парень |

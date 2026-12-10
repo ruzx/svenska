@@ -1,0 +1,113 @@
+# chunk | level | English | Russian | example sv | example en | example ru
+# "sig" in a chunk matches any reflexive (mig, dig, sig, oss, er). "ngn"/"ngt" are placeholders, ignored when matching.
+ta hand om | A2 | take care of | заботиться о | Vem tar hand om barnen ikväll? | Who is taking care of the children tonight? | Кто сегодня вечером присматривает за детьми?
+hålla med | A2 | agree | соглашаться | Jag håller med dig helt. | I completely agree with you. | Я полностью с тобой согласен.
+det beror på | A2 | it depends (on) | это зависит от | Det beror på vädret. | It depends on the weather. | Это зависит от погоды.
+tycka om | A1 | like | нравиться, любить | Jag tycker om att laga mat. | I like cooking. | Я люблю готовить.
+komma ihåg | A2 | remember | помнить, вспомнить | Kommer du ihåg hans namn? | Do you remember his name? | Ты помнишь, как его зовут?
+känna igen | A2 | recognise | узнавать | Jag kände inte igen henne. | I didn't recognise her. | Я её не узнал.
+hälsa på | A2 | visit | навещать | Vi ska hälsa på mormor i helgen. | We're going to visit grandma at the weekend. | На выходных мы навестим бабушку.
+gå ut | A1 | go out | выходить, гулять | Ska vi gå ut och äta ikväll? | Shall we go out and eat tonight? | Пойдём сегодня поужинать куда-нибудь?
+komma fram | A2 | arrive | прибыть, добраться | När kommer tåget fram? | When does the train arrive? | Когда прибывает поезд?
+stiga upp | A1 | get up | вставать | Jag stiger upp klockan sex varje dag. | I get up at six every day. | Я встаю в шесть каждый день.
+lägga sig | A2 | go to bed; lie down | ложиться спать | Barnen lägger sig klockan åtta. | The children go to bed at eight. | Дети ложатся в восемь.
+sätta sig | A2 | sit down | садиться | Sätt dig, vi ska börja mötet. | Sit down, we're about to start the meeting. | Садись, мы начинаем совещание.
+känna sig | A2 | feel | чувствовать себя | Jag känner mig lite trött idag. | I feel a bit tired today. | Я сегодня чувствую себя немного усталой.
+lära sig | A1 | learn | учиться, выучить | Hon lär sig svenska på kvällarna. | She is learning Swedish in the evenings. | По вечерам она учит шведский.
+bestämma sig | B1 | make up one's mind | решиться | Vi har bestämt oss för att flytta. | We have decided to move. | Мы решили переехать.
+vänja sig | B1 | get used to | привыкнуть | Jag har vant mig vid mörkret på vintern. | I have got used to the darkness in winter. | Я привыкла к темноте зимой.
+skynda sig | A2 | hurry | торопиться | Skynda dig, bussen går snart! | Hurry up, the bus is leaving soon! | Поторопись, автобус скоро уходит!
+gifta sig | A2 | get married | пожениться | De gifte sig förra sommaren. | They got married last summer. | Они поженились прошлым летом.
+ta det lugnt | A2 | take it easy | не торопиться, расслабиться | Ta det lugnt, vi hinner. | Take it easy, we'll make it. | Не волнуйся, мы успеем.
+ha ont i | A1 | have a pain in | болеть (о части тела) | Jag har ont i huvudet. | I have a headache. | У меня болит голова.
+må bra | A1 | feel well | хорошо себя чувствовать | Mår du bra? | Are you feeling well? | Ты хорошо себя чувствуешь?
+ha lust | B1 | feel like | хотеть, иметь желание | Jag har ingen lust att städa idag. | I don't feel like cleaning today. | Мне сегодня совсем не хочется убираться.
+ha råd | B1 | afford | позволить себе (по деньгам) | Vi har inte råd med en ny bil. | We can't afford a new car. | Мы не можем позволить себе новую машину.
+ha tid | A2 | have time | иметь время | Har du tid en stund? | Do you have a moment? | У тебя есть минутка?
+ta tid | B1 | take time | занимать время | Det tar tid att lära sig ett språk. | It takes time to learn a language. | Чтобы выучить язык, нужно время.
+ta med | A2 | bring | взять с собой | Glöm inte att ta med paraply. | Don't forget to bring an umbrella. | Не забудь взять зонт.
+ta av | B1 | take off | снимать | Ta av dig skorna i hallen. | Take your shoes off in the hall. | Сними обувь в прихожей.
+ta på | B1 | put on | надевать | Ta på dig jackan, det är kallt. | Put your jacket on, it's cold. | Надень куртку, холодно.
+ta emot | B1 | receive | принимать | Vi tar emot ansökningar till och med fredag. | We accept applications until Friday. | Мы принимаем заявки до пятницы включительно.
+ta reda på | B1 | find out | выяснить | Jag ska ta reda på vem som bestämmer. | I'll find out who decides. | Я выясню, кто принимает решение.
+ta upp | B1 | bring up, raise | поднять (вопрос) | Hon tog upp frågan på mötet. | She raised the question at the meeting. | Она подняла этот вопрос на совещании.
+ta ansvar | B1 | take responsibility | брать на себя ответственность | Alla måste ta ansvar för köket. | Everyone has to take responsibility for the kitchen. | Все должны отвечать за порядок на кухне.
+ta ledigt | B1 | take time off | взять выходной | Jag tar ledigt på fredag. | I'm taking Friday off. | Я беру отгул в пятницу.
+ta ställning | B2 | take a position | занять позицию | Partiet vill inte ta ställning i frågan. | The party doesn't want to take a position on the issue. | Партия не хочет занимать позицию по этому вопросу.
+göra ont | A2 | hurt | болеть | Det gör ont i ryggen när jag sitter länge. | My back hurts when I sit for a long time. | Спина болит, когда я долго сижу.
+göra sitt bästa | B1 | do one's best | сделать всё возможное | Jag gör mitt bästa varje dag. | I do my best every day. | Я каждый день делаю всё, что могу.
+göra slut | B1 | break up | расстаться | De gjorde slut efter tre år. | They broke up after three years. | Они расстались через три года.
+gå bra | A2 | go well | идти хорошо, получаться | Hur gick intervjun? Det gick bra! | How did the interview go? It went well! | Как прошло собеседование? Хорошо!
+gå över | B1 | pass, go away | пройти (о боли) | Förkylningen går över på en vecka. | The cold passes in a week. | Простуда проходит за неделю.
+gå med på | B2 | agree to | согласиться на | Chefen gick med på mitt förslag. | The boss agreed to my suggestion. | Начальник согласился на моё предложение.
+gå sönder | B1 | break | сломаться | Tvättmaskinen gick sönder igen. | The washing machine broke again. | Стиральная машина снова сломалась.
+komma överens | B1 | get along; agree | ладить; договориться | Vi kommer bra överens på jobbet. | We get on well at work. | Мы хорошо ладим на работе.
+komma på | B1 | think of, come up with | придумать, вспомнить | Jag kom på en bra idé. | I came up with a good idea. | Мне пришла в голову хорошая идея.
+komma tillbaka | A2 | come back | вернуться | När kommer du tillbaka från semestern? | When are you coming back from your holiday? | Когда ты вернёшься из отпуска?
+hålla på | B1 | be busy doing | заниматься (в процессе) | Jag håller på att laga middag. | I'm in the middle of making dinner. | Я как раз готовлю ужин.
+hålla koll på | B1 | keep track of | следить за | Det är svårt att hålla koll på alla möten. | It's hard to keep track of all the meetings. | Трудно уследить за всеми встречами.
+hålla sig | B2 | keep, stay | держаться | Försök att hålla dig frisk i vinter. | Try to stay healthy this winter. | Постарайся не болеть этой зимой.
+se ut | A2 | look (appearance) | выглядеть | Du ser glad ut idag. | You look happy today. | Ты сегодня выглядишь радостной.
+se fram emot | B1 | look forward to | ждать с нетерпением | Jag ser fram emot semestern. | I'm looking forward to the holiday. | Я жду не дождусь отпуска.
+se till | B1 | make sure | проследить, позаботиться | Se till att dörren är låst. | Make sure the door is locked. | Проследи, чтобы дверь была заперта.
+tänka på | A2 | think about | думать о | Jag tänker ofta på min familj. | I often think about my family. | Я часто думаю о своей семье.
+tänka sig | B2 | imagine, consider | представить себе | Kan du tänka dig att jobba deltid? | Could you consider working part-time? | Ты бы согласилась работать неполный день?
+tycka till | B2 | give one's opinion | высказать мнение | Alla får tycka till om förslaget. | Everyone may give their opinion on the proposal. | Каждый может высказаться о предложении.
+bry sig om | B1 | care about | беспокоиться о, заботиться | Han bryr sig inte om vad andra tycker. | He doesn't care what others think. | Ему всё равно, что думают другие.
+vara rädd för | A2 | be afraid of | бояться | Hon är rädd för hundar. | She is afraid of dogs. | Она боится собак.
+vara intresserad av | B1 | be interested in | интересоваться | Jag är intresserad av historia. | I'm interested in history. | Я интересуюсь историей.
+vara van vid | B1 | be used to | привыкнуть к | Jag är inte van vid kylan än. | I'm not used to the cold yet. | Я ещё не привыкла к холоду.
+vara med | B1 | take part, be there | участвовать | Vill du vara med i vår förening? | Do you want to join our club? | Хочешь вступить в наш клуб?
+vara förkyld | A2 | have a cold | быть простуженным | Jag är förkyld och stannar hemma. | I have a cold and am staying at home. | Я простужен и остаюсь дома.
+vara sjukskriven | B1 | be on sick leave | быть на больничном | Han är sjukskriven i två veckor. | He is on sick leave for two weeks. | Он на больничном две недели.
+stå ut med | B2 | put up with | терпеть | Jag står inte ut med ljudet längre. | I can't stand the noise any more. | Я больше не могу терпеть этот шум.
+stå i kö | B1 | queue | стоять в очереди | Vi stod i kö i en timme. | We queued for an hour. | Мы простояли в очереди час.
+lägga märke till | B2 | notice | заметить | Ingen lade märke till felet. | Nobody noticed the mistake. | Никто не заметил ошибку.
+få tag på | B1 | get hold of | достать, связаться | Jag får inte tag på läkaren. | I can't get hold of the doctor. | Я не могу дозвониться до врача.
+få reda på | B1 | find out | узнать | Hur fick du reda på det? | How did you find out? | Как ты это узнала?
+få syn på | B2 | catch sight of | заметить, увидеть | Jag fick syn på henne i kön. | I caught sight of her in the queue. | Я заметил её в очереди.
+fylla i | B1 | fill in | заполнить | Fyll i blanketten och skicka den till oss. | Fill in the form and send it to us. | Заполните бланк и отправьте его нам.
+skriva under | B1 | sign | подписать | Du måste skriva under kontraktet. | You have to sign the contract. | Вы должны подписать договор.
+skicka in | B1 | send in, submit | отправить, подать | Skicka in läkarintyget senast på måndag. | Send in the doctor's certificate by Monday. | Отправьте медицинскую справку не позднее понедельника.
+höra av sig | B1 | get in touch | связаться, дать о себе знать | Hör av dig om du har frågor. | Get in touch if you have questions. | Свяжись со мной, если будут вопросы.
+ringa tillbaka | A2 | call back | перезвонить | Kan du ringa tillbaka om en timme? | Can you call back in an hour? | Можешь перезвонить через час?
+logga in | A2 | log in | войти (в систему) | Logga in med bank-id. | Log in with BankID. | Войдите через BankID.
+handla om | B1 | be about | быть о, касаться | Vad handlar boken om? | What is the book about? | О чём эта книга?
+klara sig | B1 | manage, get by | справиться, обойтись | Klarar du dig utan bil? | Can you manage without a car? | Ты справишься без машины?
+klara av | B1 | cope with | справиться с | Hon klarade av provet. | She managed the test. | Она справилась с экзаменом.
+passa på | B1 | take the opportunity | воспользоваться случаем | Passa på att vila i helgen. | Take the opportunity to rest at the weekend. | Воспользуйся выходными, чтобы отдохнуть.
+hinna med | B1 | have time for | успеть | Jag hann inte med bussen. | I didn't make the bus. | Я не успел на автобус.
+råka ut för | B2 | experience (something bad) | попасть (в беду) | Han råkade ut för en olycka. | He had an accident. | Он попал в аварию.
+leta efter | A2 | look for | искать | Jag letar efter mina nycklar. | I'm looking for my keys. | Я ищу свои ключи.
+vänta på | A2 | wait for | ждать | Vi väntar på bussen. | We're waiting for the bus. | Мы ждём автобус.
+lyssna på | A1 | listen to | слушать | Jag lyssnar på radio i bilen. | I listen to the radio in the car. | Я слушаю радио в машине.
+titta på | A1 | look at, watch | смотреть на | Vi tittade på en film igår. | We watched a film yesterday. | Вчера мы посмотрели фильм.
+tro på | B1 | believe in | верить в | Jag tror på dig. | I believe in you. | Я в тебя верю.
+skratta åt | B1 | laugh at | смеяться над | Alla skrattade åt skämtet. | Everyone laughed at the joke. | Все смеялись над шуткой.
+bero på | B1 | depend on; be due to | зависеть от; быть из-за | Förseningen beror på snön. | The delay is due to the snow. | Задержка из-за снега.
+gälla för | B2 | apply to | касаться, распространяться на | Reglerna gäller för alla. | The rules apply to everyone. | Правила распространяются на всех.
+sätta igång | B1 | get started | начать | Nu sätter vi igång! | Let's get started! | Ну, начинаем!
+stänga av | B1 | switch off | выключить | Stäng av mobilen under mötet. | Switch off your phone during the meeting. | Выключите телефон на время совещания.
+sätta på | B1 | switch on | включить | Kan du sätta på kaffet? | Can you put the coffee on? | Можешь поставить кофе?
+plocka upp | B1 | pick up | поднять, подобрать | Plocka upp skräpet efter dig. | Pick up your litter. | Убери за собой мусор.
+slänga bort | B1 | throw away | выбросить | Slänga bort mat känns fel. | Throwing away food feels wrong. | Выбрасывать еду кажется неправильным.
+vid behov | B2 | if needed | при необходимости | Ta en tablett vid behov. | Take a tablet if needed. | Принимайте одну таблетку при необходимости.
+i förväg | B1 | in advance | заранее | Boka tid i förväg. | Book an appointment in advance. | Запишитесь заранее.
+i tid | A2 | on time | вовремя | Bussen kom inte i tid. | The bus didn't come on time. | Автобус пришёл не вовремя.
+för det mesta | B1 | mostly | в основном | För det mesta cyklar jag till jobbet. | I mostly cycle to work. | В основном я езжу на работу на велосипеде.
+på sätt och vis | B2 | in a way | в каком-то смысле | På sätt och vis har du rätt. | In a way you're right. | В каком-то смысле ты прав.
+å ena sidan | B2 | on the one hand | с одной стороны | Å ena sidan är det dyrt, å andra sidan är det bra. | On the one hand it's expensive, on the other it's good. | С одной стороны, это дорого, с другой — хорошо.
+å andra sidan | B2 | on the other hand | с другой стороны | Å andra sidan sparar vi tid. | On the other hand we save time. | С другой стороны, мы экономим время.
+i och med att | C1 | since, given that | в связи с тем что | I och med att det snöar blir det förseningar. | Since it's snowing there will be delays. | В связи с тем, что идёт снег, будут задержки.
+med tanke på | B2 | considering | учитывая | Med tanke på vädret stannar vi hemma. | Considering the weather, we're staying at home. | Учитывая погоду, мы останемся дома.
+när det gäller | B2 | when it comes to | что касается | När det gäller lönen kan vi diskutera. | When it comes to the salary, we can discuss. | Что касается зарплаты, мы можем обсудить.
+ha rätt | A2 | be right | быть правым | Du har rätt, det var mitt fel. | You're right, it was my fault. | Ты прав, это была моя ошибка.
+ha fel | A2 | be wrong | ошибаться | Jag hade fel om tiden. | I was wrong about the time. | Я ошиблась насчёт времени.
+ha koll på | B1 | have an overview of | быть в курсе | Hon har koll på allt. | She's on top of everything. | Она в курсе всего.
+ha svårt för | B1 | find it hard | с трудом даваться | Jag har svårt för att förstå dialekter. | I find it hard to understand dialects. | Мне трудно понимать диалекты.
+ha nytta av | B2 | benefit from | иметь пользу от | Du har nytta av svenskan på jobbet. | Swedish will be useful to you at work. | Шведский пригодится тебе на работе.
+ge upp | B1 | give up | сдаться | Ge inte upp, det blir lättare! | Don't give up, it gets easier! | Не сдавайся, станет легче!
+ge sig av | B2 | set off | отправиться | Vi gav oss av tidigt på morgonen. | We set off early in the morning. | Мы отправились рано утром.
+dra igång | B2 | get going, start | запустить, начать | Projektet drar igång i januari. | The project starts in January. | Проект стартует в январе.
+dra ner på | B2 | cut down on | сокращать | Vi måste dra ner på kostnaderna. | We have to cut down on costs. | Нам надо сократить расходы.
+lägga fram | B2 | present | представить | Regeringen lade fram ett nytt förslag. | The government presented a new proposal. | Правительство представило новое предложение.

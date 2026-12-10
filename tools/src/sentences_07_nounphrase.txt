@@ -1,0 +1,142 @@
+# topic: everyday
+# focus: noun phrase — en/ett, definite forms, adjective agreement, possessives, comparison
+Vi har en stor lägenhet. | We have a big flat. | У нас большая квартира.
+De har ett stort hus. | They have a big house. | У них большой дом.
+Barnen har stora rum. | The children have big rooms. | У детей большие комнаты.
+Den stora lägenheten ligger vid sjön. | The big flat is by the lake. | Большая квартира находится у озера.
+Det stora huset är till salu. | The big house is for sale. | Большой дом продаётся.
+De stora rummen är svåra att värma. | The big rooms are hard to heat. | Большие комнаты трудно отапливать.
+Jag köpte en ny jacka. | I bought a new jacket. | Я купила новую куртку.
+Hon köpte ett nytt par skor. | She bought a new pair of shoes. | Она купила новую пару обуви.
+Han behöver nya glasögon. | He needs new glasses. | Ему нужны новые очки.
+Den nya jackan är varm. | The new jacket is warm. | Новая куртка тёплая.
+Det nya jobbet är spännande. | The new job is exciting. | Новая работа интересная.
+De nya kollegorna är trevliga. | The new colleagues are nice. | Новые коллеги приятные.
+Vi har en liten trädgård. | We have a small garden. | У нас маленький сад.
+De bor i ett litet hus. | They live in a small house. | Они живут в маленьком доме.
+De har två små barn. | They have two small children. | У них двое маленьких детей.
+Den lilla flickan sover. | The little girl is asleep. | Маленькая девочка спит.
+Det lilla barnet gråter. | The little child is crying. | Маленький ребёнок плачет.
+De små barnen leker i parken. | The small children are playing in the park. | Маленькие дети играют в парке.
+Vi bor i ett gammalt hus. | We live in an old house. | Мы живём в старом доме.
+Han kör en gammal bil. | He drives an old car. | Он ездит на старой машине.
+Mina föräldrar är gamla nu. | My parents are old now. | Мои родители уже старые.
+Den gamla bilen startar inte. | The old car won't start. | Старая машина не заводится.
+Vädret är fint idag. | The weather is nice today. | Сегодня хорошая погода.
+Det är ett fint väder. | It's nice weather. | Хорошая погода.
+Huset är rött. | The house is red. | Дом красный.
+Bilen är röd. | The car is red. | Машина красная.
+Husen är röda. | The houses are red. | Дома красные.
+Ett rött hus med vita knutar är typiskt svenskt. | A red house with white corners is typically Swedish. | Красный дом с белыми углами — типично шведский.
+Kaffet är för varmt. | The coffee is too hot. | Кофе слишком горячий.
+Teet är kallt nu. | The tea is cold now. | Чай уже остыл.
+Maten är god. | The food is good. | Еда вкусная.
+Brödet är gott. | The bread is good. | Хлеб вкусный.
+Bullarna är goda. | The buns are good. | Булочки вкусные.
+Det är gott att äta ute i solen. | It's nice to eat outside in the sun. | Приятно поесть на солнце.
+Rummet är ljust och fräscht. | The room is light and fresh. | Комната светлая и свежая.
+Lägenheten är ljus och fräsch. | The flat is light and fresh. | Квартира светлая и свежая.
+Fönstret är öppet. | The window is open. | Окно открыто.
+Dörren är öppen. | The door is open. | Дверь открыта.
+Affärerna är öppna till åtta. | The shops are open until eight. | Магазины открыты до восьми.
+Kontoret är stängt i juli. | The office is closed in July. | В июле офис закрыт.
+Biblioteket är stängt på måndagar. | The library is closed on Mondays. | По понедельникам библиотека закрыта.
+Han är en snäll man. | He is a kind man. | Он добрый человек.
+Hon har ett snällt ansikte. | She has a kind face. | У неё доброе лицо.
+Det var snällt av dig att hjälpa mig. | It was kind of you to help me. | Было мило с твоей стороны помочь мне.
+Min bror har en hund. | My brother has a dog. | У моего брата есть собака.
+Hunden heter Bamse. | The dog is called Bamse. | Собаку зовут Бамсе.
+Min syster har ett barn. | My sister has a child. | У моей сестры есть ребёнок.
+Barnet heter Elsa. | The child is called Elsa. | Ребёнка зовут Эльса.
+Jag har en bok om Sverige. | I have a book about Sweden. | У меня есть книга о Швеции.
+Boken är på svenska. | The book is in Swedish. | Книга на шведском.
+Böckerna står i hyllan. | The books are on the shelf. | Книги стоят на полке.
+Var är mina nycklar? | Where are my keys? | Где мои ключи?
+Nycklarna ligger på bordet. | The keys are on the table. | Ключи лежат на столе.
+Var är min mobil? | Where is my phone? | Где мой телефон?
+Mobilen ligger i din väska. | The phone is in your bag. | Телефон в твоей сумке.
+Mitt jobb är ganska stressigt. | My job is quite stressful. | Моя работа довольно напряжённая.
+Mina kollegor är väldigt hjälpsamma. | My colleagues are very helpful. | Мои коллеги очень отзывчивые.
+Vårt kök är litet men praktiskt. | Our kitchen is small but practical. | Наша кухня маленькая, но практичная.
+Våra grannar kommer från Finland. | Our neighbours come from Finland. | Наши соседи из Финляндии.
+Er lägenhet är så fin! | Your flat is so nice! | У вас такая красивая квартира!
+Ert hus ligger nära skolan. | Your house is close to the school. | Ваш дом рядом со школой.
+Hans fru är läkare. | His wife is a doctor. | Его жена — врач.
+Hennes man jobbar på banken. | Her husband works at the bank. | Её муж работает в банке.
+Deras barn går i samma klass. | Their children are in the same class. | Их дети учатся в одном классе.
+Erik älskar sin fru. | Erik loves his wife. | Эрик любит свою жену.
+Erik och hans fru bor i Uppsala. | Erik and his wife live in Uppsala. | Эрик и его жена живут в Уппсале.
+Anna ringde sin mamma. | Anna called her mum. | Анна позвонила своей маме.
+Anna och hennes mamma pratar varje dag. | Anna and her mum talk every day. | Анна и её мама разговаривают каждый день.
+Han glömde sin väska på bussen. | He forgot his bag on the bus. | Он забыл свою сумку в автобусе.
+Hans väska hittades av en chaufför. | His bag was found by a driver. | Его сумку нашёл водитель.
+De sålde sitt hus och köpte en lägenhet. | They sold their house and bought a flat. | Они продали свой дом и купили квартиру.
+Hon hälsade på sina föräldrar i helgen. | She visited her parents at the weekend. | На выходных она навестила своих родителей.
+Hennes föräldrar bor i Luleå. | Her parents live in Luleå. | Её родители живут в Лулео.
+Det här är min bästa vän. | This is my best friend. | Это мой лучший друг.
+Det här är den bästa boken jag har läst. | This is the best book I have read. | Это лучшая книга, которую я читала.
+Stockholm är större än Göteborg. | Stockholm is bigger than Gothenburg. | Стокгольм больше Гётеборга.
+Stockholm är Sveriges största stad. | Stockholm is Sweden's largest city. | Стокгольм — крупнейший город Швеции.
+Min bror är äldre än jag. | My brother is older than me. | Мой брат старше меня.
+Min syster är yngst i familjen. | My sister is the youngest in the family. | Моя сестра — младшая в семье.
+Det här är billigare än det andra. | This one is cheaper than the other. | Это дешевле, чем то.
+Vilken är billigast? | Which is the cheapest? | Какой самый дешёвый?
+Svenska är lättare än finska. | Swedish is easier than Finnish. | Шведский легче финского.
+Uttalet är det svåraste. | The pronunciation is the hardest part. | Произношение — самое трудное.
+Det blir bättre och bättre. | It is getting better and better. | Становится всё лучше и лучше.
+Idag är det varmare än igår. | Today it's warmer than yesterday. | Сегодня теплее, чем вчера.
+Juli är den varmaste månaden. | July is the warmest month. | Июль — самый тёплый месяц.
+Han springer snabbare än mig. | He runs faster than me. | Он бегает быстрее меня.
+Hon pratar mer svenska nu. | She speaks more Swedish now. | Теперь она больше говорит по-шведски.
+Vi har mindre tid än förut. | We have less time than before. | У нас меньше времени, чем раньше.
+Det finns fler cyklar än bilar i stan. | There are more bikes than cars in town. | В городе больше велосипедов, чем машин.
+Jag har ett förslag. | I have a suggestion. | У меня есть предложение.
+Förslaget är bra. | The suggestion is good. | Предложение хорошее.
+Hon har en idé. | She has an idea. | У неё есть идея.
+Idén är intressant. | The idea is interesting. | Идея интересная.
+Han har ett problem med datorn. | He has a problem with the computer. | У него проблема с компьютером.
+Problemet är löst nu. | The problem is solved now. | Проблема решена.
+Vi har fått ett brev. | We've received a letter. | Мы получили письмо.
+Brevet kom igår. | The letter came yesterday. | Письмо пришло вчера.
+Breven ligger på köksbordet. | The letters are on the kitchen table. | Письма лежат на кухонном столе.
+Jag har en fråga. | I have a question. | У меня есть вопрос.
+Frågan är svår. | The question is difficult. | Вопрос трудный.
+Frågorna kommer efter texten. | The questions come after the text. | Вопросы идут после текста.
+Han har ett äpple i väskan. | He has an apple in his bag. | У него в сумке яблоко.
+Äpplena är från vår trädgård. | The apples are from our garden. | Яблоки из нашего сада.
+Barnen tycker om äpplen. | The children like apples. | Дети любят яблоки.
+Vi har tre barn. | We have three children. | У нас трое детей.
+Barnen sover. | The children are asleep. | Дети спят.
+Hon har två bröder och en syster. | She has two brothers and a sister. | У неё два брата и сестра.
+Männen i laget tränar varje dag. | The men in the team train every day. | Мужчины в команде тренируются каждый день.
+Kvinnorna i kören sjunger vackert. | The women in the choir sing beautifully. | Женщины в хоре красиво поют.
+Det finns många människor i stan idag. | There are a lot of people in town today. | Сегодня в городе много людей.
+Jag har ont i båda fötterna. | Both my feet hurt. | У меня болят обе ноги.
+Tänderna måste borstas varje dag. | Teeth must be brushed every day. | Зубы нужно чистить каждый день.
+Hon tvättade händerna. | She washed her hands. | Она вымыла руки.
+Städerna i norr är mindre. | The towns in the north are smaller. | Города на севере меньше.
+Länderna i Norden samarbetar mycket. | The Nordic countries cooperate a lot. | Северные страны много сотрудничают.
+Ett sådant väder har vi aldrig haft. | We have never had such weather. | Такой погоды у нас никогда не было.
+Sådana problem är vanliga. | Such problems are common. | Такие проблемы обычны.
+Alla barn är välkomna. | All children are welcome. | Все дети приглашаются.
+Hela familjen var där. | The whole family was there. | Была вся семья.
+Hela dagen regnade det. | It rained all day. | Весь день шёл дождь.
+Varje morgon dricker jag kaffe. | Every morning I drink coffee. | Каждое утро я пью кофе.
+Ingen vet vad som hände. | Nobody knows what happened. | Никто не знает, что случилось.
+Jag har inga pengar kvar. | I have no money left. | У меня не осталось денег.
+Det finns inget kaffe kvar. | There is no coffee left. | Кофе не осталось.
+Har du någon penna? | Do you have a pen? | У тебя есть ручка?
+Har du något att äta? | Do you have something to eat? | У тебя есть что-нибудь поесть?
+Jag har några frågor. | I have a few questions. | У меня есть несколько вопросов.
+Den här tröjan är för stor. | This jumper is too big. | Этот свитер слишком большой.
+Det här huset är äldre än det där. | This house is older than that one. | Этот дом старше того.
+De här skorna är bekväma. | These shoes are comfortable. | Эти туфли удобные.
+Den där filmen var hemsk. | That film was awful. | Тот фильм был ужасный.
+Samma sak hände igår. | The same thing happened yesterday. | Вчера случилось то же самое.
+Vi har samma lärare. | We have the same teacher. | У нас один и тот же учитель.
+Jag behöver en annan storlek. | I need another size. | Мне нужен другой размер.
+Har ni något annat förslag? | Do you have another suggestion? | У вас есть другое предложение?
+De andra kommer senare. | The others are coming later. | Остальные придут позже.
+Det var en lång och kall vinter. | It was a long and cold winter. | Это была долгая и холодная зима.
+Vi hade ett långt och intressant samtal. | We had a long and interesting conversation. | У нас был долгий и интересный разговор.
+Det var långa och mörka kvällar. | They were long and dark evenings. | Это были долгие тёмные вечера.

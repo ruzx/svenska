@@ -1,0 +1,286 @@
+# B1: work, society, health, school, opinions
+arbete | n | ett n | work, job | работа |
+jobb | n | ett 0 | job | работа |
+arbetsplats | n | en er | workplace | рабочее место |
+företag | n | ett 0 | company | компания, фирма |
+kontor | n | ett 0 | office | офис |
+möte | n | ett n | meeting | встреча, совещание |
+uppgift | n | en er | task; information | задача; сведения |
+projekt | n | ett 0 | project | проект |
+kund | n | en er | customer | клиент |
+lön | n | en er | salary | зарплата |
+skatt | n | en er | tax | налог |
+anställning | n | en ar | employment | работа по найму |
+tjänst | n | en er | service; position | услуга; должность |
+ansökan | n | en =ansökan,ansökningar,ansökningarna | application | заявление |
+intervju | n | en er | interview | интервью, собеседование |
+erfarenhet | n | en er | experience | опыт |
+utbildning | n | en ar | education, training | образование |
+kurs | n | en er | course | курс |
+schema | n | ett =schemat,scheman,schemana | schedule | расписание |
+ledighet | n | en er | leave, time off | отгул, отпуск |
+semesterdag | n | en ar | day of leave | день отпуска |
+rast | n | en er | break | перерыв |
+paus | n | en er | pause, break | пауза |
+rutin | n | en er | routine | распорядок |
+ansvar | n | ett x | responsibility | ответственность |
+mål | n | ett 0 | goal | цель |
+resultat | n | ett 0 | result | результат |
+förslag | n | ett 0 | suggestion | предложение |
+beslut | n | ett 0 | decision | решение |
+regel | n | en =regeln,regler,reglerna | rule | правило |
+myndighet | n | en er | authority, agency | ведомство |
+kommun | n | en er | municipality | коммуна, муниципалитет |
+samhälle | n | ett n | society | общество |
+regering | n | en ar | government | правительство |
+politiker | n | en 0 | politician | политик |
+val | n | ett 0 | election; choice | выборы; выбор |
+lag | n | en ar;laget | law; team | закон; команда |
+rätt | n | en er | right | право |
+blankett | n | en er | form | бланк |
+formulär | n | ett 0 | form | анкета, форма |
+intyg | n | ett 0 | certificate | справка |
+personnummer | n | ett =personnumret,personnummer,personnumren | personal identity number | персональный номер |
+adress | n | en er | address | адрес |
+avgift | n | en er | fee | плата, сбор |
+räkning | n | en ar | bill | счёт |
+hyra | n | en or | rent | квартплата |
+hyra | v | 2a | rent | снимать (жильё) |
+kontrakt | n | ett 0 | contract | договор |
+ersättning | n | en ar | compensation, benefit | пособие, компенсация |
+försäkring | n | en ar | insurance | страховка |
+läkare | n | en 0 | doctor | врач |
+sjuksköterska | n | en or | nurse | медсестра |
+vårdcentral | n | en er | health centre | поликлиника |
+tid | n | en er | appointment | запись (к врачу) |
+recept | n | ett 0 | prescription; recipe | рецепт |
+medicin | n | en er | medicine | лекарство |
+tablett | n | en er | tablet | таблетка |
+feber | n | en x | fever | температура, жар |
+förkylning | n | en ar | cold | простуда |
+ont | n | ett x | pain | боль |
+hälsa | n | en x | health | здоровье |
+smärta | n | en or | pain | боль |
+symtom | n | ett 0 | symptom | симптом |
+sjukdom | n | en ar | illness | болезнь |
+olycka | n | en or | accident | несчастный случай |
+lärare | n | en 0 | teacher | учитель |
+elev | n | en er | pupil | ученик |
+klass | n | en er | class | класс |
+lektion | n | en er | lesson | урок |
+läxa | n | en or | homework | домашнее задание |
+betyg | n | ett 0 | grade | оценка |
+föräldramöte | n | ett n | parents' meeting | родительское собрание |
+utflykt | n | en er | excursion | экскурсия |
+mening | n | en ar | opinion | мнение |
+åsikt | n | en er | opinion | мнение |
+känsla | n | en or | feeling | чувство |
+anledning | n | en ar | reason | причина |
+orsak | n | en er | cause | причина |
+skillnad | n | en er | difference | разница |
+möjlighet | n | en er | opportunity, possibility | возможность |
+risk | n | en er | risk | риск |
+fördel | n | en ar | advantage | преимущество |
+nackdel | n | en ar | disadvantage | недостаток |
+situation | n | en er | situation | ситуация |
+läge | n | ett n | situation; location | положение |
+miljö | n | en er | environment | окружающая среда |
+natur | n | en x | nature | природа |
+klimat | n | ett 0 | climate | климат |
+nyhet | n | en er | news item | новость |
+artikel | n | en =artikeln,artiklar,artiklarna | article | статья |
+information | n | en x | information | информация |
+siffra | n | en or | figure, digit | цифра |
+procent | n | en 0 | per cent | процент |
+ekonomi | n | en er | economy | экономика |
+kris | n | en er | crisis | кризис |
+befolkning | n | en ar | population | население |
+invånare | n | en 0 | inhabitant | житель |
+grupp | n | en er | group | группа |
+förening | n | en ar | association, club | объединение, клуб |
+kultur | n | en er | culture | культура |
+tradition | n | en er | tradition | традиция |
+högtid | n | en er | holiday, festival | праздник |
+midsommar | n | en x | Midsummer | праздник середины лета |
+jul | n | en ar;julas | Christmas | Рождество |
+kontakt | n | en er | contact | контакт |
+samtal | n | ett 0 | conversation, call | разговор |
+inbjudan | n | en =inbjudan,inbjudningar,inbjudningarna | invitation | приглашение |
+avtal | n | ett 0 | agreement | соглашение |
+tvättstuga | n | en or | laundry room | прачечная (в доме) |
+hyresvärd | n | en ar | landlord | арендодатель |
+soprum | n | ett 0 | rubbish room | мусорная комната |
+sopor | n | en =,sopor,soporna | rubbish | мусор |
+grannskap | n | ett x | neighbourhood | соседство, район |
+område | n | ett n | area | район, область |
+centrum | n | ett =centrum,centrum,centrumen | centre | центр |
+skylt | n | en ar | sign | вывеска, знак |
+kö | n | en er | queue | очередь |
+lapp | n | en ar | note, slip | записка |
+hälsning | n | en ar | greeting | привет |
+kärlek | n | en x | love | любовь |
+fritid | n | en x | free time | свободное время |
+intresse | n | ett n | interest | интерес |
+sport | n | en er | sport | спорт |
+träning | n | en x | training, exercise | тренировка |
+promenad | n | en er | walk | прогулка |
+helgdag | n | en ar | public holiday | праздничный день |
+beskriva | v | =beskriver,beskrev,beskrivit | describe | описывать |
+diskutera | v | 1 | discuss | обсуждать |
+bestämma | v | 2a | decide | решать |
+välja | v | =väljer,valde,valt | choose | выбирать |
+föreslå | v | =föreslår,föreslog,föreslagit | suggest | предлагать |
+erbjuda | v | =erbjuder,erbjöd,erbjudit | offer | предлагать |
+ansöka | v | 2b | apply | подавать заявление |
+anställa | v | 2a | employ, hire | нанимать |
+avsluta | v | 1 | finish, end | заканчивать |
+fortsätta | v | =fortsätter,fortsatte,fortsatt | continue | продолжать |
+ändra | v | 1 | change | менять |
+förändra | v | 1 | change | изменять |
+utveckla | v | 1 | develop | развивать |
+förbättra | v | 1 | improve | улучшать |
+öka | v | 1 | increase | увеличиваться |
+minska | v | 1 | decrease | уменьшаться |
+växa | v | 2b | grow | расти |
+skapa | v | 1 | create | создавать |
+bygga | v | 2a | build | строить |
+planera | v | 1 | plan | планировать |
+organisera | v | 1 | organise | организовывать |
+boka | v | 1 | book | бронировать |
+avboka | v | 1 | cancel (a booking) | отменять (бронь) |
+anmäla | v | 2a | register, report | записывать, сообщать |
+fylla | v | 2a | fill | наполнять, заполнять |
+kontrollera | v | 1 | check | проверять |
+kolla | v | 1 | check | проверять, смотреть |
+undersöka | v | 2b | examine, investigate | обследовать |
+behandla | v | 1 | treat | лечить, обрабатывать |
+må | v | =mår,mådde,mått | feel (well/bad) | чувствовать себя |
+skada | v | 1 | hurt, damage | повредить |
+vila | v | 1 | rest | отдыхать |
+träna | v | 1 | train, exercise | тренироваться |
+promenera | v | 1 | walk | гулять |
+simma | v | 1 | swim | плавать |
+dansa | v | 1 | dance | танцевать |
+sjunga | v | =sjunger,sjöng,sjungit | sing | петь |
+le | v | =ler,log,lett | smile | улыбаться |
+skratta | v | 1 | laugh | смеяться |
+gråta | v | =gråter,grät,gråtit | cry | плакать |
+skämta | v | 1 | joke | шутить |
+oroa | v | 1 | worry | беспокоить |
+klaga | v | 1 | complain | жаловаться |
+tacka | v | 1 | thank | благодарить |
+hälsa | v | 1 | greet | приветствовать |
+bjuda | v | =bjuder,bjöd,bjudit | invite; treat | приглашать; угощать |
+dela | v | 1 | share | делить(ся) |
+låna | v | 1 | borrow; lend | брать/давать взаймы |
+spara | v | 1 | save | экономить, сохранять |
+tjäna | v | 1 | earn | зарабатывать |
+förlora | v | 1 | lose | терять, проигрывать |
+vinna | v | =vinner,vann,vunnit | win | выигрывать |
+tappa | v | 1 | drop, lose | ронять, терять |
+bära | v | =bär,bar,burit | carry | нести |
+dra | v | =drar,drog,dragit | pull | тянуть |
+falla | v | =faller,föll,fallit | fall | падать |
+kasta | v | 1 | throw | бросать |
+slänga | v | 2a | throw away | выбрасывать |
+sortera | v | 1 | sort | сортировать |
+byta | v | =byter,bytte,bytt | change, exchange | менять |
+följa | v | 2a | follow | следовать |
+lämna | v | 1 | leave | оставлять, покидать |
+hämta | v | 1 | fetch, pick up | забирать |
+lova | v | 1 | promise | обещать |
+råka | v | 1 | happen to | случайно (сделать) |
+hinna | v | =hinner,hann,hunnit | have time, manage | успевать |
+orka | v | 1 | have the energy | быть в силах |
+våga | v | 1 | dare | осмеливаться |
+lyckas | v | dep | succeed | удаваться |
+trivas | v | =trivs,trivdes,trivts | thrive, enjoy (a place) | хорошо себя чувствовать (где-то) |
+kännas | v | =känns,kändes,känts | feel | ощущаться |
+verka | v | 1 | seem | казаться |
+hända | v | =händer,hände,hänt | happen | случаться |
+ske | v | =sker,skedde,skett | happen | происходить |
+gälla | v | 2a | apply, concern | касаться, действовать |
+passa | v | 1 | fit, suit | подходить |
+räcka | v | 2b | be enough | хватать |
+saknas | v | dep | be missing | отсутствовать |
+sakna | v | 1 | miss | скучать |
+jämföra | v | =jämför,jämförde,jämfört | compare | сравнивать |
+bero | v | 3 | depend | зависеть |
+ingå | v | =ingår,ingick,ingått | be included | входить (в состав) |
+innebära | v | =innebär,innebar,inneburit | mean, imply | означать |
+påverka | v | 1 | affect | влиять |
+stödja | v | =stöder,stödde,stött | support | поддерживать |
+kräva | v | 2a | demand | требовать |
+tillåta | v | =tillåter,tillät,tillåtit | allow | разрешать |
+förbjuda | v | =förbjuder,förbjöd,förbjudit | forbid | запрещать |
+rösta | v | 1 | vote | голосовать |
+lita | v | 1 | trust | доверять |
+föda | v | 2a | give birth | рожать |
+dö | v | =dör,dog,dött | die | умирать |
+födas | v | =föds,föddes,fötts | be born | рождаться |
+fira | v | 1 | celebrate | праздновать |
+vänja | v | =vänjer,vande,vant | get used to | привыкать |
+klara | v | 1 | manage, cope | справляться |
+nämna | v | 2a | mention | упоминать |
+uttrycka | v | 2b | express | выражать |
+utgå | v | =utgår,utgick,utgått | start from; be cancelled | исходить; отменяться |
+ansvara | v | 1 | be responsible | отвечать (за) |
+anpassa | v | 1 | adapt | приспосабливать |
+sjukskriva | v | =sjukskriver,sjukskrev,sjukskrivit | put on sick leave | давать больничный |
+vabba | v | 1 | stay home with sick child | сидеть дома с больным ребёнком |
+duga | v | =duger,dög,dugt | be good enough | годиться |
+nödvändig | adj |  | necessary | необходимый |
+vanlig | adj |  | usual | обычный |
+ovanlig | adj |  | unusual | необычный |
+allmän | adj | =allmänt,allmänna | general, public | общий, общественный |
+offentlig | adj |  | public | государственный, публичный |
+privat | adj | =privat,privata | private | частный |
+personlig | adj |  | personal | личный |
+ekonomisk | adj |  | economic, financial | экономический |
+politisk | adj |  | political | политический |
+social | adj | =socialt,sociala | social | социальный |
+praktisk | adj |  | practical | практичный |
+tydlig | adj |  | clear | ясный, чёткий |
+konstig | adj |  | strange | странный |
+underbar | adj |  | wonderful | чудесный |
+härlig | adj |  | lovely | чудесный |
+mysig | adj |  | cosy | уютный |
+jobbig | adj |  | tiresome, hard | тяжёлый, утомительный |
+stressig | adj |  | stressful | напряжённый |
+stressad | adj | =stressat,stressade | stressed | в стрессе |
+orolig | adj |  | worried | обеспокоенный |
+besviken | adj | =besviket,besvikna | disappointed | разочарованный |
+förvånad | adj | =förvånat,förvånade | surprised | удивлённый |
+stolt | adj | =stolt,stolta | proud | гордый |
+duktig | adj |  | good, capable | способный, молодец |
+noggrann | adj | =noggrant,noggranna | careful, thorough | аккуратный, тщательный |
+ärlig | adj |  | honest | честный |
+artig | adj |  | polite | вежливый |
+blyg | adj |  | shy | застенчивый |
+pratsam | adj | =pratsamt,pratsamma | talkative | разговорчивый |
+nyfiken | adj | =nyfiket,nyfikna | curious | любопытный |
+sjukskriven | adj | =sjukskrivet,sjukskrivna | on sick leave | на больничном |
+heltid | n | en x | full time | полная ставка |
+deltid | n | en x | part time | неполная ставка |
+fast | adj | =fast,fasta | permanent, fixed | постоянный |
+tillfällig | adj |  | temporary | временный |
+aktuell | adj | =aktuellt,aktuella | current | актуальный |
+senaste | adj | i | latest | последний |
+tidigare | adv |  | earlier | раньше |
+senare | adv |  | later | позже |
+ganska | adv |  | fairly | довольно |
+troligen | adv |  | probably | вероятно |
+förmodligen | adv |  | presumably | вероятно |
+absolut | adv |  | absolutely | абсолютно |
+knappt | adv |  | hardly | едва |
+dock | adv |  | however | однако |
+däremot | adv |  | on the other hand | напротив, зато |
+därmed | adv |  | thereby | тем самым |
+samtidigt | adv |  | at the same time | одновременно |
+främst | adv |  | mainly | прежде всего |
+framför allt | adv |  | above all | прежде всего |
+ungefär | adv |  | about | примерно |
+hellre | adv |  | rather | охотнее |
+oftast | adv |  | mostly | чаще всего |
+vanligtvis | adv |  | usually | обычно |
+återigen | adv |  | once again | снова |

@@ -1,0 +1,90 @@
+=== boende-a2 | boende | A2 | Tvättstugan | The laundry room | Прачечная
+Katja bor i ett stort hus med många lägenheter. || Katja lives in a big building with many flats. || Катя живёт в большом доме с множеством квартир.
+Hon har ingen tvättmaskin hemma. || She has no washing machine at home. || У неё дома нет стиральной машины.
+Hon tvättar i tvättstugan i källaren. || She does her washing in the laundry room in the basement. || Она стирает в прачечной в подвале.
+Man måste boka en tid på en lista. || You have to book a time on a list. || Нужно записаться на время по списку.
+Katja har bokat tisdag klockan sju till tio. || Katja has booked Tuesday from seven to ten. || Катя записалась на вторник с семи до десяти.
+När hon kommer ner är en annan granne där. || When she comes down, another neighbour is there. || Когда она спускается, там уже другой сосед.
+Han säger förlåt, han har tagit fel tid. || He says sorry, he has taken the wrong time. || Он извиняется: перепутал время.
+Han tar ut sina kläder och går. || He takes out his clothes and leaves. || Он забирает свою одежду и уходит.
+Katja tvättar och torkar sina kläder. || Katja washes and dries her clothes. || Катя стирает и сушит свою одежду.
+Efteråt städar hon tvättstugan. || Afterwards she cleans the laundry room. || После этого она убирает прачечную.
+? Var ligger tvättstugan? || i källaren || på taket || i Katjas lägenhet
+? Vad har grannen gjort? || tagit fel tid || tagit Katjas kläder || glömt sin nyckel
+? Vad gör Katja efteråt? || städar tvättstugan || ringer hyresvärden || skriver en lapp
+W: Hur tvättar du? Har du en egen tvättmaskin? || Jag har en egen tvättmaskin i badrummet, så jag tvättar hemma.
+=== boende-b1 | boende | B1 | Lappen från grannen | The note from the neighbour | Записка от соседа
+En morgon hittade Daniel en lapp på sin dörr. || One morning Daniel found a note on his door. || Однажды утром Даниэль нашёл на двери записку.
+"Hej! Vi hör musik från er lägenhet sent på kvällarna. Kan ni vara lite tystare efter klockan tio? Hälsningar, grannarna på trean." || "Hi! We hear music from your flat late in the evenings. Could you be a bit quieter after ten? Regards, the neighbours on the third floor." || «Привет! Поздно вечером мы слышим музыку из вашей квартиры. Не могли бы вы быть потише после десяти? С уважением, соседи с третьего».
+Daniel blev först irriterad. || At first Daniel got annoyed. || Сначала Даниэль разозлился.
+Han tyckte inte att musiken var särskilt hög. || He didn't think the music was particularly loud. || Ему не казалось, что музыка такая уж громкая.
+Sedan förstod han att väggarna i huset är tunna. || Then he realised that the walls in the building are thin. || Потом он понял, что стены в доме тонкие.
+I Sverige skriver man ofta lappar i stället för att knacka på. || In Sweden people often write notes instead of knocking on the door. || В Швеции часто пишут записки вместо того, чтобы постучать.
+Det kallas ibland för lappkultur, och många skämtar om det. || It is sometimes called "note culture", and many joke about it. || Иногда это называют «культурой записок», и многие шутят на эту тему.
+Daniel bestämde sig för att gå upp och prata med grannarna. || Daniel decided to go up and talk to the neighbours. || Даниэль решил подняться и поговорить с соседями.
+De var trevliga och tackade för att han kom. || They were nice and thanked him for coming. || Они были приветливы и поблагодарили его за то, что он пришёл.
+Nu hälsar de alltid på varandra i trappan. || Now they always say hello to each other on the stairs. || Теперь они всегда здороваются на лестнице.
+? Vad stod på lappen? || de bad honom vara tystare efter tio || de bjöd honom på fest || de ville låna hans tvättid
+? Vad är lappkultur? || att skriva lappar i stället för att prata || att läsa tidningen || att städa trappan
+? Vad gjorde Daniel till slut? || pratade med grannarna || flyttade || ringde polisen
+W: Skriv en vänlig lapp till en granne som har ställt sin cykel framför din dörr. || Hej! Din cykel står framför vår dörr. Kan du flytta den? Tack på förhand! Hälsningar, grannen på tvåan.
+=== boende-b2 | boende | B2 | Bostadskön | The housing queue | Очередь на жильё
+I Stockholm är det notoriskt svårt att hitta en hyreslägenhet med förstahandskontrakt. || In Stockholm it is notoriously difficult to find a rental flat with a first-hand lease. || В Стокгольме, как известно, очень трудно найти арендную квартиру с прямым договором.
+Lägenheterna fördelas via en bostadskö där den som har stått längst i kö får förtur. || The flats are allocated through a housing queue where whoever has queued longest gets priority. || Квартиры распределяются через очередь, где приоритет у того, кто стоит дольше всех.
+I centrala delar av staden kan kötiden uppgå till tjugo år eller mer. || In central parts of the city the queuing time can reach twenty years or more. || В центральных районах время ожидания может достигать двадцати лет и более.
+Följden är att många, särskilt unga och nyanlända, hänvisas till andrahandsmarknaden. || The consequence is that many, especially young people and newcomers, are left with the sublet market. || В результате многие, особенно молодёжь и новоприбывшие, вынуждены искать субаренду.
+Där är hyrorna ofta betydligt högre och kontrakten kortare, vilket skapar osäkerhet. || There the rents are often considerably higher and the contracts shorter, which creates insecurity. || Там аренда часто значительно дороже, а договоры короче, что создаёт неуверенность.
+Systemet har sina försvarare, som menar att hyresregleringen skyddar hyresgästerna mot kraftiga höjningar. || The system has its defenders, who argue that rent regulation protects tenants from steep increases. || У системы есть защитники, которые считают, что регулирование аренды защищает жильцов от резкого роста цен.
+Kritikerna hävdar däremot att regleringen bidrar till bristen, eftersom det inte lönar sig att bygga nya hyresrätter. || Critics, on the other hand, claim that the regulation contributes to the shortage, since it does not pay to build new rental flats. || Критики же утверждают, что регулирование усугубляет дефицит, так как строить новое арендное жильё невыгодно.
+Ett alternativ är att köpa en bostadsrätt, men det kräver både en stor kontantinsats och ett fast jobb. || One alternative is to buy a co-op flat, but that requires both a large down payment and a permanent job. || Альтернатива — купить кооперативную квартиру, но для этого нужны и крупный первый взнос, и постоянная работа.
+För många hushåll är det därför inte ett realistiskt val. || For many households it is therefore not a realistic option. || Поэтому для многих семей это нереальный вариант.
+Frågan om hur bostadsbristen ska lösas tillhör de mest omdiskuterade i svensk politik. || The question of how the housing shortage should be solved is among the most debated in Swedish politics. || Вопрос о том, как решить жилищный кризис, — один из самых обсуждаемых в шведской политике.
+? Hur fördelas hyreslägenheterna? || via en bostadskö || genom lotteri || av polisen
+? Vad är problemet med andrahandsmarknaden? || högre hyror och kortare kontrakt || för få grannar || det är förbjudet
+? Vad kräver en bostadsrätt? || en stor kontantinsats och ett fast jobb || att man står i kö i tjugo år || inget alls
+W: Vad tycker du att politikerna borde göra åt bostadsbristen? || Jag tycker att man borde bygga fler billiga hyresrätter, särskilt för unga.
+=== nyheter-a2 | nyheter | A2 | Snön stoppar trafiken | Snow stops the traffic | Снег парализовал движение
+Igår kom mycket snö i Stockholm. || Yesterday a lot of snow fell in Stockholm. || Вчера в Стокгольме выпало много снега.
+Det snöade hela natten. || It snowed all night. || Снег шёл всю ночь.
+På morgonen var många bussar försenade. || In the morning many buses were delayed. || Утром многие автобусы опаздывали.
+Vissa tåg gick inte alls. || Some trains didn't run at all. || Некоторые поезда вообще не ходили.
+Många kom för sent till jobbet. || Many people were late for work. || Многие опоздали на работу.
+Skolorna var öppna som vanligt. || The schools were open as usual. || Школы работали как обычно.
+Barnen tyckte att snön var rolig. || The children thought the snow was fun. || Детям снег понравился.
+De byggde snögubbar på skolgården. || They built snowmen in the schoolyard. || Они лепили снеговиков на школьном дворе.
+Idag är vägarna hala. || Today the roads are slippery. || Сегодня дороги скользкие.
+SMHI säger att det kommer mer snö på fredag. || The weather service says more snow is coming on Friday. || SMHI сообщает, что в пятницу снова пойдёт снег.
+? Vad hände med bussarna? || de var försenade || de var gratis || de var tomma
+? Vad gjorde barnen? || byggde snögubbar || stannade hemma || åkte tåg
+? När kommer mer snö? || på fredag || idag || nästa månad
+W: Hur var vädret igår där du bor? || Igår var det kallt och det regnade hela dagen.
+=== nyheter-b1 | nyheter | B1 | Elpriserna stiger | Electricity prices are rising | Цены на электричество растут
+Elpriserna väntas stiga kraftigt i vinter, enligt en ny prognos. || Electricity prices are expected to rise sharply this winter, according to a new forecast. || Согласно новому прогнозу, этой зимой цены на электричество резко вырастут.
+Det beror bland annat på kallt väder och låga nivåer i vattenmagasinen. || It is partly due to cold weather and low levels in the reservoirs. || Это связано, в частности, с холодной погодой и низким уровнем воды в водохранилищах.
+Priserna är högst i södra Sverige. || Prices are highest in southern Sweden. || Самые высокие цены — на юге Швеции.
+Många hushåll oroar sig för hur de ska klara räkningarna. || Many households are worried about how they will manage the bills. || Многие семьи беспокоятся, как оплатят счета.
+Experter ger råd om hur man kan spara el. || Experts give advice on how to save electricity. || Эксперты дают советы, как экономить электричество.
+Man kan till exempel sänka temperaturen inomhus med en grad. || You can, for example, lower the indoor temperature by one degree. || Например, можно снизить температуру в помещении на один градус.
+Det kan minska kostnaden med ungefär fem procent. || That can reduce the cost by about five per cent. || Это может сократить расходы примерно на пять процентов.
+Det lönar sig också att tvätta och diska när elen är billigare, ofta på natten. || It also pays to do the washing and dishes when electricity is cheaper, often at night. || Выгодно также стирать и мыть посуду, когда электричество дешевле — часто ночью.
+Regeringen diskuterar om hushållen ska få ett stöd. || The government is discussing whether households should get support. || Правительство обсуждает, стоит ли выделить семьям помощь.
+Oppositionen kräver att beslutet fattas snabbt. || The opposition demands that the decision is made quickly. || Оппозиция требует принять решение быстро.
+? Varför stiger elpriserna? || kallt väder och låga vattennivåer || för många elbilar || nya skatter
+? Hur mycket kan man spara genom att sänka temperaturen en grad? || ungefär fem procent || hälften || ingenting
+? Vad kräver oppositionen? || att beslutet fattas snabbt || att elen blir gratis || att alla flyttar
+W: Hur försöker du spara el eller pengar hemma? || Jag släcker lampor och tvättar på natten när elen är billigare.
+=== nyheter-b2 | nyheter | B2 | Fler jobbar hemifrån | More people are working from home | Всё больше людей работают из дома
+Sedan pandemin har distansarbete blivit en självklar del av arbetslivet för många svenskar. || Since the pandemic, remote work has become a natural part of working life for many Swedes. || После пандемии удалённая работа стала привычной частью трудовой жизни многих шведов.
+Enligt en färsk undersökning arbetar ungefär en tredjedel av tjänstemännen hemifrån minst en dag i veckan. || According to a recent survey, about a third of white-collar workers work from home at least one day a week. || Согласно свежему опросу, примерно треть офисных сотрудников работает из дома хотя бы раз в неделю.
+De anställda framhåller fördelarna: mindre pendling, mer flexibilitet och bättre möjligheter att kombinera jobb och familj. || Employees highlight the advantages: less commuting, more flexibility and better opportunities to combine work and family. || Сотрудники подчёркивают преимущества: меньше поездок, больше гибкости и лучшие возможности совмещать работу и семью.
+Många arbetsgivare är dock mer tveksamma. || Many employers, however, are more doubtful. || Однако многие работодатели относятся к этому настороженно.
+De oroar sig för att gemenskapen försvagas och att nyanställda får svårare att komma in i arbetet. || They worry that the sense of community weakens and that new employees find it harder to get into the work. || Они опасаются, что ослабевает чувство общности и новичкам труднее влиться в работу.
+Det informella lärandet, som sker vid kaffemaskinen eller i korridoren, är svårt att ersätta digitalt. || Informal learning, which happens at the coffee machine or in the corridor, is hard to replace digitally. || Неформальное обучение, которое происходит у кофемашины или в коридоре, трудно заменить цифровым.
+Vissa företag har därför infört regler om att personalen ska vara på kontoret ett visst antal dagar. || Some companies have therefore introduced rules that staff must be in the office a certain number of days. || Поэтому некоторые компании ввели правила, по которым сотрудники должны быть в офисе определённое число дней.
+Forskare påpekar att effekterna skiljer sig mellan olika yrken och personer. || Researchers point out that the effects differ between different professions and people. || Исследователи отмечают, что последствия различаются в зависимости от профессии и человека.
+Den som har små barn och lång pendling vinner ofta mest, medan den som bor ensam kan känna sig isolerad. || Those with small children and a long commute often gain most, while those who live alone may feel isolated. || Больше всего выигрывают те, у кого маленькие дети и долгая дорога, а живущие в одиночку могут чувствовать себя изолированными.
+Mycket tyder på att framtidens arbetsliv blir en blandning av hemmet och kontoret. || Much suggests that the working life of the future will be a mix of home and office. || Многое указывает на то, что работа будущего станет сочетанием дома и офиса.
+? Hur många tjänstemän jobbar hemifrån minst en dag i veckan? || ungefär en tredjedel || nästan alla || ingen
+? Vad oroar sig arbetsgivarna för? || att gemenskapen försvagas || att det blir för dyrt med el || att folk jobbar för mycket
+? Vem kan känna sig isolerad? || den som bor ensam || den som har små barn || chefen
+W: Skulle du hellre jobba hemifrån eller på kontoret? Varför? || Jag skulle hellre jobba på kontoret några dagar i veckan, eftersom jag träffar kollegor och lär mig mer, men hemifrån kan jag koncentrera mig bättre.

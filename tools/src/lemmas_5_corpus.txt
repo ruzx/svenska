@@ -1,0 +1,754 @@
+# words needed by the sentences and texts (added after the coverage report)
+# --- verbs
+analysera | v | 1 | analyse | анализировать |
+annonsera | v | 1 | advertise | давать объявление |
+anse | v | =anser,ansåg,ansett | consider, think | считать |
+bada | v | 1 | swim, bathe | купаться |
+baka | v | 1 | bake | печь |
+be | v | =ber,bad,bett | ask, pray | просить |
+bekräfta | v | 1 | confirm | подтверждать |
+beräkna | v | 1 | calculate, estimate | рассчитывать |
+berömma | v | 2a | praise | хвалить |
+betona | v | 1 | stress, emphasise | подчёркивать |
+bifoga | v | 1 | attach | прилагать |
+blanda | v | 1 | mix | смешивать, путать |
+blåsa | v | 2b | blow | дуть |
+borsta | v | 1 | brush | чистить щёткой |
+bry | v | 3 | care (bry sig) | беспокоиться (bry sig) |
+bråka | v | 1 | argue, fight | ссориться |
+cykla | v | 1 | cycle | ездить на велосипеде |
+debattera | v | 1 | debate | обсуждать, дебатировать |
+deklarera | v | 1 | file a tax return | подавать декларацию |
+diska | v | 1 | do the dishes | мыть посуду |
+drabba | v | 1 | hit, affect | поражать, затрагивать |
+drömma | v | 2a | dream | мечтать, видеть сон |
+duka | v | 1 | set the table | накрывать на стол |
+ersätta | v | =ersätter,ersatte,ersatt | replace | заменять |
+fastna | v | 1 | get stuck | застревать |
+fatta | v | 1 | grasp; make (a decision) | понимать; принимать (решение) |
+fixa | v | 1 | fix, sort out | устроить, починить |
+flyga | v | =flyger,flög,flugit | fly | летать |
+fokusera | v | 1 | focus | сосредоточиваться |
+framhålla | v | =framhåller,framhöll,framhållit | emphasise | подчёркивать |
+frustrera | v | 1 | frustrate | раздражать |
+frysa | v | =fryser,frös,frusit | freeze, be cold | мёрзнуть |
+fundera | v | 1 | think, ponder | размышлять |
+fungera | v | 1 | work, function | работать, функционировать |
+förbereda | v | =förbereder,förberedde,förberett | prepare | готовить(ся) |
+föreställa | v | =föreställer,föreställde,föreställt | imagine (föreställa sig) | представлять (себе) |
+förnya | v | 1 | renew | обновлять |
+försvaga | v | 1 | weaken | ослаблять |
+försvara | v | 1 | defend | защищать |
+försvinna | v | =försvinner,försvann,försvunnit | disappear | исчезать |
+förvänta | v | 1 | expect (förvänta sig) | ожидать |
+gifta | v | =gifter,gifte,gift | marry (gifta sig) | жениться, выходить замуж |
+gripa | v | =griper,grep,gripit | grab; arrest | хватать; задерживать |
+gissa | v | 1 | guess | угадывать |
+grilla | v | 1 | grill, barbecue | жарить на гриле |
+hacka | v | 1 | stutter, break up | прерываться (о связи) |
+handlägga | v | =handlägger,handlade,handlagt | process (a case) | рассматривать (дело) |
+hoppa | v | 1 | jump | прыгать |
+hänga | v | =hänger,hängde,hängt | hang | висеть, вешать |
+hänvisa | v | 1 | refer | ссылаться, направлять |
+höja | v | 2a | raise | повышать |
+informera | v | 1 | inform | информировать |
+inträffa | v | 1 | occur | происходить |
+knacka | v | 1 | knock | стучать |
+koka | v | 1 | boil; make (coffee) | варить, кипятить |
+kombinera | v | 1 | combine | совмещать |
+koncentrera | v | 1 | concentrate | сосредоточиваться |
+kretsa | v | 1 | revolve | вращаться |
+krya | v | 1 | get better (krya på dig) | поправляться |
+leda | v | =leder,ledde,lett | lead | вести |
+leka | v | 2b | play (children) | играть (о детях) |
+logga | v | 1 | log (in/out) | входить (в систему) |
+lyfta | v | =lyfter,lyfte,lyft | lift | поднимать |
+läcka | v | 2b | leak | протекать |
+längta | v | 1 | long (for) | тосковать, ждать с нетерпением |
+löna | v | 1 | pay off (löna sig) | окупаться |
+lösa | v | 2b | solve | решать |
+låsa | v | 2b | lock | запирать |
+missa | v | 1 | miss | пропустить, опоздать |
+måla | v | 1 | paint | красить, рисовать |
+nå | v | =når,nådde,nått | reach | достигать |
+ordna | v | 1 | arrange, sort out | устраивать, улаживать |
+orsaka | v | 1 | cause | вызывать |
+parkera | v | 1 | park | парковать |
+plocka | v | 1 | pick | собирать |
+presentera | v | 1 | present | представлять |
+producera | v | 1 | produce | производить |
+prova | v | 1 | try (on) | пробовать, примерять |
+pågå | v | =pågår,pågick,pågått | be going on | продолжаться, идти |
+påpeka | v | 1 | point out | указывать |
+regna | v | 1 | rain | идти (о дожде) |
+rekommendera | v | 1 | recommend | рекомендовать |
+renovera | v | 1 | renovate | ремонтировать |
+repetera | v | 1 | repeat, review | повторять |
+respektera | v | 1 | respect | уважать |
+riskera | v | 1 | risk | рисковать |
+räkna | v | 1 | count | считать |
+rätta | v | 1 | correct | исправлять |
+råda | v | =råder,rådde,rått | prevail; advise | царить; советовать |
+röka | v | 2b | smoke | курить |
+röra | v | =rör,rörde,rört | touch, move | трогать, двигать |
+sammanfatta | v | 1 | sum up | обобщать |
+servera | v | 1 | serve | подавать (еду) |
+signalera | v | 1 | signal | сигнализировать |
+skilja | v | =skiljer,skilde,skilt | differ, separate | отличаться, разделять |
+skina | v | =skiner,sken,skinit | shine | светить |
+skynda | v | 1 | hurry (skynda sig) | торопиться |
+skämmas | v | =skäms,skämdes,skämts | be ashamed | стыдиться |
+släcka | v | 2b | put out, switch off | гасить |
+slå | v | =slår,slog,slagit | hit; switch (on) | бить; включать |
+smaka | v | 1 | taste | пробовать на вкус |
+snöa | v | 1 | snow | идти (о снеге) |
+sprida | v | =sprider,spred,spridit | spread | распространять |
+stanna | v | 1 | stay; stop | оставаться; останавливаться |
+starta | v | 1 | start | запускать |
+stiga | v | =stiger,steg,stigit | rise; step | подниматься |
+studera | v | 1 | study | учиться, изучать |
+styra | v | =styr,styrde,styrt | steer, govern | управлять |
+stämma | v | 2a | be right, add up | соответствовать (правде) |
+störa | v | =stör,störde,stört | disturb | мешать |
+swisha | v | 1 | pay with Swish | переводить через Swish |
+sänka | v | 2b | lower | снижать |
+teckna | v | 1 | draw; sign (up) | рисовать; оформлять |
+testa | v | 1 | test, try | проверять, пробовать |
+tillhöra | v | =tillhör,tillhörde,tillhört | belong to | принадлежать |
+tillsätta | v | =tillsätter,tillsatte,tillsatt | appoint, fill (a post) | назначать |
+torka | v | 1 | dry | сушить, сохнуть |
+tyda | v | =tyder,tydde,tytt | indicate | указывать |
+tåla | v | =tål,tålde,tålt | tolerate | переносить |
+täcka | v | 2b | cover | покрывать |
+tälta | v | 1 | camp (in a tent) | жить в палатке |
+undra | v | 1 | wonder | интересоваться, задаваться вопросом |
+undervisa | v | 1 | teach | преподавать |
+uppdatera | v | 1 | update | обновлять |
+uppgå | v | =uppgår,uppgick,uppgått | amount to | составлять |
+upptäcka | v | 2b | discover | обнаруживать |
+utmana | v | 1 | challenge | бросать вызов |
+vaccinera | v | 1 | vaccinate | прививать |
+validera | v | 1 | validate | подтверждать |
+vandra | v | 1 | hike, wander | ходить в поход |
+variera | v | 1 | vary | меняться |
+varna | v | 1 | warn | предупреждать |
+vända | v | =vänder,vände,vänt | turn | поворачивать |
+värma | v | 2a | warm, heat | греть |
+äga | v | 2a | own | владеть |
+ångra | v | 1 | regret | жалеть |
+åska | v | 1 | thunder | греметь (о громе) |
+öva | v | 1 | practise | практиковаться |
+överklaga | v | 1 | appeal | обжаловать |
+överleva | v | 2a | survive | выживать |
+översätta | v | =översätter,översatte,översatt | translate | переводить |
+# --- nouns
+aktivitet | n | en er | activity | деятельность, мероприятие |
+allvar | n | ett x | seriousness | серьёзность |
+alternativ | n | ett 0 | alternative | альтернатива |
+anmälan | n | en =anmälan,anmälningar,anmälningarna | report, registration | заявление, регистрация |
+ansikte | n | ett n | face | лицо |
+anspråk | n | ett 0 | claim | притязание |
+ansträngning | n | en ar | effort | усилие |
+antal | n | ett 0 | number | количество |
+antibiotika | n | en x | antibiotics | антибиотики |
+app | n | en ar | app | приложение |
+arbetsliv | n | ett x | working life | трудовая жизнь |
+arbetslöshet | n | en x | unemployment | безработица |
+arbetsmarknad | n | en er | labour market | рынок труда |
+avbrott | n | ett 0 | interruption | перерыв, сбой |
+avslag | n | ett 0 | rejection | отказ |
+avstånd | n | ett 0 | distance | расстояние |
+bak | n | en ar | bottom, behind | зад |
+bank-id | n | ett 0 | BankID | BankID (электронная подпись) |
+barndom | n | en ar | childhood | детство |
+barnmorska | n | en or | midwife | акушерка |
+barnskötare | n | en 0 | nursery assistant | помощник воспитателя |
+batteri | n | ett er | battery | батарея |
+behov | n | ett 0 | need | потребность |
+besked | n | ett 0 | message, notice | ответ, уведомление |
+besvär | n | ett 0 | trouble, symptoms | беспокойство, жалобы |
+betydelse | n | en r | meaning, significance | значение |
+bio | n | en x | cinema | кино |
+blandning | n | en ar | mix | смесь |
+blåsa | n | en or | blister | пузырь, волдырь |
+bolag | n | ett 0 | company | компания |
+borsjtj | n | en x | borscht | борщ |
+brand | n | en =branden,bränder,bränderna | fire | пожар |
+brist | n | en er | lack, shortage | нехватка |
+bro | n | en ar | bridge | мост |
+byte | n | ett n | change, switch | смена |
+båt | n | en ar | boat | лодка |
+början | n | en =,, | beginning | начало |
+chans | n | en er | chance | шанс |
+chaufför | n | en er | driver | водитель |
+dygn | n | ett 0 | 24 hours | сутки |
+effekt | n | en er | effect | эффект |
+el | n | en x | electricity | электричество |
+eld | n | en ar | fire | огонь |
+element | n | ett 0 | radiator; element | батарея; элемент |
+evighet | n | en er | eternity | вечность |
+examen | n | en =examen,examina,examina | degree, exam | диплом, экзамен |
+expert | n | en er | expert | эксперт |
+fall | n | ett 0 | case; fall | случай; падение |
+fara | n | en or | danger | опасность |
+farfar | n | en =farfadern,farfäder,farfäderna | grandfather (father's father) | дедушка (по отцу) |
+feedback | n | en x | feedback | отзыв |
+fel | n | ett 0 | mistake, fault | ошибка, неисправность |
+ficka | n | en or | pocket | карман |
+fiskare | n | en 0 | fisherman | рыбак |
+fjäll | n | ett 0 | mountain (Scandinavian) | горы (скандинавские) |
+flexibilitet | n | en x | flexibility | гибкость |
+flytt | n | en ar | move | переезд |
+folk | n | ett 0 | people | люди, народ |
+fotboll | n | en ar | football | футбол |
+frestelse | n | en r | temptation | искушение |
+frisör | n | en er | hairdresser | парикмахер |
+funktion | n | en er | function | функция |
+färja | n | en or | ferry | паром |
+födelsedag | n | en ar | birthday | день рождения |
+följd | n | en er | consequence | последствие |
+förbud | n | ett 0 | ban | запрет |
+förespråkare | n | en 0 | advocate | сторонник |
+författare | n | en 0 | author | писатель |
+förklaring | n | en ar | explanation | объяснение |
+förmåga | n | en or | ability | способность |
+försening | n | en ar | delay | задержка |
+försvarare | n | en 0 | defender | защитник |
+förtur | n | en x | priority | приоритет |
+garanti | n | en er | guarantee | гарантия |
+gemenskap | n | en er | community, togetherness | общность |
+genomsnitt | n | ett 0 | average | среднее |
+glass | n | en er | ice cream | мороженое |
+glasögon | n | en =,glasögon,glasögonen | glasses | очки |
+glögg | n | en x | mulled wine | глинтвейн |
+godis | n | ett x | sweets | сладости |
+grad | n | en er | degree | градус, степень |
+grammatik | n | en x | grammar | грамматика |
+gröt | n | en ar | porridge | каша |
+grund | n | en er | ground, basis | основа |
+guld | n | ett x | gold | золото |
+gym | n | ett =gymmet,gym,gymmen | gym | спортзал |
+gymnasium | n | ett =gymnasiet,gymnasier,gymnasierna | upper secondary school | гимназия |
+gård | n | en ar | yard; farm | двор; хутор |
+hall | n | en ar | hall | прихожая, зал |
+halka | n | en x | slippery conditions | гололёд |
+halvår | n | ett 0 | half-year | полгода |
+handling | n | en ar | document; action | документ; действие |
+hemlängtan | n | en x | homesickness | тоска по дому |
+hierarki | n | en er | hierarchy | иерархия |
+historia | n | en =historien,historier,historierna | history; story | история |
+hjälp | n | en x | help | помощь |
+hosta | n | en x | cough | кашель |
+hotell | n | ett 0 | hotel | гостиница |
+humör | n | ett x | mood | настроение |
+husdjur | n | ett 0 | pet | домашнее животное |
+hushåll | n | ett 0 | household | домохозяйство, семья |
+hylla | n | en or | shelf | полка |
+hyresgäst | n | en er | tenant | арендатор, жилец |
+hår | n | ett 0 | hair | волосы |
+höjning | n | en ar | increase | повышение |
+hörn | n | ett 0 | corner | угол |
+infektion | n | en er | infection | инфекция |
+initiativ | n | ett 0 | initiative | инициатива |
+inkomst | n | en er | income | доход |
+inköp | n | ett 0 | purchase | покупка |
+internet | n | ett x | internet | интернет |
+is | n | en ar | ice | лёд |
+januari | n | en x | January | январь |
+februari | n | en x | February | февраль |
+mars | n | en x | March | март |
+april | n | en x | April | апрель |
+maj | n | en x | May | май |
+juni | n | en x | June | июнь |
+juli | n | en x | July | июль |
+augusti | n | en x | August | август |
+september | n | en x | September | сентябрь |
+oktober | n | en x | October | октябрь |
+november | n | en x | November | ноябрь |
+december | n | en x | December | декабрь |
+jansson | n | en x | Jansson (Janssons frestelse) | Янсон (запеканка) |
+jordgubbe | n | en ar | strawberry | клубника |
+journal | n | en er | medical record | медицинская карта |
+journalist | n | en er | journalist | журналист |
+julafton | n | en =julaftonen,julaftnar,julaftnarna | Christmas Eve | сочельник |
+julbord | n | ett 0 | Christmas buffet | рождественский стол |
+julklapp | n | en ar | Christmas present | рождественский подарок |
+kalender | n | en =kalendern,kalendrar,kalendrarna | calendar | календарь |
+kallelse | n | en r | summons, invitation | вызов, приглашение |
+kanel | n | en x | cinnamon | корица |
+knut | n | en ar | knot; corner (of a house) | узел; угол дома |
+konst | n | en er | art | искусство |
+kontanter | n | en =,kontanter,kontanterna | cash | наличные |
+kontantinsats | n | en er | down payment | первый взнос |
+koncentration | n | en er | concentration | концентрация |
+korridor | n | en er | corridor | коридор |
+korv | n | en ar | sausage | колбаса, сосиска |
+kostnad | n | en er | cost | расход, стоимость |
+kran | n | en ar | tap | кран |
+krans | n | en ar | wreath | венок |
+kristendom | n | en x | Christianity | христианство |
+kritik | n | en er | criticism | критика |
+kritiker | n | en 0 | critic | критик |
+kudde | n | en ar | pillow | подушка |
+kusin | n | en er | cousin | двоюродный брат/сестра |
+kvalitet | n | en er | quality | качество |
+kvart | n | en ar | quarter of an hour | четверть часа |
+kvitto | n | ett n | receipt | чек |
+kyla | n | en x | cold | холод |
+kyrka | n | en or | church | церковь |
+källare | n | en 0 | basement | подвал |
+kärl | n | ett 0 | container, bin | контейнер |
+kör | n | en er | choir | хор |
+laddare | n | en 0 | charger | зарядное устройство |
+lag | n | ett 0;laget | team | команда |
+lager | n | ett =lagret,lager,lagren | warehouse | склад |
+laktos | n | en x | lactose | лактоза |
+lampa | n | en or | lamp | лампа |
+lav | n | en ar | lichen | лишайник |
+legitimation | n | en er | ID | удостоверение личности |
+lexikon | n | ett 0 | dictionary | словарь |
+lista | n | en or | list | список |
+litteratur | n | en x | literature | литература |
+ljud | n | ett 0 | sound | звук |
+ljus | n | ett 0 | light; candle | свет; свеча |
+lucia | n | en x | Lucia | Люсия |
+lunga | n | en or | lung | лёгкое |
+lussekatt | n | en er | saffron bun | шафрановая булочка |
+lust | n | en x | desire | желание |
+lycka | n | en x | happiness, luck | счастье, удача |
+låda | n | en or | box, drawer | ящик |
+lås | n | ett 0 | lock | замок |
+lök | n | en ar | onion | лук |
+löv | n | ett 0 | leaf | лист |
+lösenord | n | ett 0 | password | пароль |
+magasin | n | ett 0 | storehouse; reservoir | склад; водохранилище |
+mark | n | en er | ground, land | земля |
+maskin | n | en er | machine | машина, аппарат |
+match | n | en er | match | матч |
+material | n | ett 0 | material | материал |
+matsäck | n | en ar | packed lunch | еда с собой |
+matte | n | en x | maths | математика |
+medborgare | n | en 0 | citizen | гражданин |
+meddelande | n | ett n | message | сообщение |
+medel | n | ett =medlet,medel,medlen | means; average | средство; средний |
+medium | n | ett =mediet,medier,medierna | medium (pl. media) | СМИ |
+mejl | n | ett 0 | email | электронное письмо |
+meny | n | en er | menu | меню |
+midnatt | n | en x | midnight | полночь |
+mikrofon | n | en er | microphone | микрофон |
+mikrovågsugn | n | en ar | microwave oven | микроволновка |
+minister | n | en =ministern,ministrar,ministrarna | minister | министр |
+minus | n | ett x | minus | минус |
+plus | n | ett x | plus | плюс |
+mobbning | n | en x | bullying | травля |
+modersmål | n | ett 0 | mother tongue | родной язык |
+morot | n | en =moroten,morötter,morötterna | carrot | морковь |
+märke | n | ett n | mark; brand | знак; марка |
+mätning | n | en ar | measurement | измерение |
+mödravård | n | en x | maternity care | женская консультация |
+mörker | n | ett =mörkret,, | darkness | темнота |
+naturvetenskap | n | en er | natural science | естественные науки |
+nivå | n | en er | level | уровень |
+norrsken | n | ett 0 | northern lights | северное сияние |
+nota | n | en or | bill | счёт (в ресторане) |
+nummer | n | ett =numret,nummer,numren | number | номер |
+nytta | n | en x | use, benefit | польза |
+nyår | n | ett 0 | New Year | Новый год |
+nät | n | ett 0 | net, internet | сеть |
+nätverk | n | ett 0 | network | сеть контактов |
+nöt | n | en =nöten,nötter,nötterna | nut | орех |
+ombud | n | ett 0 | agent; service point | представитель; пункт выдачи |
+operation | n | en er | operation | операция |
+opposition | n | en er | opposition | оппозиция |
+ordförande | n | en 0 | chair(person) | председатель |
+ordförråd | n | ett 0 | vocabulary | словарный запас |
+ort | n | en er | place, resort | населённый пункт |
+paket | n | ett 0 | parcel | посылка |
+pandemi | n | en er | pandemic | пандемия |
+papper | n | ett =pappret,papper,pappren | paper | бумага |
+par | n | ett 0 | pair, couple | пара |
+paraply | n | ett er | umbrella | зонт |
+park | n | en er | park | парк |
+parkering | n | en ar | parking | парковка |
+parti | n | ett er | party | партия |
+partikel | n | en =partikeln,partiklar,partiklarna | particle | частица |
+pass | n | ett 0 | passport | паспорт |
+pendling | n | en x | commuting | поездки на работу |
+penna | n | en or | pen | ручка |
+pensionär | n | en er | pensioner | пенсионер |
+pepparkaka | n | en or | gingerbread biscuit | имбирное печенье |
+gubbe | n | en ar | old man; figure | старик; человечек |
+period | n | en er | period | период |
+personal | n | en x | staff | персонал |
+piano | n | ett n | piano | пианино |
+pizza | n | en or | pizza | пицца |
+plan | n | en er | plan | план |
+planering | n | en ar | planning | планирование |
+plast | n | en x | plastic | пластик |
+plats | n | en er | place, seat | место |
+platå | n | en er | plateau | плато |
+plånbok | n | en =plånboken,plånböcker,plånböckerna | wallet | кошелёк |
+podd | n | en ar | podcast | подкаст |
+polis | n | en er | police | полиция |
+politik | n | en x | politics | политика |
+poäng | n | en 0 | point | очко, смысл |
+praktik | n | en er | internship; practice | стажировка; практика |
+princip | n | en er | principle | принцип |
+process | n | en er | process | процесс |
+prognos | n | en er | forecast | прогноз |
+program | n | ett =programmet,program,programmen | programme | программа |
+protokoll | n | ett 0 | minutes | протокол |
+prov | n | ett 0 | test | экзамен, проба |
+punkt | n | en er | point | пункт |
+påse | n | en ar | bag | пакет |
+rad | n | en er | row, line | ряд, строка |
+radio | n | en r | radio | радио |
+rea | n | en or | sale | распродажа |
+reda | n | en x | order (ta reda på) | порядок (ta reda på — выяснить) |
+reform | n | en er | reform | реформа |
+region | n | en er | region | регион |
+reglering | n | en ar | regulation | регулирование |
+relation | n | en er | relationship | отношение |
+ren | n | en ar | reindeer | северный олень |
+reparatör | n | en er | repairman | мастер по ремонту |
+ro | n | en x | peace, calm | покой |
+roll | n | en er | role | роль |
+roman | n | en er | novel | роман |
+ränta | n | en or | interest rate | процентная ставка |
+råd | n | ett 0 | advice; means (ha råd) | совет; средства |
+rådgivning | n | en ar | advice service | консультация |
+rån | n | ett 0 | robbery | ограбление |
+rön | n | ett 0 | finding | открытие, вывод |
+rot | n | en =roten,rötter,rötterna | root | корень |
+sallad | n | en er | salad | салат |
+salu | n | en x | sale (till salu) | продажа (till salu) |
+samband | n | ett 0 | connection | связь |
+samförstånd | n | ett x | consensus | взаимопонимание |
+sanning | n | en ar | truth | правда |
+serie | n | en r | series | сериал, серия |
+sill | n | en ar | herring | селёдка |
+sjukvård | n | en x | healthcare | здравоохранение |
+skida | n | en or | ski | лыжа |
+skidor | n | en =,skidor,skidorna | skiing | лыжи |
+skinka | n | en or | ham | ветчина |
+skrivare | n | en 0 | printer | принтер |
+skräp | n | ett x | litter, rubbish | мусор |
+skugga | n | en or | shade | тень |
+skämt | n | ett 0 | joke | шутка |
+skärgård | n | en ar | archipelago | шхеры |
+skärm | n | en ar | screen | экран |
+slut | n | ett 0 | end | конец |
+smak | n | en er | taste | вкус |
+smetana | n | en x | smetana, sour cream | сметана |
+sms | n | ett 0 | text message | смс |
+smörgås | n | en ar | sandwich | бутерброд |
+snöröjning | n | en ar | snow clearing | уборка снега |
+snötäcke | n | ett n | snow cover | снежный покров |
+soppa | n | en or | soup | суп |
+stjärna | n | en or | star | звезда |
+gosse | n | en ar | boy | мальчик |
+storlek | n | en ar | size | размер |
+storm | n | en ar | storm | буря |
+strand | n | en =stranden,stränder,stränderna | beach | пляж |
+strategi | n | en er | strategy | стратегия |
+ström | n | en =strömmen,strömmar,strömmarna | current, power | ток, электричество |
+stuga | n | en or | cottage, cabin | домик |
+stund | n | en er | while, moment | момент |
+styrka | n | en or | strength | сила |
+ställe | n | ett n | place | место |
+ställning | n | en ar | position | позиция |
+stång | n | en =stången,stänger,stängerna | pole | шест |
+summa | n | en or | sum | сумма |
+svaghet | n | en er | weakness | слабость |
+svamp | n | en ar | mushroom | гриб |
+svensk | n | en ar | Swede | швед |
+syn | n | en x | sight | зрение, вид |
+synd | n | en er | pity; sin | жаль; грех |
+system | n | ett 0 | system | система |
+sång | n | en er | song, singing | песня, пение |
+sätt | n | ett 0 | way | способ |
+sömn | n | en x | sleep | сон |
+tag | n | ett x | grip; while (ett tag) | хватка; некоторое время |
+tanke | n | en ar | thought | мысль |
+teknik | n | en er | technology, technique | техника |
+temperatur | n | en er | temperature | температура |
+termin | n | en er | term | семестр |
+text | n | en er | text; subtitles | текст; субтитры |
+tillfälle | n | ett n | opportunity, occasion | случай, возможность |
+tillstånd | n | ett 0 | condition; permit | состояние; разрешение |
+tips | n | ett 0 | tip | совет |
+tolk | n | en ar | interpreter | переводчик |
+tomte | n | en ar | Santa, elf | гном, Дед Мороз |
+tonåring | n | en ar | teenager | подросток |
+trafik | n | en x | traffic | движение (транспорта) |
+trea | n | en or | three-room flat; number three | трёшка |
+tredjedel | n | en ar | third | треть |
+trädgård | n | en ar | garden | сад |
+tröja | n | en or | jumper | свитер |
+tur | n | en er | luck; turn | удача; очередь |
+turist | n | en er | tourist | турист |
+tv | n | en x;tv:n | TV | телевизор |
+tvättid | n | en er | laundry slot | время в прачечной |
+tålamod | n | ett x | patience | терпение |
+tärna | n | en or | attendant (Lucia) | спутница (Люсии) |
+töväder | n | ett x | thaw | оттепель |
+ugn | n | en ar | oven | духовка |
+universitet | n | ett 0 | university | университет |
+uppmärksamhet | n | en x | attention | внимание |
+ursäkt | n | en er | apology; excuse | извинение |
+uttal | n | ett 0 | pronunciation | произношение |
+vab | n | en x | leave to care for a sick child | уход за больным ребёнком |
+valdeltagande | n | ett x | turnout | явка на выборы |
+vattkoppor | n | en =,vattkoppor,vattkopporna | chickenpox | ветрянка |
+vegetarian | n | en er | vegetarian | вегетарианец |
+verb | n | ett 0 | verb | глагол |
+verktyg | n | ett 0 | tool | инструмент |
+vetenskap | n | en er | science | наука |
+video | n | en r | video | видео |
+viking | n | en ar | Viking | викинг |
+virus | n | ett 0 | virus | вирус |
+vittne | n | ett n | witness | свидетель |
+välfärd | n | en x | welfare | социальное обеспечение |
+väska | n | en or | bag | сумка |
+våning | n | en ar | floor, storey | этаж |
+webb | n | en x | web | веб, сайт |
+wifi | n | ett x | wifi | вайфай |
+yrke | n | ett n | profession | профессия |
+älg | n | en ar | elk, moose | лось |
+ämne | n | ett n | subject, topic | тема, предмет |
+åska | n | en x | thunder | гром |
+årstid | n | en er | season | время года |
+överklagan | n | en =överklagan,överklaganden,överklagandena | appeal | обжалование |
+finska | n | en x | Finnish (language) | финский язык |
+ukrainska | n | en x | Ukrainian (language) | украинский язык |
+gräddfil | n | en x | soured cream | густые сливки (gräddfil) |
+risgryn | n | ett 0 | rice (grain) | рис (крупа) |
+avgång | n | en ar | departure | отправление |
+# --- adjectives
+allergisk | adj |  | allergic | аллергический |
+allvarlig | adj |  | serious | серьёзный |
+annorlunda | adj | i | different | другой, иной |
+avslappnad | adj | =avslappnat,avslappnade | relaxed | расслабленный |
+befordrad | adj | =befordrat,befordrade | promoted | повышенный (в должности) |
+brun | adj |  | brown | коричневый |
+central | adj | =centralt,centrala | central | центральный |
+delaktig | adj |  | involved | причастный |
+digital | adj | =digitalt,digitala | digital | цифровой |
+entydig | adj |  | unambiguous | однозначный |
+extra | adj | i | extra | дополнительный |
+extrem | adj | =extremt,extrema | extreme | экстремальный |
+fantastisk | adj |  | fantastic | фантастический |
+formell | adj | =formellt,formella | formal | формальный |
+fri | adj |  | free | свободный |
+fräsch | adj | =fräscht,fräscha | fresh | свежий |
+frustrerande | adj | i | frustrating | раздражающий |
+färsk | adj |  | fresh, recent | свежий |
+förkyld | adj | =förkylt,förkylda | having a cold | простуженный |
+försenad | adj | =försenat,försenade | delayed | задержанный |
+förtjust | adj | =förtjust,förtjusta | fond, delighted | в восторге |
+galen | adj | =galet,galna | mad, crazy | сумасшедший |
+giltig | adj |  | valid | действительный |
+global | adj | =globalt,globala | global | глобальный |
+gravid | adj | =gravid,gravida | pregnant | беременная |
+hemsk | adj |  | awful | ужасный |
+hjälpsam | adj | =hjälpsamt,hjälpsamma | helpful | отзывчивый |
+informell | adj | =informellt,informella | informal | неформальный |
+inställd | adj | =inställt,inställda | cancelled | отменённый |
+intensiv | adj |  | intense | интенсивный |
+intresserad | adj | =intresserat,intresserade | interested | заинтересованный |
+irriterad | adj | =irriterat,irriterade | irritated | раздражённый |
+isolerad | adj | =isolerat,isolerade | isolated | изолированный |
+jämn | adj | =jämnt,jämna | even | ровный |
+kluven | adj | =kluvet,kluvna | torn, divided | раздираемый сомнениями |
+komplicerad | adj | =komplicerat,komplicerade | complicated | сложный |
+konstruktiv | adj |  | constructive | конструктивный |
+kostnadsfri | adj | =kostnadsfritt,kostnadsfria | free of charge | бесплатный |
+kraftig | adj |  | strong, heavy | сильный |
+krånglig | adj |  | complicated | запутанный |
+kritisk | adj |  | critical | критический |
+kul | adj | i | fun | весёлый |
+kvinnlig | adj |  | female | женский |
+källkritisk | adj |  | critical of sources | критически оценивающий источники |
+livshotande | adj | i | life-threatening | опасный для жизни |
+lättläst | adj | =lättläst,lättlästa | easy to read | лёгкий для чтения |
+mätt | adj | =mätt,mätta | full (after eating) | сытый |
+märklig | adj |  | strange | странный |
+mödosam | adj | =mödosamt,mödosamma | laborious | трудоёмкий |
+mörk | adj |  | dark | тёмный |
+muntlig | adj |  | oral | устный |
+nervös | adj | =nervöst,nervösa | nervous | нервный |
+normal | adj | =normalt,normala | normal | нормальный |
+norra | adj | i | northern | северный |
+södra | adj | i | southern | южный |
+närmaste | adj | i | nearest | ближайший |
+nyanländ | adj | =nyanlänt,nyanlända | newly arrived | новоприбывший |
+nyanställd | adj | =nyanställt,nyanställda | newly employed | новый сотрудник |
+oartig | adj |  | impolite | невежливый |
+oense | adj | i | in disagreement | несогласный |
+officiell | adj | =officiellt,officiella | official | официальный |
+ojämlik | adj |  | unequal | неравный |
+okänd | adj | =okänt,okända | unknown | неизвестный |
+oskriven | adj | =oskrivet,oskrivna | unwritten | неписаный |
+pigg | adj |  | lively, alert | бодрый |
+pinsam | adj | =pinsamt,pinsamma | embarrassing | неловкий |
+platt | adj | =platt,platta | flat | плоский |
+punktlig | adj |  | punctual | пунктуальный |
+påkörd | adj | =påkört,påkörda | hit (by a vehicle) | сбитый |
+realistisk | adj |  | realistic | реалистичный |
+regional | adj | =regionalt,regionala | regional | региональный |
+resterande | adj | i | remaining | оставшийся |
+retad | adj | =retat,retade | teased | дразнимый |
+rörande | adj | i | moving, touching | трогательный |
+sen | adj | =sent,sena | late | поздний |
+självständig | adj |  | independent | самостоятельный |
+skön | adj | =skönt,sköna | nice, comfortable | приятный |
+smart | adj | =smart,smarta | smart | умный |
+solig | adj |  | sunny | солнечный |
+spännande | adj | i | exciting | увлекательный |
+stark | adj |  | strong | сильный |
+stulen | adj | =stulet,stulna | stolen | украденный |
+sällsynt | adj | =sällsynt,sällsynta | rare | редкий |
+särskild | adj | =särskilt,särskilda | special | особый |
+söt | adj | =sött,söta | sweet, cute | сладкий, милый |
+tacksam | adj | =tacksamt,tacksamma | grateful | благодарный |
+tillräcklig | adj |  | sufficient | достаточный |
+torr | adj | =torrt,torra | dry | сухой |
+trasig | adj |  | broken | сломанный |
+trevlig | adj |  | nice, pleasant | приятный |
+tunn | adj | =tunt,tunna | thin | тонкий |
+typisk | adj |  | typical | типичный |
+tyst | adj | =tyst,tysta | quiet | тихий |
+uppringd | adj | =uppringt,uppringda | called (on the phone) | которому позвонили |
+utbränd | adj | =utbränt,utbrända | burnt out | выгоревший |
+utländsk | adj |  | foreign | иностранный |
+van | adj | =vant,vana | used to | привыкший |
+viss | det | f:visst,vissa | certain, some | некоторый, определённый |
+vuxen | adj | =vuxet,vuxna | adult | взрослый |
+välkommen | adj | =välkommet,välkomna | welcome | желанный, добро пожаловать |
+värst | adj | i;värsta | worst | худший |
+yrkesverksam | adj | =yrkesverksamt,yrkesverksamma | working, professional | работающий |
+ensam | adj | =ensamt,ensamma | alone, lonely | одинокий |
+hal | adj | =halt,hala | slippery | скользкий |
+ljus | adj |  | light, bright | светлый |
+slut | adj | i | finished, sold out | закончившийся |
+återkommande | adj | i | recurring | повторяющийся |
+åldrande | adj | i | ageing | стареющий |
+överväldigande | adj | i | overwhelming | ошеломляющий |
+enda | adj | i | only, single | единственный |
+# --- other words
+allihop | pron |  | all of you/them | все вместе |
+alls | adv |  | at all | вообще, совсем |
+antingen | conj |  | either | либо |
+både | conj |  | both | и ... и |
+båda | det |  | both | оба |
+varken | conj |  | neither | ни |
+bland | prep |  | among | среди |
+betydligt | adv |  | considerably | значительно |
+dags | adv |  | time (det är dags) | пора |
+desto | adv |  | the (ju ... desto) | тем (чем ... тем) |
+detsamma | intj |  | same to you | и тебе того же |
+därefter | adv |  | after that | после этого |
+efteråt | adv |  | afterwards | после |
+emot | adv |  | against; towards | против; навстречу |
+fort | adv |  | fast | быстро |
+framme | adv |  | there, at one's destination | на месте |
+framöver | adv |  | ahead, to come | впредь, в будущем |
+förbi | adv |  | past, by | мимо |
+förr | adv |  | before, in the past | раньше |
+först | adv |  | first | сначала |
+grattis | intj |  | congratulations | поздравляю |
+ifrån | adv |  | from | из, от |
+igenom | adv |  | through | через, насквозь |
+igång | adv |  | going, started | в действии |
+ihåg | adv |  | (komma ihåg) remember | (komma ihåg) помнить |
+ingenting | pron |  | nothing | ничего |
+istället | adv | f:i stället | instead | вместо этого |
+jaha | intj |  | oh, I see | а, понятно |
+javisst | intj |  | of course | конечно |
+just | adv |  | just, exactly | как раз, именно |
+kring | prep |  | around | вокруг |
+lika | adv |  | equally, as | одинаково, так же |
+länge | adv |  | long (time) | долго |
+mest | adv | f:mesta | most | больше всего |
+noga | adv |  | carefully | тщательно |
+norr | adv |  | north | север |
+notoriskt | adv |  | notoriously | как известно |
+oj | intj |  | oh | ой |
+per | prep |  | per | в, за (каждый) |
+rakt | adv |  | straight | прямо |
+riktigt | adv |  | really, properly | по-настоящему |
+sannolikt | adv |  | probably | вероятно |
+snarare | adv |  | rather | скорее |
+still | adv |  | still (not moving) | неподвижно |
+strax | adv |  | shortly, just | сразу, вскоре |
+tusentals | adv |  | thousands of | тысячи |
+utom | prep |  | except | кроме |
+varsågod | intj |  | here you are, go ahead | пожалуйста |
+via | prep |  | via | через |
+vidare | adv |  | further, on | дальше |
+väldigt | adv |  | very | очень |
+än | conj |  | than; yet | чем; ещё |
+ändå | adv |  | still, anyway | всё же |
+i morse | adv |  | this morning | сегодня утром |
+å ena sidan | adv |  | on the one hand | с одной стороны |
+å andra sidan | adv |  | on the other hand | с другой стороны |
+på sätt och vis | adv |  | in a way | в каком-то смысле |
+överens | adv |  | in agreement | согласно, в согласии |
+sönder | adv |  | broken, to pieces | сломанный, на куски |
+flera | det |  | several | несколько |
+femte | num |  | fifth | пятый |
+sjätte | num |  | sixth | шестой |
+tionde | num |  | tenth | десятый |
+trettonde | num |  | thirteenth | тринадцатый |
+femtonde | num |  | fifteenth | пятнадцатый |
+tjugonde | num |  | twentieth | двадцатый |
+tjugofjärde | num |  | twenty-fourth | двадцать четвёртый |
+fjorton | num |  | fourteen | четырнадцать |
+arton | num |  | eighteen | восемнадцать |
+åttio | num |  | eighty | восемьдесят |
+nittio | num |  | ninety | девяносто |
+nittiofem | num |  | ninety-five | девяносто пять |
+tjugofem | num |  | twenty-five | двадцать пять |
+trettioåtta | num |  | thirty-eight | тридцать восемь |
+tvåhundra | num |  | two hundred | двести |
+femtiotal | n | ett 0 | the fifties | пятидесятые |
+sjutiden | adv |  | around seven | около семи |
+somna | v | 1 | fall asleep | засыпать |
+koll | n | en x | check, control (ha koll) | контроль (быть в курсе) |
+lärande | n | ett x | learning | обучение |
+läsning | n | en ar | reading | чтение |
+visstidsanställning | n | en ar | fixed-term employment | временная работа |
+ledning | n | en ar | management | руководство |
+länk | n | en ar | link | ссылка |
+distans | n | en er | distance | расстояние; дистанционно |
+handläggning | n | en ar | processing (of a case) | рассмотрение (дела) |
+deklaration | n | en er | tax return | декларация |
+avfall | n | ett x | waste | отходы |
+dröm | n | en =drömmen,drömmar,drömmarna | dream | мечта, сон |
+smed | n | en er | smith | кузнец, мастер |
+inskolning | n | en ar | settling-in period (preschool) | адаптация (в детсаду) |
+influensa | n | en or | flu | грипп |
+vaccin | n | ett 0 | vaccine | вакцина |
+hållplats | n | en er | stop (bus) | остановка |
+vänster | adv |  | left | налево, левый |
+höger | adv |  | right | направо, правый |
+gryta | n | en or | stew; pot | рагу; кастрюля |
+post | n | en x | post, mail | почта |
+längd | n | en er | length | длина |
+nobelpris | n | ett er | Nobel Prize | Нобелевская премия |
+kollektivtrafik | n | en x | public transport | общественный транспорт |
+kommunal | adj | =kommunalt,kommunala | municipal | коммунальный, муниципальный |
+komvux | n | ett x | adult education | образование для взрослых |
+offentlighetsprincip | n | en er | principle of public access | принцип гласности |
+dialekt | n | en er | dialect | диалект |
+ingenjör | n | en er | engineer | инженер |
+digitalisering | n | en ar | digitalisation | цифровизация |
+andrahand | n | en x | second hand (i andra hand) | вторые руки (субаренда) |
+marknad | n | en er | market | рынок |
+framtid | n | en er | future | будущее |
+renskötare | n | en 0 | reindeer herder | оленевод |
+favorit | n | en er | favourite | любимец, фаворит |
+släkting | n | en ar | relative | родственник |
+aktiv | adj |  | active | активный |
+slutligen | adv |  | finally | наконец |
+undervisning | n | en ar | teaching, tuition | преподавание, обучение |

@@ -1,0 +1,91 @@
+# topic: school
+Det är föräldramöte på torsdag klockan sex. | There is a parents' meeting on Thursday at six. | В четверг в шесть родительское собрание.
+Alla vårdnadshavare är välkomna. | All guardians are welcome. | Приглашаются все родители.
+Vi kommer att prata om skolresan. | We will talk about the school trip. | Мы поговорим о школьной поездке.
+Klassen ska åka till Skansen på fredag. | The class is going to Skansen on Friday. | В пятницу класс едет в Скансен.
+Barnen behöver ta med matsäck. | The children need to bring a packed lunch. | Детям нужно взять с собой еду.
+Glöm inte att klä barnen efter väder. | Don't forget to dress the children for the weather. | Не забудьте одеть детей по погоде.
+Måndagen den tredje är det studiedag. | Monday the third is a staff training day. | В понедельник третьего числа — день без уроков.
+Fritids är öppet som vanligt. | The after-school centre is open as usual. | Продлёнка работает как обычно.
+Anmäl frånvaro före klockan åtta. | Report absence before eight o'clock. | Сообщите об отсутствии до восьми часов.
+Frånvaro anmäls i appen. | Absence is reported in the app. | Об отсутствии сообщают в приложении.
+Min dotter har fått ett bra betyg i matte. | My daughter has got a good grade in maths. | Моя дочь получила хорошую оценку по математике.
+Han har svårt för att koncentrera sig. | He finds it hard to concentrate. | Ему трудно сосредоточиться.
+Läraren tycker att han borde läsa mer hemma. | The teacher thinks that he should read more at home. | Учительница считает, что ему стоит больше читать дома.
+Vi har utvecklingssamtal nästa vecka. | We have a progress meeting next week. | На следующей неделе у нас беседа об успеваемости.
+Hur går det för honom i skolan? | How is he doing at school? | Как у него дела в школе?
+Det går bra, men han pratar mycket på lektionerna. | It's going well, but he talks a lot in class. | Хорошо, но он много болтает на уроках.
+Hon har många kompisar i klassen. | She has many friends in the class. | У неё много друзей в классе.
+Han blev retad av några äldre elever. | He was teased by some older pupils. | Его дразнили несколько старших учеников.
+Vi har pratat med hans mentor om det. | We've talked to his form teacher about it. | Мы поговорили об этом с его классным руководителем.
+Skolan tar mobbning på stort allvar. | The school takes bullying very seriously. | Школа очень серьёзно относится к травле.
+Läxan ska vara klar till på måndag. | The homework must be done by Monday. | Домашнее задание нужно сделать к понедельнику.
+Kan du hjälpa mig med läxan? | Can you help me with my homework? | Можешь помочь мне с домашним заданием?
+Jag förstår inte den här uppgiften. | I don't understand this task. | Я не понимаю это задание.
+Läs texten och svara på frågorna. | Read the text and answer the questions. | Прочитай текст и ответь на вопросы.
+Barnen fick lära sig om vikingarna. | The children got to learn about the Vikings. | Дети изучали викингов.
+Skollunchen är gratis i Sverige. | School lunch is free in Sweden. | Школьные обеды в Швеции бесплатные.
+Idag serverades fisk och potatis. | Today fish and potatoes were served. | Сегодня подавали рыбу с картошкой.
+Förskolan stänger klockan halv sex. | The preschool closes at half past five. | Детский сад закрывается в половине шестого.
+Vem hämtar idag, du eller jag? | Who is picking up today, you or me? | Кто сегодня забирает, ты или я?
+Jag lämnar och du hämtar. | I drop off and you pick up. | Я отвожу, а ты забираешь.
+Inskolningen tar ungefär två veckor. | The settling-in period takes about two weeks. | Адаптация длится около двух недель.
+Barnen leker ute nästan varje dag. | The children play outside almost every day. | Дети играют на улице почти каждый день.
+Det finns lappar i hallen om vad som händer. | There are notes in the hall about what's happening. | В прихожей висят объявления о том, что происходит.
+Skolsköterskan vaccinerar alla barn i klass fem. | The school nurse vaccinates all children in year five. | Школьная медсестра делает прививки всем детям в пятом классе.
+Min son ska börja gymnasiet i höst. | My son is starting upper secondary school this autumn. | Мой сын осенью пойдёт в гимназию.
+Han har valt naturvetenskapsprogrammet. | He has chosen the natural science programme. | Он выбрал естественнонаучную программу.
+Det är viktigt att barn läser böcker. | It's important that children read books. | Важно, чтобы дети читали книги.
+Vi läser högt för honom varje kväll. | We read aloud to him every evening. | Мы читаем ему вслух каждый вечер.
+Biblioteket har böcker på många språk. | The library has books in many languages. | В библиотеке есть книги на многих языках.
+Barn har rätt till modersmålsundervisning. | Children have the right to mother-tongue tuition. | Дети имеют право на обучение родному языку.
+# topic: health
+Jag skulle vilja boka en tid hos läkaren. | I would like to book an appointment with the doctor. | Я хотела бы записаться к врачу.
+Vad gäller det? | What is it about? | По какому вопросу?
+Jag har haft ont i halsen i en vecka. | I've had a sore throat for a week. | У меня неделю болит горло.
+Har du feber? | Do you have a temperature? | У вас есть температура?
+Jag hade 38 grader igår. | I had a temperature of 38 yesterday. | Вчера у меня было 38.
+Hur länge har du haft de här besvären? | How long have you had these problems? | Как долго у вас эти жалобы?
+Det började i måndags. | It started last Monday. | Началось в прошлый понедельник.
+Ring 1177 om du behöver sjukvårdsrådgivning. | Call 1177 if you need medical advice. | Позвоните 1177, если нужна медицинская консультация.
+Vid akuta besvär, ring 112. | For emergencies, call 112. | В экстренных случаях звоните 112.
+Vårdcentralen öppnar klockan åtta. | The health centre opens at eight. | Поликлиника открывается в восемь.
+Jag ringde direkt när de öppnade. | I called as soon as they opened. | Я позвонила сразу, как они открылись.
+Sjuksköterskan ringde tillbaka efter en timme. | The nurse called back after an hour. | Медсестра перезвонила через час.
+Jag fick en tid redan samma dag. | I got an appointment the same day. | Меня записали в тот же день.
+Läkaren undersökte mig noggrant. | The doctor examined me carefully. | Врач тщательно меня осмотрел.
+Det är troligen en virusinfektion. | It is probably a viral infection. | Скорее всего, это вирусная инфекция.
+Antibiotika hjälper inte mot virus. | Antibiotics don't help against viruses. | Антибиотики не помогают от вирусов.
+Drick mycket vatten och vila. | Drink lots of water and rest. | Пейте много воды и отдыхайте.
+Det går över av sig självt. | It will pass by itself. | Это пройдёт само.
+Om det inte blir bättre, hör av dig igen. | If it doesn't get better, get in touch again. | Если не станет лучше, свяжитесь снова.
+Läkaren skrev ut en medicin. | The doctor prescribed a medicine. | Врач выписал лекарство.
+Receptet skickas direkt till apoteket. | The prescription is sent directly to the pharmacy. | Рецепт отправляется прямо в аптеку.
+Ta en tablett tre gånger om dagen. | Take one tablet three times a day. | Принимайте по одной таблетке три раза в день.
+Medicinen ska tas efter maten. | The medicine should be taken after meals. | Лекарство принимать после еды.
+Jag har ont i ryggen sedan jag lyfte en tung låda. | I've had back pain since I lifted a heavy box. | У меня болит спина с тех пор, как я поднял тяжёлый ящик.
+Jag har fått en remiss till en specialist. | I've got a referral to a specialist. | Мне дали направление к специалисту.
+Väntetiden är tre månader. | The waiting time is three months. | Время ожидания — три месяца.
+Patientavgiften är tvåhundra kronor. | The patient fee is two hundred kronor. | Плата за приём — двести крон.
+När man har betalat en viss summa får man frikort. | Once you have paid a certain amount you get an exemption card. | Когда заплатишь определённую сумму, получаешь карту освобождения от оплаты.
+Jag är allergisk mot nötter. | I'm allergic to nuts. | У меня аллергия на орехи.
+Jag tål inte laktos. | I'm lactose intolerant. | Я не переношу лактозу.
+Hon är gravid i sjätte månaden. | She is six months pregnant. | Она на шестом месяце беременности.
+Barnmorskan på mödravården var jättesnäll. | The midwife at the maternity clinic was really kind. | Акушерка в женской консультации была очень милой.
+Barnet har fått vattkoppor. | The child has got chickenpox. | Ребёнок заболел ветрянкой.
+Han måste vara hemma tills alla blåsor har torkat. | He has to stay at home until all the blisters have dried. | Он должен быть дома, пока не подсохнут все пузырьки.
+Jag har varit sjukskriven i två veckor. | I've been on sick leave for two weeks. | Я на больничном уже две недели.
+Läkaren sjukskrev mig på halvtid. | The doctor put me on half-time sick leave. | Врач дал мне больничный на полставки.
+Det är viktigt att få tillräckligt med sömn. | It's important to get enough sleep. | Важно высыпаться.
+Jag försöker röra på mig varje dag. | I try to get some exercise every day. | Я стараюсь двигаться каждый день.
+Jag går till gymmet två gånger i veckan. | I go to the gym twice a week. | Я хожу в спортзал два раза в неделю.
+Stress kan göra att man sover dåligt. | Stress can make you sleep badly. | Из-за стресса можно плохо спать.
+Många blir utbrända av för mycket arbete. | Many people burn out from too much work. | Многие выгорают от переработки.
+Hon har gått ner i arbetstid för att må bättre. | She has reduced her working hours to feel better. | Она сократила рабочее время, чтобы чувствовать себя лучше.
+Tandläkaren sa att jag måste borsta tänderna bättre. | The dentist said that I have to brush my teeth better. | Стоматолог сказал, что мне нужно лучше чистить зубы.
+Tandvården är gratis för barn och unga. | Dental care is free for children and young people. | Стоматология бесплатна для детей и молодёжи.
+Har du fått influensavaccin i år? | Have you had a flu vaccine this year? | Ты в этом году делала прививку от гриппа?
+Det är lätt att bli förkyld på hösten. | It's easy to catch a cold in the autumn. | Осенью легко простудиться.
+Tvätta händerna ofta. | Wash your hands often. | Чаще мойте руки.
+Stanna hemma om du är sjuk. | Stay at home if you are ill. | Если болеете, оставайтесь дома.
+Krya på dig, hoppas du mår bättre snart! | Get well, I hope you feel better soon! | Выздоравливай, надеюсь, скоро станет лучше!

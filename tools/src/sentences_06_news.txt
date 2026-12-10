@@ -1,0 +1,89 @@
+# topic: news
+Regeringen har presenterat ett nytt förslag. | The government has presented a new proposal. | Правительство представило новое предложение.
+Förslaget ska diskuteras i riksdagen nästa vecka. | The proposal is to be discussed in parliament next week. | Предложение обсудят в риксдаге на следующей неделе.
+Oppositionen är kritisk till förslaget. | The opposition is critical of the proposal. | Оппозиция критикует предложение.
+Enligt en ny undersökning är många svenskar oroliga för ekonomin. | According to a new survey, many Swedes are worried about the economy. | Согласно новому опросу, многие шведы обеспокоены экономикой.
+Arbetslösheten har ökat under året. | Unemployment has increased during the year. | За год безработица выросла.
+Räntan höjs igen. | The interest rate is being raised again. | Процентную ставку снова повышают.
+Riksbanken meddelade beslutet i morse. | The central bank announced the decision this morning. | Риксбанк объявил о решении сегодня утром.
+Många hushåll har fått det svårare. | Many households have had a harder time. | Многим семьям стало тяжелее.
+Elpriset väntas stiga i vinter. | The electricity price is expected to rise this winter. | Ожидается, что этой зимой цены на электричество вырастут.
+Det beror bland annat på kylan. | It is partly due to the cold. | Отчасти это связано с холодом.
+Kommunen planerar att bygga en ny skola. | The municipality is planning to build a new school. | Коммуна планирует построить новую школу.
+Skolan beräknas vara klar om tre år. | The school is estimated to be finished in three years. | Школу планируют завершить через три года.
+Det har snöat kraftigt i norra Sverige. | It has snowed heavily in northern Sweden. | На севере Швеции прошёл сильный снегопад.
+Flera vägar är avstängda. | Several roads are closed. | Несколько дорог перекрыто.
+SMHI varnar för halka. | The weather service warns of slippery roads. | SMHI предупреждает о гололёде.
+Tusentals hushåll saknar ström. | Thousands of households are without power. | Тысячи домов остались без электричества.
+Strömavbrottet orsakades av stormen. | The power cut was caused by the storm. | Отключение электричества было вызвано бурей.
+En man har gripits för rånet. | A man has been arrested for the robbery. | За ограбление задержан мужчина.
+Polisen söker vittnen. | The police are looking for witnesses. | Полиция ищет свидетелей.
+Olyckan inträffade strax efter midnatt. | The accident happened shortly after midnight. | Авария произошла вскоре после полуночи.
+Ingen skadades allvarligt. | Nobody was seriously injured. | Никто серьёзно не пострадал.
+Branden släcktes efter två timmar. | The fire was put out after two hours. | Пожар потушили через два часа.
+Orsaken till branden är ännu okänd. | The cause of the fire is not yet known. | Причина пожара пока неизвестна.
+Sverige vann matchen med tre mål mot ett. | Sweden won the match three goals to one. | Швеция выиграла матч со счётом три—один.
+Hon tog guld i längdskidor. | She won gold in cross-country skiing. | Она завоевала золото в лыжных гонках.
+Nobelpriset delas ut den tionde december. | The Nobel Prize is awarded on the tenth of December. | Нобелевская премия вручается десятого декабря.
+Årets pris i litteratur gick till en kvinnlig författare. | This year's literature prize went to a female author. | Премия по литературе в этом году досталась писательнице.
+Allt fler väljer att jobba hemifrån. | More and more people choose to work from home. | Всё больше людей предпочитают работать из дома.
+Allt färre läser papperstidningar. | Fewer and fewer people read paper newspapers. | Всё меньше людей читают бумажные газеты.
+De flesta får sina nyheter via mobilen. | Most people get their news via their phone. | Большинство узнаёт новости через телефон.
+Unga lyssnar mer på poddar än på radio. | Young people listen to podcasts more than to the radio. | Молодёжь слушает подкасты больше, чем радио.
+Debatten om skärmtid fortsätter. | The debate about screen time continues. | Дискуссия о времени у экрана продолжается.
+Forskare menar att barn sover sämre på grund av mobilen. | Researchers think that children sleep worse because of the phone. | Исследователи считают, что дети хуже спят из-за телефона.
+Studien visar ett tydligt samband. | The study shows a clear connection. | Исследование показывает чёткую связь.
+Andra forskare är mer tveksamma. | Other researchers are more doubtful. | Другие исследователи настроены более скептически.
+Det behövs mer forskning. | More research is needed. | Нужно больше исследований.
+Klimatet blir varmare, och det märks i Sverige också. | The climate is getting warmer, and you can tell in Sweden too. | Климат теплеет, и это заметно и в Швеции.
+Vintrarna har blivit kortare. | The winters have become shorter. | Зимы стали короче.
+Många försöker flyga mindre. | Many people try to fly less. | Многие стараются меньше летать.
+Elbilar blir allt vanligare. | Electric cars are becoming more and more common. | Электромобили становятся всё более распространёнными.
+Kollektivtrafiken behöver byggas ut. | Public transport needs to be expanded. | Общественный транспорт нужно развивать.
+Det kostar mycket men är nödvändigt. | It costs a lot but is necessary. | Это дорого, но необходимо.
+Valet hålls i september. | The election is held in September. | Выборы проходят в сентябре.
+Valdeltagandet var högt. | The turnout was high. | Явка была высокой.
+Alla som har fyllt arton får rösta. | Everyone who has turned eighteen may vote. | Голосовать может каждый, кому исполнилось восемнадцать.
+I kommunalvalet får även utländska medborgare rösta. | In municipal elections foreign citizens may also vote. | На коммунальных выборах могут голосовать и иностранные граждане.
+Partierna är oense om skatterna. | The parties disagree about taxes. | Партии расходятся во мнениях о налогах.
+Vissa vill sänka skatten, andra vill satsa mer på välfärden. | Some want to lower taxes, others want to invest more in welfare. | Одни хотят снизить налоги, другие — больше вкладывать в социальную сферу.
+Frågan är komplicerad och har ingen enkel lösning. | The issue is complicated and has no simple solution. | Вопрос сложный, простого решения нет.
+Bostadsbristen är ett stort problem i storstäderna. | The housing shortage is a big problem in the big cities. | Нехватка жилья — большая проблема в крупных городах.
+Unga har svårt att hitta en egen bostad. | Young people find it hard to find their own home. | Молодым трудно найти собственное жильё.
+Det byggs för få hyresrätter. | Too few rental flats are being built. | Строится слишком мало арендных квартир.
+Sjukvården har långa väntetider. | Healthcare has long waiting times. | В здравоохранении длинные очереди.
+Personalen säger att de inte hinner med. | The staff say that they can't keep up. | Персонал говорит, что не успевает.
+Regionen ska anställa fler sjuksköterskor. | The region is going to hire more nurses. | Регион наймёт больше медсестёр.
+Det råder brist på lärare i hela landet. | There is a shortage of teachers in the whole country. | По всей стране не хватает учителей.
+Integration är en viktig fråga för kommunen. | Integration is an important issue for the municipality. | Интеграция — важный вопрос для коммуны.
+Språket är nyckeln till arbetsmarknaden. | Language is the key to the labour market. | Язык — ключ к рынку труда.
+Många nyanlända läser svenska på SFI. | Many newcomers study Swedish at SFI. | Многие новоприбывшие учат шведский в SFI.
+Efter SFI kan man fortsätta på komvux. | After SFI you can continue at adult education. | После SFI можно продолжить учёбу в komvux.
+Utbildningen är kostnadsfri. | The education is free of charge. | Обучение бесплатное.
+Jämställdhet är en viktig del av svensk kultur. | Gender equality is an important part of Swedish culture. | Равноправие — важная часть шведской культуры.
+Båda föräldrarna tar ut föräldraledighet. | Both parents take parental leave. | Оба родителя берут отпуск по уходу за ребёнком.
+Pappor tar ut ungefär en tredjedel av dagarna. | Fathers take about a third of the days. | Отцы берут примерно треть дней.
+Sverige har en lång tradition av öppenhet. | Sweden has a long tradition of openness. | В Швеции давняя традиция открытости.
+Offentlighetsprincipen innebär att alla får läsa allmänna handlingar. | The principle of public access means that everyone may read public documents. | Принцип гласности означает, что каждый может читать официальные документы.
+Förtroendet för myndigheterna är högt i Sverige. | Trust in the authorities is high in Sweden. | Доверие к государственным органам в Швеции высокое.
+Artikeln är skriven av en känd journalist. | The article is written by a well-known journalist. | Статья написана известным журналистом.
+Rapporten publicerades i tisdags. | The report was published last Tuesday. | Доклад опубликовали во вторник.
+Uppgifterna har inte kunnat bekräftas. | The information has not been able to be confirmed. | Эти сведения не удалось подтвердить.
+Det framgår av rapporten att situationen har förbättrats. | It is clear from the report that the situation has improved. | Из доклада следует, что ситуация улучшилась.
+Kritikerna hävdar att reformen är för dyr. | Critics claim that the reform is too expensive. | Критики утверждают, что реформа слишком дорогая.
+Ministern försvarade beslutet i en intervju. | The minister defended the decision in an interview. | Министр защищал решение в интервью.
+Hon menade att det inte fanns något alternativ. | She argued that there was no alternative. | Она утверждала, что альтернативы не было.
+Beslutet har fått stor uppmärksamhet. | The decision has received a lot of attention. | Решение привлекло большое внимание.
+Många har reagerat på nyheten i sociala medier. | Many have reacted to the news on social media. | Многие отреагировали на новость в соцсетях.
+Det är viktigt att vara källkritisk. | It's important to be critical of sources. | Важно критически относиться к источникам.
+Alla nyheter är inte sanna. | Not all news is true. | Не все новости правдивы.
+Kolla alltid vem som har skrivit texten. | Always check who has written the text. | Всегда проверяй, кто написал текст.
+Trots kritiken genomfördes reformen. | Despite the criticism, the reform was carried out. | Несмотря на критику, реформу провели.
+Med tanke på kostnaderna borde man vänta. | Considering the costs, one should wait. | Учитывая расходы, стоило бы подождать.
+Å andra sidan kan det bli dyrare senare. | On the other hand, it may become more expensive later. | С другой стороны, позже это может обойтись дороже.
+Det är för tidigt att säga hur det går. | It's too early to say how it will go. | Пока рано говорить, чем всё закончится.
+Ju fler som cyklar, desto mindre trafik. | The more people cycle, the less traffic. | Чем больше людей ездит на велосипеде, тем меньше пробок.
+Ju äldre man blir, desto svårare är det att lära sig ett språk. | The older you get, the harder it is to learn a language. | Чем старше становишься, тем труднее учить язык.
+Det stämmer inte helt. | That's not entirely true. | Это не совсем так.
+Vuxna lär sig ofta snabbare i början. | Adults often learn faster at the beginning. | Взрослые часто учатся быстрее в начале.
+Det viktigaste är att man använder språket varje dag. | The most important thing is to use the language every day. | Самое главное — пользоваться языком каждый день.

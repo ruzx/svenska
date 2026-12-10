@@ -1,0 +1,162 @@
+# B2–C1 and life in Sweden
+Försäkringskassan | n | en =,, | Swedish Social Insurance Agency | Försäkringskassan (соцстрах) |
+Arbetsförmedlingen | n | en =,, | Swedish Public Employment Service | Arbetsförmedlingen (служба занятости) |
+Skatteverket | n | ett =,, | Swedish Tax Agency | Skatteverket (налоговая) |
+sjukpenning | n | en x | sickness benefit | пособие по болезни |
+föräldrapenning | n | en x | parental benefit | родительское пособие |
+föräldraledighet | n | en er | parental leave | отпуск по уходу за ребёнком |
+barnbidrag | n | ett 0 | child allowance | детское пособие |
+bostadsbidrag | n | ett 0 | housing allowance | жилищное пособие |
+läkarintyg | n | ett 0 | doctor's certificate | медицинская справка |
+karensavdrag | n | ett 0 | qualifying deduction | вычет за первый день болезни |
+handläggare | n | en 0 | case officer | сотрудник, ведущий дело |
+ärende | n | ett n | matter, case | дело, вопрос |
+beslut | n | ett 0 | decision | решение |
+ansvarig | adj |  | responsible | ответственный |
+arbetsgivare | n | en 0 | employer | работодатель |
+arbetstagare | n | en 0 | employee | работник |
+
+fack | n | ett 0 | trade union | профсоюз |
+fackförbund | n | ett 0 | trade union | профсоюз |
+uppsägning | n | en ar | dismissal, notice | увольнение |
+provanställning | n | en ar | probationary employment | испытательный срок |
+kollektivavtal | n | ett 0 | collective agreement | коллективный договор |
+friskvård | n | en x | wellness (benefit) | оздоровление (льгота) |
+övertid | n | en x | overtime | сверхурочные |
+arbetsmiljö | n | en er | working environment | условия труда |
+medarbetare | n | en 0 | co-worker | сотрудник |
+kompetens | n | en er | competence | компетенция |
+merit | n | en er | qualification, merit | достоинство, квалификация |
+CV | n | ett =CV:t,CV:n,CV:na | CV | резюме |
+
+referens | n | en er | reference | рекомендация |
+vårdnadshavare | n | en 0 | guardian | опекун, законный представитель |
+frånvaro | n | en x | absence | отсутствие |
+närvaro | n | en x | presence, attendance | присутствие |
+fritids | n | ett x | after-school centre | группа продлённого дня |
+skolsköterska | n | en or | school nurse | школьная медсестра |
+studiedag | n | en ar | teacher training day (no school) | день без уроков |
+mentor | n | en er | mentor, form teacher | классный руководитель |
+utvecklingssamtal | n | ett 0 | progress meeting | беседа о развитии ученика |
+remiss | n | en er | referral | направление |
+specialist | n | en er | specialist | специалист |
+akut | adj | =akut,akuta | acute, urgent | острый, срочный |
+akut | n | en x | emergency room | приёмный покой |
+vård | n | en x | care | уход, лечение |
+patient | n | en er | patient | пациент |
+diagnos | n | en er | diagnosis | диагноз |
+behandling | n | en ar | treatment | лечение |
+väntetid | n | en er | waiting time | время ожидания |
+egenavgift | n | en er | patient fee | плата пациента |
+frikort | n | ett 0 | exemption card | карта освобождения от оплаты |
+bostad | n | en =bostaden,bostäder,bostäderna | home, housing | жильё |
+bostadskö | n | en er | housing queue | очередь на жильё |
+andrahandskontrakt | n | ett 0 | sublet contract | договор субаренды |
+förstahandskontrakt | n | ett 0 | first-hand lease | договор аренды из первых рук |
+bostadsrätt | n | en er | co-op flat | кооперативная квартира |
+renovering | n | en ar | renovation | ремонт |
+regering | n | en ar | government | правительство |
+riksdag | n | en x | Swedish parliament | риксдаг |
+debatt | n | en er | debate | дебаты |
+utredning | n | en ar | inquiry | расследование, исследование |
+undersökning | n | en ar | survey; examination | исследование; обследование |
+rapport | n | en er | report | доклад |
+forskare | n | en 0 | researcher | исследователь |
+forskning | n | en x | research | исследование |
+studie | n | en r | study | исследование |
+utveckling | n | en ar | development | развитие |
+förändring | n | en ar | change | изменение |
+ökning | n | en ar | increase | рост |
+minskning | n | en ar | decrease | снижение |
+konsekvens | n | en er | consequence | последствие |
+åtgärd | n | en er | measure | мера |
+krav | n | ett 0 | demand, requirement | требование |
+syfte | n | ett n | purpose | цель |
+fokus | n | ett x | focus | фокус |
+hänsyn | n | en x | consideration | внимание, учёт |
+utmaning | n | en ar | challenge | вызов, трудность |
+lösning | n | en ar | solution | решение |
+uppfattning | n | en ar | view, perception | мнение, восприятие |
+argument | n | ett 0 | argument | аргумент |
+slutsats | n | en er | conclusion | вывод |
+sammanhang | n | ett 0 | context | контекст |
+jämställdhet | n | en x | gender equality | равноправие полов |
+integration | n | en x | integration | интеграция |
+mångfald | n | en x | diversity | разнообразие |
+allemansrätt | n | en x | right of public access | право свободного доступа к природе |
+hållbar | adj |  | sustainable | устойчивый |
+miljövänlig | adj |  | eco-friendly | экологичный |
+lokal | adj | =lokalt,lokala | local | местный |
+nationell | adj | =nationellt,nationella | national | национальный |
+internationell | adj | =internationellt,internationella | international | международный |
+ansenlig | adj |  | considerable | значительный |
+betydande | adj | i | significant | значительный |
+avgörande | adj | i | decisive | решающий |
+omfattande | adj | i | extensive | обширный |
+befintlig | adj |  | existing | существующий |
+tillgänglig | adj |  | available | доступный |
+lämplig | adj |  | suitable | подходящий |
+rimlig | adj |  | reasonable | разумный |
+orimlig | adj |  | unreasonable | неразумный |
+självklar | adj |  | obvious | само собой разумеющийся |
+uppenbar | adj |  | obvious | очевидный |
+osäker | adj |  | unsure | неуверенный |
+oberoende | adj | i | independent | независимый |
+beroende | adj | i | dependent | зависимый |
+flexibel | adj |  | flexible | гибкий |
+effektiv | adj |  | efficient | эффективный |
+ansträngande | adj | i | exhausting | утомительный |
+krävande | adj | i | demanding | требовательный |
+givande | adj | i | rewarding | полезный, плодотворный |
+meningsfull | adj | =meningsfullt,meningsfulla | meaningful | осмысленный |
+benägen | adj | =benäget,benägna | inclined | склонный |
+medveten | adj | =medvetet,medvetna | aware | осознающий |
+tveksam | adj | =tveksamt,tveksamma | doubtful | сомневающийся |
+bekväm | adj | =bekvämt,bekväma | comfortable | удобный |
+obekväm | adj | =obekvämt,obekväma | uncomfortable | неудобный |
+genomföra | v | =genomför,genomförde,genomfört | carry out | осуществлять |
+bedöma | v | 2a | assess | оценивать |
+uppskatta | v | 1 | appreciate; estimate | ценить; оценивать |
+framgå | v | =framgår,framgick,framgått | be evident | явствовать |
+förutsätta | v | =förutsätter,förutsatte,förutsatt | presuppose | предполагать |
+bidra | v | =bidrar,bidrog,bidragit | contribute | способствовать |
+satsa | v | 1 | invest, go for | вкладываться, делать ставку |
+införa | v | =inför,införde,infört | introduce | вводить |
+avskaffa | v | 1 | abolish | отменять |
+hävda | v | 1 | claim | утверждать |
+påstå | v | =påstår,påstod,påstått | claim | утверждать |
+ifrågasätta | v | =ifrågasätter,ifrågasatte,ifrågasatt | question | ставить под сомнение |
+undvika | v | =undviker,undvek,undvikit | avoid | избегать |
+hantera | v | 1 | handle | справляться, обращаться |
+prioritera | v | 1 | prioritise | расставлять приоритеты |
+förhandla | v | 1 | negotiate | вести переговоры |
+överväga | v | =överväger,övervägde,övervägt | consider | рассматривать |
+tveka | v | 1 | hesitate | колебаться |
+förstärka | v | 2b | strengthen | усиливать |
+försvåra | v | 1 | make more difficult | затруднять |
+underlätta | v | 1 | make easier | облегчать |
+motivera | v | 1 | motivate; justify | мотивировать; обосновывать |
+uppmärksamma | v | 1 | pay attention to | обращать внимание |
+reagera | v | 1 | react | реагировать |
+skydda | v | 1 | protect | защищать |
+rapportera | v | 1 | report | сообщать |
+publicera | v | 1 | publish | публиковать |
+meddela | v | 1 | inform | сообщать |
+uppge | v | =uppger,uppgav,uppgett | state | сообщать, указывать |
+enas | v | dep | agree | договориться |
+samarbeta | v | 1 | cooperate | сотрудничать |
+delta | v | =deltar,deltog,deltagit | take part | участвовать |
+bidrag | n | ett 0 | contribution; grant | вклад; пособие |
+omsorg | n | en er | care | забота |
+stress | n | en x | stress | стресс |
+utbrändhet | n | en x | burnout | выгорание |
+balans | n | en er | balance | баланс |
+vardag | n | en ar | everyday life | будни |
+lagom | adj | i | just right | в меру |
+mysa | v | 1 | have a cosy time | уютно проводить время |
+glädje | n | en x | joy | радость |
+oro | n | en x | worry | тревога |
+tvekan | n | en x | hesitation | колебание |
+förtroende | n | ett n | trust | доверие |
+respekt | n | en x | respect | уважение |
+öppenhet | n | en x | openness | открытость |

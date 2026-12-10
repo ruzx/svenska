@@ -1,0 +1,117 @@
+=== fk-b1 | myndigheter | B1 | Sjukskriven | On sick leave | На больничном
+Marek har haft ont i ryggen i flera veckor. || Marek has had back pain for several weeks. || У Марека уже несколько недель болит спина.
+Han jobbar på ett lager och lyfter tunga saker hela dagarna. || He works in a warehouse and lifts heavy things all day. || Он работает на складе и целыми днями поднимает тяжести.
+Till slut går han till vårdcentralen. || In the end he goes to the health centre. || В конце концов он идёт в поликлинику.
+Läkaren undersöker honom och säger att han behöver vila. || The doctor examines him and says that he needs to rest. || Врач осматривает его и говорит, что ему нужно отдохнуть.
+Hon sjukskriver honom i två veckor. || She puts him on sick leave for two weeks. || Она выписывает ему больничный на две недели.
+Den första dagen får Marek ingen ersättning, det kallas karensavdrag. || On the first day Marek gets no compensation; that is called the qualifying deduction. || За первый день Марек ничего не получает — это называется karensavdrag.
+Under de första fjorton dagarna betalar arbetsgivaren sjuklön. || For the first fourteen days the employer pays sick pay. || Первые четырнадцать дней больничные платит работодатель.
+Eftersom han är sjuk längre än en vecka måste han skicka in ett läkarintyg. || Since he is ill for more than a week, he has to send in a doctor's certificate. || Так как он болеет больше недели, ему нужно предоставить справку от врача.
+Om han fortfarande är sjuk efter två veckor kan han ansöka om sjukpenning från Försäkringskassan. || If he is still ill after two weeks, he can apply for sickness benefit from the agency. || Если через две недели он всё ещё будет болен, он может подать заявление на пособие в Försäkringskassan.
+Marek tycker att reglerna är krångliga, men hans chef förklarar hur det fungerar. || Marek thinks the rules are complicated, but his boss explains how it works. || Марек считает правила запутанными, но начальник объясняет, как всё устроено.
+? Varför går Marek till vårdcentralen? || han har ont i ryggen || han har feber || hans barn är sjukt
+? Vem betalar de första fjorton dagarna? || arbetsgivaren || Försäkringskassan || kommunen
+? Vad måste han skicka in? || ett läkarintyg || ett CV || en flyttanmälan
+W: Förklara med egna ord vad ett karensavdrag är. || Ett karensavdrag betyder att man inte får någon lön den första sjukdagen.
+=== fk-b2 | myndigheter | B2 | Brevet från Försäkringskassan | The letter from the Social Insurance Agency | Письмо из Försäkringskassan
+När Elena öppnade brevet från Försäkringskassan förstod hon först inte vad det handlade om. || When Elena opened the letter from the agency, at first she didn't understand what it was about. || Когда Елена открыла письмо из Försäkringskassan, она сначала не поняла, о чём оно.
+Språket var formellt, och meningarna var långa och fulla av ord som hon aldrig hade sett. || The language was formal, and the sentences were long and full of words she had never seen. || Язык был официальным, а предложения — длинными и полными незнакомых слов.
+Efter att ha läst det tre gånger förstod hon att hennes ansökan om bostadsbidrag hade fått avslag. || After reading it three times she understood that her application for housing allowance had been rejected. || Прочитав его три раза, она поняла, что в жилищном пособии ей отказали.
+Enligt beslutet saknades uppgifter om hennes inkomst under det senaste året. || According to the decision, information about her income over the last year was missing. || Согласно решению, не хватало сведений о её доходах за последний год.
+Längst ner i brevet stod det att beslutet kunde överklagas inom två månader. || At the bottom of the letter it said that the decision could be appealed within two months. || Внизу письма было написано, что решение можно обжаловать в течение двух месяцев.
+Elena ringde kundtjänst och fick vänta i nästan en timme innan någon svarade. || Elena called customer service and had to wait almost an hour before anyone answered. || Елена позвонила в службу поддержки и почти час ждала ответа.
+Handläggaren förklarade att det räckte att skicka in lönebesked och en kort förklaring. || The case officer explained that it was enough to send in pay slips and a short explanation. || Сотрудник объяснил, что достаточно прислать расчётные листки и короткое объяснение.
+Elena skrev sin överklagan på enkel svenska och bifogade alla papper. || Elena wrote her appeal in simple Swedish and attached all the papers. || Елена написала обжалование на простом шведском и приложила все документы.
+Sex veckor senare kom ett nytt beslut, och den här gången blev det ja. || Six weeks later a new decision came, and this time it was yes. || Через шесть недель пришло новое решение, и на этот раз положительное.
+Hon har lärt sig att man inte ska ge upp, även om breven från myndigheterna kan kännas överväldigande. || She has learned that you shouldn't give up, even if letters from the authorities can feel overwhelming. || Она поняла, что не стоит сдаваться, даже если письма от ведомств кажутся пугающими.
+? Varför fick Elena avslag först? || uppgifter om inkomsten saknades || hon bodde för långt bort || hon hade för hög lön
+? Hur lång tid hade hon på sig att överklaga? || två månader || två veckor || ett år
+? Vad lärde sig Elena? || man ska inte ge upp || man ska aldrig ringa || breven är alltid fel
+W: Vad skulle du göra om du fick ett brev från en myndighet som du inte förstod? || Jag skulle läsa det flera gånger och sedan ringa myndigheten eller be en vän om hjälp.
+=== skola-a2 | skola | A2 | Ett brev från skolan | A letter from the school | Письмо из школы
+Hej alla föräldrar! || Hello all parents! || Здравствуйте, уважаемые родители!
+På fredag ska klass tre åka till Skansen. || On Friday class three is going to Skansen. || В пятницу третий класс едет в Скансен.
+Vi åker buss från skolan klockan nio. || We go by bus from the school at nine. || Мы выезжаем на автобусе от школы в девять.
+Vi kommer tillbaka ungefär klockan två. || We will come back at about two. || Вернёмся примерно в два часа.
+Barnen behöver ta med matsäck och något att dricka. || The children need to bring a packed lunch and something to drink. || Детям нужно взять с собой еду и что-нибудь попить.
+Klä barnen efter väder, vi är ute hela dagen. || Dress the children for the weather, we are outside all day. || Одевайте детей по погоде, мы весь день будем на улице.
+Om ditt barn är allergiskt, skriv till mig. || If your child is allergic, write to me. || Если у вашего ребёнка аллергия, напишите мне.
+Fritids är öppet som vanligt efter utflykten. || The after-school centre is open as usual after the trip. || После экскурсии продлёнка работает как обычно.
+Hälsningar, Maria, lärare i klass tre. || Regards, Maria, teacher of class three. || С уважением, Мария, учитель третьего класса.
+? Vart ska klassen åka? || till Skansen || till biblioteket || till Göteborg
+? Vad ska barnen ta med? || matsäck och något att dricka || pengar || en bok
+? När kommer de tillbaka? || ungefär klockan två || klockan nio || på lördag
+W: Skriv ett kort svar till läraren om att ditt barn är allergiskt mot nötter. || Hej Maria! Min son är allergisk mot nötter. Hälsningar, Anna.
+=== skola-b1 | skola | B1 | Utvecklingssamtalet | The progress meeting | Беседа об успеваемости
+En gång per termin har skolan utvecklingssamtal med varje elev och vårdnadshavare. || Once a term the school has a progress meeting with each pupil and guardian. || Раз в семестр школа проводит беседу с каждым учеником и его родителями.
+Igår var det dags för Timurs samtal. || Yesterday it was time for Timur's meeting. || Вчера была очередь Тимура.
+Hans mentor, Anders, började med att fråga hur Timur själv tyckte att det gick. || His form teacher, Anders, began by asking how Timur himself thought it was going. || Его классный руководитель Андерс начал с вопроса, как сам Тимур оценивает свои успехи.
+Timur sa att han trivdes men att han tyckte att svenska var svårt. || Timur said that he was happy but that he found Swedish hard. || Тимур сказал, что ему нравится, но шведский даётся трудно.
+Anders höll med om att Timur behövde läsa mer, men han berömde honom för matten. || Anders agreed that Timur needed to read more, but he praised him for maths. || Андерс согласился, что Тимуру нужно больше читать, но похвалил его за математику.
+De bestämde tillsammans att Timur skulle läsa tjugo minuter varje kväll. || Together they decided that Timur would read for twenty minutes every evening. || Они вместе решили, что Тимур будет читать по двадцать минут каждый вечер.
+Timurs pappa frågade om skolan kunde erbjuda modersmålsundervisning i ryska. || Timur's dad asked if the school could offer mother-tongue tuition in Russian. || Папа Тимура спросил, может ли школа предложить уроки русского как родного.
+Anders lovade att ta reda på det och höra av sig. || Anders promised to find out and get in touch. || Андерс обещал выяснить и сообщить.
+Efter samtalet kändes det skönt att alla hade samma mål. || After the meeting it felt good that everyone had the same goal. || После беседы было приятно, что у всех одна цель.
+? Vad tyckte Timur var svårt? || svenska || matte || idrott
+? Vad bestämde de? || Timur ska läsa tjugo minuter varje kväll || Timur ska byta skola || Timur ska sluta med matte
+? Vad frågade pappan om? || modersmålsundervisning i ryska || lönen || skolresan
+W: Vad tycker du är viktigt att prata om på ett utvecklingssamtal? || Det är viktigt att prata om hur barnet trivs och vad det behöver hjälp med.
+=== skola-b2 | skola | B2 | Mobiler i skolan | Phones at school | Телефоны в школе
+Frågan om mobiltelefoner i skolan har debatterats länge i Sverige. || The question of mobile phones at school has been debated in Sweden for a long time. || Вопрос о мобильных телефонах в школе давно обсуждается в Швеции.
+Allt fler skolor har infört regler som innebär att eleverna lämnar in sina mobiler när dagen börjar. || More and more schools have introduced rules meaning that the pupils hand in their phones when the day begins. || Всё больше школ вводят правила, по которым ученики сдают телефоны в начале дня.
+Förespråkarna hävdar att mobilerna stör koncentrationen och bidrar till stress och mobbning. || Advocates claim that phones disturb concentration and contribute to stress and bullying. || Сторонники утверждают, что телефоны мешают сосредоточиться и способствуют стрессу и травле.
+De hänvisar till studier som visar att resultaten förbättras när mobilerna försvinner från klassrummet. || They refer to studies showing that results improve when phones disappear from the classroom. || Они ссылаются на исследования, показывающие, что результаты улучшаются, когда телефоны исчезают из класса.
+Kritikerna menar däremot att forskningen inte är entydig. || Critics, on the other hand, argue that the research is not unambiguous. || Критики же считают, что исследования не однозначны.
+De påpekar att mobilen också kan vara ett verktyg för lärande, till exempel för att söka information eller spela in muntliga uppgifter. || They point out that the phone can also be a tool for learning, for example to search for information or record oral tasks. || Они отмечают, что телефон может быть и инструментом обучения, например для поиска информации или записи устных заданий.
+Dessutom anser vissa att skolan borde lära eleverna att hantera tekniken i stället för att förbjuda den. || In addition, some believe that school should teach pupils to handle technology instead of banning it. || Кроме того, некоторые считают, что школа должна учить обращаться с технологиями, а не запрещать их.
+Många föräldrar är kluvna. || Many parents are torn. || Многие родители в сомнениях.
+Å ena sidan vill de att barnen ska kunna fokusera, å andra sidan vill de kunna nå dem under dagen. || On the one hand they want the children to be able to focus, on the other hand they want to be able to reach them during the day. || С одной стороны, они хотят, чтобы дети могли сосредоточиться, с другой — хотят иметь с ними связь в течение дня.
+Regeringen har nu föreslagit ett nationellt förbud, vilket har gjort debatten ännu mer intensiv. || The government has now proposed a national ban, which has made the debate even more intense. || Правительство предложило общенациональный запрет, и дебаты стали ещё острее.
+? Vad hävdar förespråkarna? || mobilerna stör koncentrationen || mobilerna förbättrar betygen || mobilerna är för dyra
+? Vad menar kritikerna? || forskningen är inte entydig || alla mobiler är farliga || skolan borde stänga
+? Varför är många föräldrar kluvna? || de vill att barnen fokuserar men också kunna nå dem || de har inga mobiler || de bryr sig inte
+W: Ska mobiler vara förbjudna i skolan? Ge två argument. || Ja, delvis. För det första stör mobilerna koncentrationen. För det andra minskar mobbningen, men eleverna borde få använda dem i undervisningen ibland.
+=== lakare-a2 | vård | A2 | Hos läkaren | At the doctor's | У врача
+Omar har ont i halsen och hosta. || Omar has a sore throat and a cough. || У Омара болит горло и кашель.
+Han ringer vårdcentralen klockan åtta. || He calls the health centre at eight. || Он звонит в поликлинику в восемь.
+En sjuksköterska ringer tillbaka och ger honom en tid. || A nurse calls back and gives him an appointment. || Медсестра перезванивает и записывает его на приём.
+Klockan två träffar han läkaren. || At two he sees the doctor. || В два он попадает к врачу.
+Läkaren tittar i hans hals och lyssnar på lungorna. || The doctor looks in his throat and listens to his lungs. || Врач смотрит его горло и слушает лёгкие.
+Det är en vanlig förkylning. || It is a common cold. || Это обычная простуда.
+Omar behöver inte antibiotika. || Omar doesn't need antibiotics. || Омару не нужны антибиотики.
+Han ska dricka mycket och vila. || He should drink a lot and rest. || Ему нужно много пить и отдыхать.
+Läkaren säger att det går över på en vecka. || The doctor says that it will pass in a week. || Врач говорит, что это пройдёт за неделю.
+Omar betalar tvåhundra kronor och går hem. || Omar pays two hundred kronor and goes home. || Омар платит двести крон и идёт домой.
+? Vad har Omar? || ont i halsen och hosta || ont i ryggen || feber och ont i magen
+? Vad säger läkaren? || det är en vanlig förkylning || han behöver antibiotika || han måste opereras
+? Hur mycket betalar han? || tvåhundra kronor || ingenting || tusen kronor
+W: Ring vårdcentralen: berätta vad du har för problem. || Hej, jag har haft ont i halsen i tre dagar och skulle vilja boka en tid.
+=== lakare-b1 | vård | B1 | Ring 1177 | Call 1177 | Позвоните 1177
+Om man blir sjuk i Sverige och inte vet vart man ska vända sig kan man ringa 1177. || If you get ill in Sweden and don't know where to turn, you can call 1177. || Если вы заболели в Швеции и не знаете, куда обратиться, можно позвонить по номеру 1177.
+Där svarar en sjuksköterska dygnet runt. || There a nurse answers around the clock. || Там круглосуточно отвечает медсестра.
+Hon ställer frågor om symtomen och bedömer hur allvarligt det är. || She asks questions about the symptoms and assesses how serious it is. || Она задаёт вопросы о симптомах и оценивает, насколько всё серьёзно.
+Ofta får man råd om hur man kan ta hand om sig själv hemma. || Often you get advice on how to take care of yourself at home. || Часто дают советы, как позаботиться о себе дома.
+Om det behövs hänvisas man till vårdcentralen eller till akuten. || If necessary, you are referred to the health centre or to the emergency department. || При необходимости направляют в поликлинику или в приёмный покой.
+Man kan också få hjälp på andra språk än svenska. || You can also get help in languages other than Swedish. || Помощь можно получить и на других языках, кроме шведского.
+På webbplatsen 1177.se finns information om sjukdomar och om hur vården fungerar. || On the website 1177.se there is information about illnesses and about how healthcare works. || На сайте 1177.se есть информация о болезнях и о том, как устроено здравоохранение.
+Där kan man också logga in och läsa sin journal. || There you can also log in and read your medical records. || Там также можно войти и прочитать свою медицинскую карту.
+Vid livshotande tillstånd ska man däremot alltid ringa 112. || In life-threatening situations, however, you should always call 112. || При угрозе жизни всегда нужно звонить 112.
+? Vem svarar när man ringer 1177? || en sjuksköterska || en läkare || polisen
+? Vad kan man göra på 1177.se? || läsa sin journal || boka flyg || betala hyran
+? När ska man ringa 112? || vid livshotande tillstånd || när man är förkyld || för att boka tid
+W: Förklara skillnaden mellan 1177 och 112. || 1177 ringer man för råd om vården. 112 ringer man när det är akut och livshotande.
+=== lakare-b2 | vård | B2 | Vården och väntetiderna | Healthcare and waiting times | Здравоохранение и очереди
+Den svenska sjukvården får ofta höga betyg för kvalitet, men väntetiderna är ett återkommande problem. || Swedish healthcare often gets high marks for quality, but waiting times are a recurring problem. || Шведское здравоохранение часто высоко оценивают за качество, но очереди — постоянная проблема.
+Enligt vårdgarantin ska man få kontakt med vårdcentralen samma dag och träffa en specialist inom nittio dagar. || According to the care guarantee you should get in contact with the health centre the same day and see a specialist within ninety days. || Согласно гарантии медпомощи, связаться с поликлиникой нужно в тот же день, а попасть к специалисту — в течение девяноста дней.
+I praktiken är det många som får vänta betydligt längre, särskilt för vissa operationer. || In practice many have to wait considerably longer, especially for certain operations. || На практике многие ждут значительно дольше, особенно некоторых операций.
+Orsakerna är flera: brist på personal, en åldrande befolkning och stora skillnader mellan regionerna. || There are several reasons: a lack of staff, an ageing population and big differences between the regions. || Причин несколько: нехватка персонала, стареющее население и большие различия между регионами.
+Eftersom vården styrs regionalt kan väntetiden för samma behandling variera kraftigt beroende på var man bor. || Since healthcare is run regionally, the waiting time for the same treatment can vary greatly depending on where you live. || Поскольку здравоохранение управляется на региональном уровне, срок ожидания одного и того же лечения может сильно различаться в зависимости от места жительства.
+Vissa väljer därför att söka vård i en annan region, vilket man har rätt till. || Some therefore choose to seek care in another region, which you have the right to do. || Поэтому некоторые обращаются за помощью в другой регион, на что имеют право.
+Andra tecknar en privat sjukvårdsförsäkring, ofta via arbetsgivaren. || Others take out private health insurance, often through their employer. || Другие оформляют частную медицинскую страховку, часто через работодателя.
+Kritiker varnar för att det leder till en vård som är ojämlik. || Critics warn that this leads to unequal care. || Критики предупреждают, что это ведёт к неравенству в медицинской помощи.
+Samtidigt pågår en digitalisering som kan underlätta, till exempel genom videosamtal med läkare. || At the same time digitalisation is under way that may help, for example through video calls with doctors. || В то же время идёт цифровизация, которая может помочь, например благодаря видеозвонкам с врачами.
+Frågan om hur vården ska organiseras kommer sannolikt att vara viktig i många val framöver. || The question of how healthcare should be organised will probably be important in many elections to come. || Вопрос о том, как организовать здравоохранение, вероятно, будет важен на многих будущих выборах.
+? Vad säger vårdgarantin om specialister? || man ska träffa en specialist inom nittio dagar || man får ingen specialist || man ska vänta ett år
+? Varför varierar väntetiderna? || vården styrs regionalt || alla läkare är privata || det beror på vädret
+? Vad varnar kritikerna för? || en ojämlik vård || för många läkare || för korta väntetider
+W: Vad tycker du är det största problemet i vården, och hur skulle det kunna lösas? || Jag tycker att väntetiderna är det största problemet. Man skulle kunna anställa fler sjuksköterskor och använda mer digital vård.

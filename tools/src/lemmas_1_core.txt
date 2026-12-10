@@ -1,0 +1,305 @@
+# lemma | pos | inflection | English | Russian | topics
+# pos: n noun, v verb, adj, adv, prep, pron, det, conj, sub (subjunction), num, intj, prt (particle/infinitive marker)
+# noun: "en ar" / "en or" / "en er" / "en r" / "en 0" / "ett 0" / "ett n" / "en x" (no plural) / "en =def,pl,defpl"
+# verb: 1 / 2a / 2b / 3 / "=present,past,supine" ; dep = deponent (-s verb)
+# adj: "" regular / i (indeclinable) / "=neuter,plural[,comparative,superlative]"
+# other: "f:extra,forms"
+jag | pron | f:mig,mej | I | я |
+du | pron | f:dig,dej | you | ты |
+han | pron | f:honom | he | он |
+hon | pron | f:henne | she | она |
+den | pron | f:det,de,dem | it; the | он/она/оно (о предмете) |
+det | pron |  | it; that; there | это; оно |
+vi | pron | f:oss | we | мы |
+ni | pron | f:er | you (plural) | вы |
+de | pron | f:dem,dom | they | они |
+man | pron |  | one, you (generic) | (безличное) люди, ты |
+sig | pron | f:sej | oneself | себя |
+min | pron | f:mitt,mina | my | мой |
+din | pron | f:ditt,dina | your | твой |
+hans | pron |  | his | его |
+hennes | pron |  | her | её |
+dess | pron |  | its | его/её (о предмете) |
+vår | pron | f:vårt,våra | our | наш |
+deras | pron |  | their | их |
+sin | pron | f:sitt,sina | his/her/their own | свой |
+er | pron | f:ert,era | your (plural) | ваш |
+vem | pron |  | who | кто |
+vad | pron |  | what | что |
+vilken | pron | f:vilket,vilka | which | какой, который |
+som | pron |  | who, which, that; as | который; как |
+någon | det | f:någons,något,några,nåt,nån,nåra | some, any, someone | кто-то, какой-то, несколько |
+ingen | det | f:inget,inga | no, nobody | никакой, никто |
+all | det | f:allt,alla | all | весь, все |
+annan | det | f:annat,andra | other | другой |
+denna | det | f:detta,dessa | this | этот |
+samma | det |  | the same | тот же |
+varje | det |  | every | каждый |
+sådan | det | f:sådant,sådana,sån,sånt,såna | such | такой |
+själv | pron | f:själva,självt | -self | сам |
+varandra | pron |  | each other | друг друга |
+en | det | f:ett | a, an; one | неопр. артикль; один |
+två | num |  | two | два |
+tre | num |  | three | три |
+fyra | num |  | four | четыре |
+fem | num |  | five | пять |
+sex | num |  | six | шесть |
+sju | num |  | seven | семь |
+åtta | num |  | eight | восемь |
+nio | num |  | nine | девять |
+tio | num |  | ten | десять |
+elva | num |  | eleven | одиннадцать |
+tolv | num |  | twelve | двенадцать |
+femton | num |  | fifteen | пятнадцать |
+tjugo | num |  | twenty | двадцать |
+trettio | num |  | thirty | тридцать |
+fyrtio | num |  | forty | сорок |
+femtio | num |  | fifty | пятьдесят |
+hundra | num |  | hundred | сто |
+tusen | num |  | thousand | тысяча |
+miljon | n | en er | million | миллион |
+första | num |  | first | первый |
+andra | num |  | second | второй |
+tredje | num |  | third | третий |
+fjärde | num |  | fourth | четвёртый |
+halv | adj | =halvt,halva | half | половинный, пол- |
+och | conj |  | and | и |
+men | conj |  | but | но |
+eller | conj |  | or | или |
+utan | conj |  | but (rather); without | а (наоборот); без |
+för | conj |  | for, because | ведь, потому что |
+så | conj |  | so | так что |
+att | sub |  | that; to (infinitive marker) | что; (частица инфинитива) |
+om | sub |  | if, whether | если, ли |
+när | sub |  | when | когда |
+eftersom | sub |  | since, because | так как, поскольку |
+därför | adv |  | therefore, that's why | поэтому |
+fast | sub |  | although | хотя |
+fastän | sub |  | although | хотя |
+medan | sub |  | while | пока, в то время как |
+innan | sub |  | before | прежде чем |
+tills | sub |  | until | пока не, до тех пор пока |
+sedan | adv | f:sen | then, afterwards; since | потом; с тех пор |
+om | prep |  | about; in (time) | о; через (время) |
+i | prep |  | in | в |
+på | prep |  | on, at | на, в |
+till | prep |  | to | к, в, до |
+från | prep |  | from | из, от |
+med | prep |  | with | с |
+av | prep |  | of, by | из, от, (кем-то) |
+för | prep |  | for; ago | для; назад |
+hos | prep |  | at (someone's place) | у (кого-то) |
+vid | prep |  | by, at | у, возле |
+under | prep |  | under; during | под; во время |
+över | prep |  | over, above | над, через |
+mellan | prep |  | between | между |
+efter | prep |  | after | после |
+före | prep |  | before | до, перед |
+utan | prep |  | without | без |
+mot | prep |  | towards, against | к, против |
+genom | prep |  | through | через, сквозь |
+bakom | prep |  | behind | за, позади |
+framför | prep |  | in front of | перед |
+bredvid | prep |  | next to | рядом с |
+runt | prep |  | around | вокруг |
+sedan | prep |  | since | с (какого-то времени) |
+inom | prep |  | within | в течение, внутри |
+utanför | prep |  | outside | снаружи, за пределами |
+enligt | prep |  | according to | согласно |
+trots | prep |  | despite | несмотря на |
+ungefär | adv |  | about, approximately | примерно |
+inte | adv | f:int | not | не |
+ju | adv |  | as you know; the... the | ведь; чем... тем |
+nog | adv |  | probably; enough | наверное; достаточно |
+väl | adv |  | surely, I suppose; well | ведь, пожалуй; хорошо |
+också | adv |  | also, too | тоже, также |
+bara | adv |  | only, just | только, просто |
+redan | adv |  | already | уже |
+fortfarande | adv |  | still | всё ещё |
+ännu | adv |  | yet, still | ещё |
+alltid | adv |  | always | всегда |
+aldrig | adv |  | never | никогда |
+ofta | adv | f:oftare,oftast | often | часто |
+ibland | adv |  | sometimes | иногда |
+sällan | adv |  | seldom | редко |
+nu | adv |  | now | сейчас |
+då | adv |  | then | тогда |
+idag | adv |  | today | сегодня |
+igår | adv |  | yesterday | вчера |
+imorgon | adv |  | tomorrow | завтра |
+ikväll | adv |  | tonight | сегодня вечером |
+inatt | adv |  | tonight, last night | этой ночью |
+snart | adv |  | soon | скоро |
+sent | adv |  | late | поздно |
+tidigt | adv |  | early | рано |
+här | adv |  | here | здесь |
+där | adv |  | there | там |
+hit | adv |  | here (to) | сюда |
+dit | adv |  | there (to) | туда |
+hem | adv |  | home (to) | домой |
+hemma | adv |  | at home | дома |
+borta | adv |  | away | далеко, отсутствует |
+ute | adv |  | outside | снаружи, на улице |
+ut | adv |  | out | наружу |
+inne | adv |  | inside | внутри |
+in | adv |  | in | внутрь |
+upp | adv |  | up | вверх |
+uppe | adv |  | up (location) | наверху |
+ner | adv | f:ned | down | вниз |
+nere | adv |  | down (location) | внизу |
+bort | adv |  | away (to) | прочь |
+fram | adv |  | forward | вперёд |
+tillbaka | adv |  | back | назад, обратно |
+kvar | adv |  | left, remaining | остаться (оставшийся) |
+igen | adv |  | again | снова |
+också | adv |  | too | тоже |
+mycket | adv |  | much, very | очень, много |
+lite | adv |  | a little | немного |
+ganska | adv |  | quite, rather | довольно |
+för | adv |  | too | слишком |
+så | adv |  | so, then | так; тогда |
+hur | adv |  | how | как |
+varför | adv |  | why | почему |
+var | adv |  | where | где |
+vart | adv |  | where (to) | куда |
+när | adv |  | when | когда |
+ja | intj |  | yes | да |
+nej | intj |  | no | нет |
+jo | intj |  | yes (contradicting) | да (на отрицательный вопрос) |
+tack | intj |  | thanks | спасибо |
+hej | intj |  | hi | привет |
+hejdå | intj | f:hej då | bye | пока |
+förlåt | intj |  | sorry | простите |
+ursäkta | intj |  | excuse me | извините |
+okej | intj |  | okay | хорошо, ладно |
+kanske | adv |  | maybe | может быть |
+verkligen | adv |  | really | действительно |
+egentligen | adv |  | actually | вообще-то, на самом деле |
+faktiskt | adv |  | actually, in fact | на самом деле, фактически |
+precis | adv |  | exactly; just | точно; только что |
+nästan | adv |  | almost | почти |
+helt | adv |  | completely | полностью |
+särskilt | adv |  | especially | особенно |
+tillsammans | adv |  | together | вместе |
+själv | adv |  | by oneself | сам |
+gärna | adv |  | gladly, willingly | охотно, с удовольствием |
+hellre | adv |  | rather | лучше, скорее |
+helst | adv |  | preferably | лучше всего |
+genast | adv |  | at once | сразу |
+direkt | adv |  | directly, right away | сразу, прямо |
+plötsligt | adv |  | suddenly | вдруг |
+äntligen | adv |  | finally | наконец |
+till slut | adv |  | in the end | в конце концов |
+förut | adv |  | before, previously | раньше |
+tyvärr | adv |  | unfortunately | к сожалению |
+annars | adv |  | otherwise | иначе |
+alltså | adv |  | so, that is | то есть, итак |
+dessutom | adv |  | besides | кроме того |
+i alla fall | adv |  | anyway | во всяком случае |
+åtminstone | adv |  | at least | по крайней мере |
+överallt | adv |  | everywhere | везде |
+ingenstans | adv |  | nowhere | нигде |
+någonstans | adv |  | somewhere | где-то |
+ihop | adv |  | together | вместе |
+hemifrån | adv |  | from home | из дома |
+längre | adv |  | longer, further | дольше, дальше |
+ens | adv |  | even | даже |
+även | adv |  | also, even | также, даже |
+till exempel | adv |  | for example | например |
+vara | v | =är,var,varit;vore | be | быть |
+ha | v | =har,hade,haft | have | иметь |
+bli | v | =blir,blev,blivit | become; will be | становиться |
+kunna | v | =kan,kunde,kunnat | can | мочь |
+vilja | v | =vill,ville,velat | want | хотеть |
+ska | v | =ska,skulle,- | shall, will | буду (будущее), должен |
+måste | v | =måste,måste,måst | must | должен |
+få | v | =får,fick,fått | get; may | получать; можно |
+böra | v | =bör,borde,bort | should | следует |
+behöva | v | 2a | need | нуждаться |
+bruka | v | 1 | usually (do) | обычно (делать) |
+låta | v | =låter,lät,låtit | let; sound | позволять; звучать |
+göra | v | =gör,gjorde,gjort | do, make | делать |
+säga | v | =säger,sa,sagt;sade | say | сказать |
+gå | v | =går,gick,gått | go, walk | идти |
+komma | v | =kommer,kom,kommit | come | приходить |
+se | v | =ser,såg,sett | see | видеть |
+ta | v | =tar,tog,tagit | take | брать |
+ge | v | =ger,gav,gett | give | давать |
+veta | v | =vet,visste,vetat | know | знать |
+tro | v | 3 | believe, think | думать, верить |
+tycka | v | =tycker,tyckte,tyckt | think (opinion) | считать, думать |
+tänka | v | 2b | think | думать |
+känna | v | =känner,kände,känt | feel; know (a person) | чувствовать; знать (кого-то) |
+finnas | v | =finns,fanns,funnits | exist, there is | существовать, иметься |
+stå | v | =står,stod,stått | stand | стоять |
+sitta | v | =sitter,satt,suttit | sit | сидеть |
+ligga | v | =ligger,låg,legat | lie | лежать |
+sätta | v | =sätter,satte,satt | put, set | ставить, сажать |
+ställa | v | =ställer,ställde,ställt | put (standing) | ставить |
+lägga | v | =lägger,la,lagt;lade | put (lying) | класть |
+hålla | v | =håller,höll,hållit | hold, keep | держать |
+heta | v | =heter,hette,hetat | be called | называться |
+bo | v | 3 | live | жить |
+leva | v | 2a | live, be alive | жить |
+äta | v | =äter,åt,ätit | eat | есть |
+dricka | v | =dricker,drack,druckit | drink | пить |
+sova | v | =sover,sov,sovit | sleep | спать |
+skriva | v | =skriver,skrev,skrivit | write | писать |
+läsa | v | 2b | read | читать |
+prata | v | 1 | talk | разговаривать |
+tala | v | 1 | speak | говорить |
+fråga | v | 1 | ask | спрашивать |
+svara | v | 1 | answer | отвечать |
+höra | v | =hör,hörde,hört | hear | слышать |
+lyssna | v | 1 | listen | слушать |
+titta | v | 1 | look | смотреть |
+förstå | v | =förstår,förstod,förstått | understand | понимать |
+lära | v | =lär,lärde,lärt | teach; learn | учить |
+plugga | v | 1 | study | учиться, зубрить |
+arbeta | v | 1 | work | работать |
+jobba | v | 1 | work | работать |
+börja | v | 1 | begin, start | начинать |
+sluta | v | 1 | stop, quit; end | прекращать; заканчивать |
+hjälpa | v | 2b | help | помогать |
+köpa | v | 2b | buy | покупать |
+sälja | v | =säljer,sålde,sålt | sell | продавать |
+betala | v | 1 | pay | платить |
+kosta | v | 1 | cost | стоить |
+öppna | v | 1 | open | открывать |
+stänga | v | 2a | close | закрывать |
+resa | v | 2b | travel | путешествовать |
+åka | v | 2b | go (by vehicle) | ехать |
+köra | v | =kör,körde,kört | drive | водить, ехать |
+springa | v | =springer,sprang,sprungit | run | бегать |
+flytta | v | 1 | move | переезжать |
+träffa | v | 1 | meet | встречать |
+ringa | v | 2a | call | звонить |
+skicka | v | 1 | send | отправлять |
+vänta | v | 1 | wait | ждать |
+hitta | v | 1 | find | находить |
+leta | v | 1 | look for | искать |
+söka | v | 2b | search; apply | искать; подавать заявку |
+försöka | v | 2b | try | пытаться |
+glömma | v | 2a | forget | забывать |
+minnas | v | =minns,mindes,mints | remember | помнить |
+hoppas | v | dep | hope | надеяться |
+älska | v | 1 | love | любить |
+gilla | v | 1 | like | нравиться |
+spela | v | 1 | play | играть |
+laga | v | 1 | cook; repair | готовить; чинить |
+handla | v | 1 | shop | делать покупки |
+städa | v | 1 | clean | убирать |
+tvätta | v | 1 | wash | стирать, мыть |
+duscha | v | 1 | shower | принимать душ |
+vakna | v | 1 | wake up | просыпаться |
+klä | v | =klär,klädde,klätt | dress | одевать |
+använda | v | =använder,använde,använt | use | использовать |
+visa | v | 1 | show | показывать |
+berätta | v | 1 | tell | рассказывать |
+förklara | v | 1 | explain | объяснять |
+kalla | v | 1 | call | называть |
+mena | v | 1 | mean | иметь в виду |
+betyda | v | =betyder,betydde,betytt | mean | значить |
+verka | v | 1 | seem | казаться |
+märka | v | 2b | notice | замечать |
+jätte | adv |  | really, very (prefix) | очень (приставка) |

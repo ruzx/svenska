@@ -1,0 +1,113 @@
+# === id | topic | level | Swedish title | English title | Russian title
+# sentence lines: sv || en || ru
+# ? question || correct answer || wrong || wrong
+# W: writing prompt || model answer
+=== fika-a2 | fika | A2 | Fika på jobbet | Fika at work | Фика на работе
+Klockan är tre på eftermiddagen. || It is three in the afternoon. || Три часа дня.
+Alla på kontoret går till köket. || Everyone in the office goes to the kitchen. || Все в офисе идут на кухню.
+Det är dags för fika. || It is time for fika. || Время фики.
+Sara har bakat kanelbullar. || Sara has baked cinnamon buns. || Сара испекла булочки с корицей.
+Ahmed kokar kaffe och Lena tar fram koppar. || Ahmed makes coffee and Lena gets out cups. || Ахмед варит кофе, а Лена достаёт чашки.
+De sitter vid ett stort bord och pratar. || They sit at a big table and talk. || Они сидят за большим столом и разговаривают.
+De pratar inte om jobbet. || They don't talk about work. || Они не говорят о работе.
+De pratar om helgen, om vädret och om en ny film. || They talk about the weekend, the weather and a new film. || Они говорят о выходных, о погоде и о новом фильме.
+Efter en kvart går alla tillbaka till sina datorer. || After a quarter of an hour everyone goes back to their computers. || Через четверть часа все возвращаются к своим компьютерам.
+Nu orkar de jobba igen. || Now they have the energy to work again. || Теперь у них снова есть силы работать.
+? Vem har bakat bullarna? || Sara || Ahmed || Lena
+? Vad pratar de om? || helgen och vädret || jobbet || pengar
+? Hur länge fikar de? || en kvart || en timme || hela eftermiddagen
+W: Vad brukar du prata om på fikan? || Jag brukar prata om helgen och om mina barn.
+=== fika-b1 | fika | B1 | Varför fikar svenskar? | Why do Swedes have fika? | Почему шведы пьют кофе?
+Många som flyttar till Sverige lär sig snabbt ett nytt ord: fika. || Many people who move to Sweden quickly learn a new word: fika. || Многие, кто переезжает в Швецию, быстро узнают новое слово: фика.
+Fika betyder att man tar en paus och dricker kaffe, ofta med något sött till. || Fika means that you take a break and drink coffee, often with something sweet. || Фика означает, что делаешь перерыв и пьёшь кофе, часто со сладким.
+Men fika är mer än kaffe och bullar. || But fika is more than coffee and buns. || Но фика — это больше, чем кофе с булочками.
+Det är ett sätt att träffa människor och lära känna varandra. || It is a way to meet people and get to know each other. || Это способ встречаться с людьми и узнавать друг друга.
+På många arbetsplatser fikar man två gånger om dagen. || At many workplaces people have fika twice a day. || На многих рабочих местах пьют кофе дважды в день.
+Chefen sitter vid samma bord som de andra. || The boss sits at the same table as the others. || Начальник сидит за тем же столом, что и остальные.
+Där kan man prata om allt möjligt, men sällan om jobbet. || There you can talk about all sorts of things, but rarely about work. || Там можно говорить обо всём, но редко о работе.
+För den som är ny är fikan ett bra tillfälle att öva svenska. || For someone who is new, fika is a good opportunity to practise Swedish. || Для новичка фика — хорошая возможность попрактиковать шведский.
+Det kan kännas svårt i början, eftersom alla pratar snabbt. || It can feel hard at first, since everyone talks fast. || Поначалу это может быть трудно, потому что все говорят быстро.
+Men om man lyssnar och ställer några frågor blir det lättare för varje gång. || But if you listen and ask a few questions, it gets easier every time. || Но если слушать и задавать вопросы, с каждым разом становится легче.
+Många säger att de har fått sina bästa kontakter på fikan. || Many say they have made their best contacts at fika. || Многие говорят, что лучшие знакомства они завели на фике.
+? Vad är fika mer än kaffe och bullar? || ett sätt att träffa människor || en sorts måltid || ett möte om jobbet
+? Var sitter chefen? || vid samma bord som de andra || i sitt eget rum || i ett annat kök
+? Varför kan fikan vara svår i början? || alla pratar snabbt || den är lång || man måste betala
+W: Hur kan fikan hjälpa någon som är ny på jobbet? || Fikan hjälper eftersom man kan lära känna kollegorna och öva svenska.
+=== fika-b2 | fika | B2 | Fikan som arbetsplatskultur | Fika as workplace culture | Фика как часть корпоративной культуры
+Att fikan är viktig på svenska arbetsplatser framgår tydligt för den som har jobbat i andra länder. || That fika is important at Swedish workplaces is obvious to anyone who has worked in other countries. || То, что фика важна на шведских рабочих местах, очевидно для тех, кто работал в других странах.
+Pausen är ofta inskriven i schemat, och det anses lite oartigt att alltid hoppa över den. || The break is often written into the schedule, and it is considered slightly impolite to always skip it. || Перерыв часто внесён в расписание, и постоянно его пропускать считается немного невежливым.
+Forskare som har studerat svensk arbetsplatskultur menar att fikan fyller flera funktioner. || Researchers who have studied Swedish workplace culture argue that fika fills several functions. || Исследователи шведской корпоративной культуры считают, что фика выполняет несколько функций.
+Den skapar en känsla av gemenskap och minskar avståndet mellan chefer och anställda. || It creates a sense of community and reduces the distance between managers and employees. || Она создаёт чувство общности и сокращает дистанцию между руководителями и сотрудниками.
+Dessutom sprids mycket information informellt, långt innan den når ett officiellt möte. || In addition, a lot of information spreads informally, long before it reaches an official meeting. || Кроме того, много информации распространяется неформально, задолго до официального совещания.
+Den som aldrig fikar riskerar alltså att missa både relationer och viktiga nyheter. || Someone who never has fika therefore risks missing both relationships and important news. || Тот, кто никогда не ходит на фику, рискует упустить и отношения, и важные новости.
+Samtidigt är fikan inte alltid så avslappnad som den ser ut. || At the same time, fika is not always as relaxed as it looks. || В то же время фика не всегда так непринуждённа, как кажется.
+Det finns oskrivna regler om vad man pratar om och hur länge man stannar. || There are unwritten rules about what you talk about and how long you stay. || Есть негласные правила о том, о чём говорят и как долго остаются.
+För en nyanländ kan det vara ansträngande att förstå skämten och de snabba bytena mellan ämnen. || For a newcomer it can be exhausting to understand the jokes and the quick changes of topic. || Новичку бывает утомительно понимать шутки и быструю смену тем.
+Ändå är rådet från de flesta som har gått igenom samma sak tydligt: gå på fikan, även när det känns obekvämt. || Still, the advice from most people who have been through the same thing is clear: go to fika, even when it feels uncomfortable. || И всё же совет большинства прошедших через это ясен: ходите на фику, даже когда неловко.
+Med tiden blir samtalen lättare, och man upptäcker att man förstår mer än man trodde. || With time the conversations become easier, and you discover that you understand more than you thought. || Со временем разговоры даются легче, и обнаруживаешь, что понимаешь больше, чем думал.
+? Vad händer med information på fikan enligt texten? || den sprids informellt || den skrivs ner i protokoll || den blir hemlig
+? Varför kan fikan vara jobbig för en nyanländ? || skämten och snabba ämnesbyten || den är för lång || man måste baka
+? Vilket råd ger texten? || gå på fikan även när det känns obekvämt || hoppa över fikan i början || prata bara om jobbet
+W: Håller du med om att fikan är viktig? Motivera ditt svar. || Ja, jag håller med, eftersom man lär känna kollegorna och får information som man annars skulle missa.
+=== jobb-a2 | jobb | A2 | Första dagen på jobbet | The first day at work | Первый день на работе
+Idag är Nadias första dag på det nya jobbet. || Today is Nadia's first day at the new job. || Сегодня первый день Нади на новой работе.
+Hon är lite nervös. || She is a bit nervous. || Она немного нервничает.
+Hon kommer till kontoret klockan åtta. || She arrives at the office at eight. || Она приходит в офис в восемь.
+Chefen heter Johan. || The boss is called Johan. || Начальника зовут Юхан.
+Han visar henne runt och presenterar henne för kollegorna. || He shows her around and introduces her to the colleagues. || Он показывает ей офис и знакомит с коллегами.
+Alla är trevliga och säger hej. || Everyone is nice and says hello. || Все приветливые и здороваются.
+Nadia får en dator och en mobil. || Nadia gets a computer and a mobile phone. || Наде дают компьютер и телефон.
+Klockan tolv äter hon lunch med två kollegor. || At twelve she has lunch with two colleagues. || В двенадцать она обедает с двумя коллегами.
+De frågar var hon kommer ifrån. || They ask where she comes from. || Они спрашивают, откуда она.
+På eftermiddagen läser hon om företaget. || In the afternoon she reads about the company. || После обеда она читает о компании.
+När hon går hem är hon trött men glad. || When she goes home she is tired but happy. || Когда она идёт домой, она уставшая, но довольная.
+? Hur känner sig Nadia på morgonen? || lite nervös || arg || ledsen
+? Vem visar henne runt? || chefen || en kund || hennes man
+? Vad gör hon på eftermiddagen? || läser om företaget || går hem || har ett möte
+W: Berätta om din första dag på ett jobb eller i en skola. || Min första dag var spännande. Jag träffade många nya människor.
+=== jobb-b1 | jobb | B1 | Anställningsintervjun | The job interview | Собеседование
+Nadia hade sökt jobbet i september, och i oktober fick hon en kallelse till intervju. || Nadia had applied for the job in September, and in October she was invited to an interview. || Надя подала заявку в сентябре, а в октябре её пригласили на собеседование.
+Hon förberedde sig noga och läste allt hon kunde om företaget. || She prepared carefully and read everything she could about the company. || Она тщательно подготовилась и прочитала о компании всё, что смогла.
+Hon övade också på att berätta om sig själv på svenska. || She also practised talking about herself in Swedish. || Она также тренировалась рассказывать о себе по-шведски.
+Intervjun började med att chefen frågade varför hon sökte just den här tjänsten. || The interview began with the manager asking why she was applying for this particular position. || Собеседование началось с того, что начальник спросил, почему она хочет именно эту должность.
+Nadia svarade att hon ville använda sin erfarenhet och samtidigt utvecklas. || Nadia answered that she wanted to use her experience and at the same time develop. || Надя ответила, что хочет применить свой опыт и одновременно развиваться.
+Sedan fick hon frågor om hur hon brukar lösa problem och samarbeta med andra. || Then she was asked how she usually solves problems and cooperates with others. || Потом её спросили, как она обычно решает проблемы и работает с другими.
+Hon gav exempel från sitt förra jobb. || She gave examples from her previous job. || Она приводила примеры с прошлой работы.
+Det svåraste var frågan om hennes svagheter. || The hardest was the question about her weaknesses. || Самым трудным был вопрос о её слабых сторонах.
+Hon sa ärligt att hon ibland tar på sig för mycket. || She said honestly that she sometimes takes on too much. || Она честно сказала, что иногда берёт на себя слишком много.
+I slutet fick hon själv ställa frågor, och hon frågade om arbetstider och utbildning. || At the end she got to ask questions herself, and she asked about working hours and training. || В конце она сама задала вопросы — о рабочем графике и обучении.
+En vecka senare ringde chefen och erbjöd henne jobbet. || A week later the manager called and offered her the job. || Через неделю начальник позвонил и предложил ей эту работу.
+? Hur förberedde sig Nadia? || hon läste om företaget och övade || hon gjorde ingenting || hon ringde chefen
+? Vilken fråga var svårast? || frågan om hennes svagheter || frågan om lönen || frågan om hennes familj
+? Vad hände en vecka senare? || hon fick jobbet || hon fick ett nej || hon fick en ny intervju
+W: Hur skulle du svara på frågan "Vilka är dina styrkor"? || Jag är noggrann och flexibel, och jag tycker om att samarbeta med andra.
+=== jobb-b2 | jobb | B2 | Platt hierarki och konsensus | Flat hierarchy and consensus | Плоская иерархия и консенсус
+Den som kommer till en svensk arbetsplats från ett land med tydligare hierarkier blir ofta förvånad. || Anyone who comes to a Swedish workplace from a country with clearer hierarchies is often surprised. || Кто приходит на шведское рабочее место из страны с более выраженной иерархией, часто удивляется.
+Man säger du till chefen, och chefen förväntar sig att medarbetarna tar egna initiativ. || You say "du" to the boss, and the boss expects the staff to take their own initiatives. || К начальнику обращаются на «ты», а начальник ждёт от сотрудников собственной инициативы.
+Beslut fattas sällan av en person ensam; i stället diskuteras frågorna tills de flesta är överens. || Decisions are rarely made by one person alone; instead the issues are discussed until most people agree. || Решения редко принимает один человек; вместо этого вопросы обсуждают, пока большинство не согласится.
+Fördelen med det här arbetssättet är att alla känner sig delaktiga och att besluten får starkt stöd. || The advantage of this way of working is that everyone feels involved and the decisions get strong support. || Преимущество такого подхода в том, что все чувствуют свою причастность и решения получают сильную поддержку.
+Nackdelen är att processen kan ta lång tid, vilket frustrerar många. || The disadvantage is that the process can take a long time, which frustrates many. || Недостаток в том, что процесс может занимать много времени, что многих раздражает.
+Dessutom är det inte alltid tydligt vem som egentligen bestämmer. || Moreover, it is not always clear who actually decides. || Кроме того, не всегда понятно, кто на самом деле принимает решения.
+För en nyanställd kan det vara svårt att veta när man förväntas säga sin åsikt och när man bör vänta. || For a new employee it can be hard to know when you are expected to give your opinion and when you should wait. || Новому сотруднику бывает трудно понять, когда от него ждут мнения, а когда лучше подождать.
+Ett vanligt råd är att ställa frågor i stället för att komma med färdiga lösningar. || A common piece of advice is to ask questions instead of offering ready-made solutions. || Распространённый совет — задавать вопросы, а не предлагать готовые решения.
+Det signalerar att man är intresserad och respekterar gruppens process. || It signals that you are interested and respect the group's process. || Это показывает, что вам интересно и что вы уважаете процесс группы.
+Samtidigt uppskattar de flesta chefer medarbetare som vågar ifrågasätta, så länge det sker på ett konstruktivt sätt. || At the same time most managers appreciate staff who dare to question things, as long as it is done constructively. || В то же время большинство руководителей ценит сотрудников, которые решаются ставить вопросы, если это делается конструктивно.
+? Hur fattas beslut ofta på svenska arbetsplatser? || efter diskussion tills de flesta är överens || av chefen ensam || genom röstning varje dag
+? Vilken nackdel nämns? || processen kan ta lång tid || lönerna är låga || ingen får säga sin åsikt
+? Vilket råd ges till nyanställda? || ställa frågor i stället för att komma med färdiga lösningar || aldrig säga något || alltid bestämma själv
+W: Vilka för- och nackdelar ser du med konsensus på jobbet? || En fördel är att alla blir hörda. En nackdel är att det tar lång tid att fatta beslut.
+=== fk-a2 | myndigheter | A2 | Barnet är sjukt | The child is ill | Ребёнок заболел
+Det är måndag morgon och Leo har feber. || It is Monday morning and Leo has a temperature. || Понедельник, утро, и у Лео температура.
+Han kan inte gå till förskolan. || He can't go to preschool. || Он не может пойти в детский сад.
+Hans mamma Irina måste stanna hemma med honom. || His mum Irina has to stay at home with him. || Его мама Ирина должна остаться с ним дома.
+I Sverige kallas det att vabba. || In Sweden this is called "vabba". || В Швеции это называется «ваббать».
+Irina ringer sin chef och säger att hon inte kan komma. || Irina calls her boss and says that she can't come. || Ирина звонит начальнику и говорит, что не может прийти.
+Sedan loggar hon in på Försäkringskassans webbplats. || Then she logs in on the Social Insurance Agency's website. || Потом она заходит на сайт Försäkringskassan.
+Där anmäler hon vab. || There she reports that she is caring for a sick child. || Там она сообщает об уходе за больным ребёнком.
+Hon får pengar för dagarna hon är hemma. || She gets money for the days she is at home. || Ей платят за дни, которые она проводит дома.
+Leo sover nästan hela dagen. || Leo sleeps almost all day. || Лео спит почти весь день.
+På onsdag är han frisk igen. || On Wednesday he is well again. || В среду он снова здоров.
+? Varför stannar Irina hemma? || Leo har feber || hon är sjuk || förskolan är stängd
+? Vem ringer hon först? || sin chef || läkaren || förskolan
+? När är Leo frisk? || på onsdag || på måndag || på fredag
+W: Vad gör du när ditt barn (eller du) blir sjukt? || Jag ringer till jobbet och stannar hemma. Sedan anmäler jag det.

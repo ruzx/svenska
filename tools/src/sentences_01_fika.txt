@@ -1,0 +1,134 @@
+# topic: fika
+# sv | en | ru
+Ska vi ta en fika? | Shall we have a coffee break? | Попьём кофе?
+Vill du ha kaffe eller te? | Would you like coffee or tea? | Хочешь кофе или чай?
+Jag tar gärna en kopp kaffe. | I'd love a cup of coffee. | Я с удовольствием выпью чашку кофе.
+Det finns bullar i köket. | There are buns in the kitchen. | На кухне есть булочки.
+Vem har bakat de här bullarna? | Who baked these buns? | Кто испёк эти булочки?
+Bullarna är jättegoda. | The buns are really tasty. | Булочки очень вкусные.
+Hur var helgen? | How was the weekend? | Как прошли выходные?
+Helgen var lugn, vi var mest hemma. | The weekend was quiet, we were mostly at home. | Выходные были спокойные, мы в основном сидели дома.
+Vad gjorde du i helgen? | What did you do at the weekend? | Что ты делала на выходных?
+I helgen var vi ute i skogen. | At the weekend we were out in the forest. | На выходных мы были в лесу.
+På lördag ska vi gå på bio. | On Saturday we're going to the cinema. | В субботу мы пойдём в кино.
+Har du några planer för helgen? | Do you have any plans for the weekend? | У тебя есть планы на выходные?
+Nej, inga särskilda planer. | No, no special plans. | Нет, ничего особенного.
+Vilket väder det är idag! | What weather it is today! | Ну и погода сегодня!
+Det har regnat hela veckan. | It has rained all week. | Всю неделю шёл дождь.
+Imorgon ska det bli sol. | Tomorrow it's supposed to be sunny. | Завтра обещают солнце.
+Det är mörkt redan klockan tre. | It's already dark at three o'clock. | Уже в три часа темно.
+På vintern saknar jag solen. | In winter I miss the sun. | Зимой мне не хватает солнца.
+Hur länge har du bott i Sverige? | How long have you lived in Sweden? | Как долго ты живёшь в Швеции?
+Jag har bott här i fem år. | I have lived here for five years. | Я живу здесь пять лет.
+Var kommer du ifrån? | Where do you come from? | Откуда ты?
+Jag kommer från Ryssland men bor i Vallentuna. | I come from Russia but live in Vallentuna. | Я из России, но живу в Валлентуне.
+Trivs du i Sverige? | Do you like living in Sweden? | Тебе нравится в Швеции?
+Ja, jag trivs bra här. | Yes, I like it here. | Да, мне здесь хорошо.
+Det tog lite tid att vänja sig. | It took a while to get used to it. | Потребовалось время, чтобы привыкнуть.
+Pratar du svenska hemma? | Do you speak Swedish at home? | Вы говорите дома по-шведски?
+Hemma pratar vi mest ryska. | At home we mostly speak Russian. | Дома мы в основном говорим по-русски.
+Din svenska är jättebra! | Your Swedish is really good! | У тебя отличный шведский!
+Tack, men jag gör fortfarande många fel. | Thanks, but I still make a lot of mistakes. | Спасибо, но я всё ещё делаю много ошибок.
+Ibland förstår jag inte när folk pratar snabbt. | Sometimes I don't understand when people talk fast. | Иногда я не понимаю, когда люди говорят быстро.
+Kan du prata lite långsammare? | Can you speak a bit more slowly? | Можешь говорить чуть медленнее?
+Vad betyder det ordet? | What does that word mean? | Что значит это слово?
+Hur säger man det på svenska? | How do you say that in Swedish? | Как это сказать по-шведски?
+Jag vet inte vad det heter. | I don't know what it's called. | Я не знаю, как это называется.
+Har du sett den nya filmen? | Have you seen the new film? | Ты видела новый фильм?
+Nej, men jag har hört att den är bra. | No, but I've heard that it's good. | Нет, но я слышала, что он хороший.
+Vad tycker du om boken? | What do you think of the book? | Что ты думаешь о книге?
+Jag tyckte att den var lite tråkig. | I thought it was a bit boring. | Мне она показалась немного скучной.
+Det låter spännande. | That sounds exciting. | Звучит интересно.
+Det låter som en bra idé. | That sounds like a good idea. | Похоже на хорошую идею.
+Vad roligt att höra! | How nice to hear! | Как приятно это слышать!
+Vad tråkigt! | What a shame! | Как жаль!
+Oj, det visste jag inte. | Oh, I didn't know that. | Ой, я этого не знал.
+Precis, det är just det jag menar. | Exactly, that's just what I mean. | Именно, это то, что я имею в виду.
+Jag håller inte riktigt med. | I don't quite agree. | Я не совсем согласен.
+Det kan man tycka. | That's one way to look at it. | Можно и так считать.
+Det beror på hur man ser det. | It depends on how you look at it. | Это зависит от того, как на это смотреть.
+Hur mår du idag? | How are you feeling today? | Как ты себя сегодня чувствуешь?
+Jag mår bra, tack. Och du? | I'm fine, thanks. And you? | Хорошо, спасибо. А ты?
+Jag är lite trött, jag sov dåligt i natt. | I'm a bit tired, I slept badly last night. | Я немного устала, плохо спала ночью.
+Barnen vaknade tidigt i morse. | The children woke up early this morning. | Дети сегодня проснулись рано.
+Hur gamla är dina barn? | How old are your children? | Сколько лет твоим детям?
+Min son är femton och går i gymnasiet. | My son is fifteen and goes to upper secondary school. | Моему сыну пятнадцать, он учится в гимназии.
+Han spelar fotboll tre gånger i veckan. | He plays football three times a week. | Он играет в футбол три раза в неделю.
+Vad gör du på fritiden? | What do you do in your free time? | Чем ты занимаешься в свободное время?
+På fritiden läser jag mycket. | In my free time I read a lot. | В свободное время я много читаю.
+Jag brukar promenera efter jobbet. | I usually go for a walk after work. | Обычно я гуляю после работы.
+Vi brukar äta middag klockan sex. | We usually have dinner at six. | Обычно мы ужинаем в шесть.
+Har du varit i Norrland? | Have you been to Norrland? | Ты бывала в Норрланде?
+Nej, men jag vill gärna åka dit. | No, but I'd really like to go there. | Нет, но очень хочу туда съездить.
+Vi var i Göteborg förra sommaren. | We were in Gothenburg last summer. | Прошлым летом мы были в Гётеборге.
+Var ska ni åka på semester? | Where are you going on holiday? | Куда вы поедете в отпуск?
+Vi ska hyra en stuga vid en sjö. | We're going to rent a cabin by a lake. | Мы снимем домик у озера.
+Det låter härligt! | That sounds lovely! | Звучит чудесно!
+Jag längtar efter sommaren. | I'm longing for the summer. | Я жду не дождусь лета.
+Kaffet är slut, ska jag koka mer? | The coffee is finished, shall I make more? | Кофе закончился, сварить ещё?
+Vill du ha mjölk i kaffet? | Do you want milk in your coffee? | Добавить молока в кофе?
+Nej tack, jag dricker det svart. | No thanks, I drink it black. | Нет, спасибо, я пью чёрный.
+Det är någon som fyller år idag. | Someone has a birthday today. | У кого-то сегодня день рождения.
+Grattis på födelsedagen! | Happy birthday! | С днём рождения!
+Vi har köpt en tårta till dig. | We've bought a cake for you. | Мы купили тебе торт.
+Vad snällt av er! | How kind of you! | Как мило с вашей стороны!
+Ska vi sätta oss vid fönstret? | Shall we sit by the window? | Сядем у окна?
+Det är så skönt att sitta här i solen. | It's so nice to sit here in the sun. | Как приятно посидеть здесь на солнце.
+Nu måste jag tyvärr gå tillbaka till jobbet. | Now I unfortunately have to go back to work. | Теперь мне, к сожалению, нужно вернуться к работе.
+Vi ses senare! | See you later! | Увидимся позже!
+Ha en trevlig helg! | Have a nice weekend! | Хороших выходных!
+Detsamma! | Same to you! | И тебе того же!
+Hälsa din fru från mig. | Say hello to your wife from me. | Передай привет жене.
+Jag hörde att du har fått nytt jobb. | I heard that you've got a new job. | Я слышала, что у тебя новая работа.
+Ja, jag börjar på måndag. | Yes, I start on Monday. | Да, я начинаю в понедельник.
+Lycka till! | Good luck! | Удачи!
+Vad jobbar du med? | What do you do for a living? | Кем ты работаешь?
+Jag jobbar som sjuksköterska på ett sjukhus. | I work as a nurse at a hospital. | Я работаю медсестрой в больнице.
+Hur länge har du jobbat där? | How long have you worked there? | Как давно ты там работаешь?
+Sedan i höstas. | Since last autumn. | С прошлой осени.
+Det är skönt att det är fredag. | It's nice that it's Friday. | Хорошо, что сегодня пятница.
+Jag ser fram emot att vila. | I'm looking forward to resting. | Жду не дождусь отдыха.
+Han är alltid sen till mötena. | He's always late for the meetings. | Он всегда опаздывает на совещания.
+Hon skrattade så att hon grät. | She laughed so much that she cried. | Она смеялась до слёз.
+Det var länge sedan vi sågs! | It's been a long time since we saw each other! | Давно не виделись!
+Du ser pigg ut idag. | You look lively today. | Ты сегодня бодро выглядишь.
+Jag har just kommit hem från semestern. | I've just come home from my holiday. | Я только что вернулась из отпуска.
+Vädret var fantastiskt hela tiden. | The weather was fantastic the whole time. | Погода всё время была отличная.
+Vi badade varje dag. | We swam every day. | Мы купались каждый день.
+Vattnet var kallt men skönt. | The water was cold but nice. | Вода была холодная, но приятная.
+Jag är inte så förtjust i kanelbullar. | I'm not that fond of cinnamon buns. | Я не очень люблю булочки с корицей.
+Smaken är som baken, delad. | Tastes differ. | О вкусах не спорят.
+Det gör inget. | It doesn't matter. | Ничего страшного.
+Ingen fara! | No problem! | Ничего страшного!
+Vad kul att du kunde komma! | How nice that you could come! | Как здорово, что ты смогла прийти!
+Får jag sitta här? | May I sit here? | Можно мне здесь сесть?
+Javisst, varsågod. | Of course, go ahead. | Конечно, пожалуйста.
+Tack för senast! | Thanks for last time! | Спасибо за прошлую встречу!
+Det var trevligt att träffas. | It was nice meeting you. | Было приятно встретиться.
+Vi borde ses oftare. | We should see each other more often. | Нам надо чаще видеться.
+Vad sägs om nästa fredag? | How about next Friday? | Как насчёт следующей пятницы?
+Det passar mig bra. | That suits me well. | Мне это подходит.
+Jag kan tyvärr inte på fredag. | Unfortunately I can't on Friday. | К сожалению, в пятницу я не могу.
+Hör av dig när du har tid. | Get in touch when you have time. | Напиши, когда будет время.
+Jag har inte hunnit läsa ditt meddelande. | I haven't had time to read your message. | Я не успела прочитать твоё сообщение.
+Hon pratar alltid om sina barn. | She always talks about her children. | Она всегда говорит о своих детях.
+Han bjöd på kaffe och kakor. | He treated us to coffee and biscuits. | Он угостил нас кофе с печеньем.
+Det är min tur att bjuda. | It's my turn to pay. | Моя очередь угощать.
+Ska vi dela på notan? | Shall we split the bill? | Разделим счёт?
+Jag har glömt min plånbok hemma. | I've left my wallet at home. | Я забыла кошелёк дома.
+Det gör inget, jag betalar. | Never mind, I'll pay. | Ничего, я заплачу.
+Tack så mycket, nästa gång är det jag som bjuder. | Thank you very much, next time it's on me. | Большое спасибо, в следующий раз угощаю я.
+När jag kom till Sverige kunde jag ingen svenska. | When I came to Sweden I didn't know any Swedish. | Когда я приехала в Швецию, я совсем не знала шведского.
+Nu förstår jag nästan allt. | Now I understand almost everything. | Теперь я понимаю почти всё.
+Det svåraste är att prata i telefon. | The hardest thing is talking on the phone. | Самое трудное — говорить по телефону.
+Man lär sig mycket genom att prata med folk. | You learn a lot by talking to people. | Многому учишься, разговаривая с людьми.
+Svenskar är ofta lite blyga i början. | Swedes are often a bit shy at first. | Шведы поначалу часто немного стеснительны.
+När man väl lär känna dem är de väldigt snälla. | Once you get to know them, they are very kind. | Когда узнаёшь их ближе, они очень добрые.
+Det är vanligt att ta av sig skorna i hallen. | It's common to take your shoes off in the hall. | Принято снимать обувь в прихожей.
+Man ska inte komma för tidigt. | You shouldn't arrive too early. | Не стоит приходить слишком рано.
+På midsommar äter man sill och jordgubbar. | At Midsummer people eat herring and strawberries. | На праздник середины лета едят селёдку и клубнику.
+Vi dansade runt midsommarstången. | We danced around the maypole. | Мы танцевали вокруг майского шеста.
+Till jul brukar vi äta skinka. | At Christmas we usually eat ham. | На Рождество мы обычно едим ветчину.
+Lucia firas den trettonde december. | Lucia is celebrated on the thirteenth of December. | День святой Люсии отмечают тринадцатого декабря.
+Hon sjöng så vackert att alla blev tysta. | She sang so beautifully that everyone went quiet. | Она пела так красиво, что все замолчали.
+Det var den bästa fika jag har haft! | That was the best fika I've had! | Это была лучшая фика в моей жизни!

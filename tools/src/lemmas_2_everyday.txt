@@ -1,0 +1,273 @@
+# everyday vocabulary (A1–A2): people, home, time, food, town
+människa | n | en or | human, person | человек |
+person | n | en er | person | человек, личность |
+man | n | en =mannen,män,männen | man | мужчина |
+kvinna | n | en or | woman | женщина |
+barn | n | ett 0 | child | ребёнок |
+pojke | n | en ar | boy | мальчик |
+flicka | n | en or | girl | девочка |
+tjej | n | en er | girl | девушка, девчонка |
+kille | n | en ar | guy | парень |
+familj | n | en er | family | семья |
+förälder | n | en =föräldern,föräldrar,föräldrarna | parent | родитель |
+mamma | n | en or | mum | мама |
+pappa | n | en or | dad | папа |
+mor | n | en =modern,mödrar,mödrarna | mother | мать |
+far | n | en =fadern,fäder,fäderna | father | отец |
+son | n | en =sonen,söner,sönerna | son | сын |
+dotter | n | en =dottern,döttrar,döttrarna | daughter | дочь |
+bror | n | en =brodern,bröder,bröderna | brother | брат |
+syster | n | en =systern,systrar,systrarna | sister | сестра |
+fru | n | en ar | wife | жена |
+man | n | en =mannen,män,männen | husband | муж |
+sambo | n | en r | partner (living together) | сожитель(ница) |
+vän | n | en =vännen,vänner,vännerna | friend | друг |
+kompis | n | en ar | friend, mate | приятель |
+granne | n | en ar | neighbour | сосед |
+kollega | n | en or | colleague | коллега |
+chef | n | en er | boss | начальник |
+namn | n | ett 0 | name | имя |
+år | n | ett 0 | year | год |
+månad | n | en er | month | месяц |
+vecka | n | en or | week | неделя |
+dag | n | en ar;dagars | day | день |
+timme | n | en ar | hour | час |
+minut | n | en er | minute | минута |
+sekund | n | en er | second | секунда |
+morgon | n | en =morgonen,morgnar,morgnarna | morning | утро |
+förmiddag | n | en ar | late morning | первая половина дня |
+eftermiddag | n | en ar | afternoon | вторая половина дня |
+kväll | n | en ar | evening | вечер |
+natt | n | en =natten,nätter,nätterna | night | ночь |
+helg | n | en er | weekend; holiday | выходные; праздник |
+tid | n | en er | time | время |
+gång | n | en er | time (occasion) | раз |
+klocka | n | en or | clock; o'clock | часы; (который) час |
+måndag | n | en ar;måndags | Monday | понедельник |
+tisdag | n | en ar;tisdags | Tuesday | вторник |
+onsdag | n | en ar | Wednesday | среда |
+torsdag | n | en ar | Thursday | четверг |
+fredag | n | en ar;fredags | Friday | пятница |
+lördag | n | en ar | Saturday | суббота |
+söndag | n | en ar | Sunday | воскресенье |
+vår | n | en ar | spring | весна |
+sommar | n | en =sommaren,somrar,somrarna;somras | summer | лето |
+höst | n | en ar;höstas | autumn | осень |
+vinter | n | en =vintern,vintrar,vintrarna | winter | зима |
+hus | n | ett 0 | house | дом |
+hem | n | ett =hemmet,hem,hemmen | home | дом (родной) |
+lägenhet | n | en er | flat, apartment | квартира |
+rum | n | ett 0 | room | комната |
+kök | n | ett 0 | kitchen | кухня |
+badrum | n | ett 0 | bathroom | ванная |
+sovrum | n | ett 0 | bedroom | спальня |
+vardagsrum | n | ett 0 | living room | гостиная |
+dörr | n | en ar | door | дверь |
+fönster | n | ett =fönstret,fönster,fönstren | window | окно |
+bord | n | ett 0 | table | стол |
+stol | n | en ar | chair | стул |
+säng | n | en ar | bed | кровать |
+soffa | n | en or | sofa | диван |
+nyckel | n | en =nyckeln,nycklar,nycklarna | key | ключ |
+trappa | n | en or | stairs | лестница |
+hiss | n | en ar | lift | лифт |
+golv | n | ett 0 | floor | пол |
+vägg | n | en ar | wall | стена |
+tak | n | ett 0 | roof; ceiling | крыша; потолок |
+mat | n | en x | food | еда |
+frukost | n | en ar | breakfast | завтрак |
+lunch | n | en er | lunch | обед |
+middag | n | en ar | dinner | ужин |
+kaffe | n | ett x | coffee | кофе |
+te | n | ett x | tea | чай |
+vatten | n | ett =vattnet,vatten,vattnen | water | вода |
+mjölk | n | en x | milk | молоко |
+bröd | n | ett 0 | bread | хлеб |
+smör | n | ett x | butter | масло |
+ost | n | en ar | cheese | сыр |
+ägg | n | ett 0 | egg | яйцо |
+kött | n | ett x | meat | мясо |
+fisk | n | en ar | fish | рыба |
+kyckling | n | en ar | chicken | курица |
+potatis | n | en ar | potato | картофель |
+grönsak | n | en er | vegetable | овощ |
+frukt | n | en er | fruit | фрукт |
+äpple | n | ett n | apple | яблоко |
+bulle | n | en ar | bun | булочка |
+kaka | n | en or | cake, biscuit | пирожное, печенье |
+tårta | n | en or | cake (layer cake) | торт |
+socker | n | ett =sockret,, | sugar | сахар |
+salt | n | ett x | salt | соль |
+glas | n | ett 0 | glass | стакан |
+kopp | n | en ar | cup | чашка |
+tallrik | n | en ar | plate | тарелка |
+kniv | n | en ar | knife | нож |
+gaffel | n | en =gaffeln,gafflar,gafflarna | fork | вилка |
+sked | n | en ar | spoon | ложка |
+stad | n | en =staden,städer,städerna;stan | town, city | город |
+land | n | ett =landet,länder,länderna | country | страна |
+gata | n | en or | street | улица |
+väg | n | en ar | road, way | дорога |
+affär | n | en er | shop | магазин |
+butik | n | en er | shop | магазин |
+restaurang | n | en er | restaurant | ресторан |
+kafé | n | ett =kaféet,kaféer,kaféerna | café | кафе |
+bank | n | en er | bank | банк |
+apotek | n | ett 0 | pharmacy | аптека |
+bibliotek | n | ett 0 | library | библиотека |
+skola | n | en or | school | школа |
+förskola | n | en or | preschool | детский сад |
+sjukhus | n | ett 0 | hospital | больница |
+station | n | en er | station | станция, вокзал |
+buss | n | en ar | bus | автобус |
+tåg | n | ett 0 | train | поезд |
+tunnelbana | n | en or | underground, metro | метро |
+bil | n | en ar | car | машина |
+cykel | n | en =cykeln,cyklar,cyklarna | bicycle | велосипед |
+flyg | n | ett 0 | flight, plane | самолёт, рейс |
+biljett | n | en er | ticket | билет |
+pengar | n | en =pengen,pengar,pengarna | money | деньги |
+krona | n | en or | crown (SEK) | крона |
+pris | n | ett er | price; prize | цена; приз |
+kort | n | ett 0 | card | карта, открытка |
+telefon | n | en er | telephone | телефон |
+mobil | n | en er | mobile phone | мобильный |
+dator | n | en er | computer | компьютер |
+bok | n | en =boken,böcker,böckerna | book | книга |
+tidning | n | en ar | newspaper | газета |
+brev | n | ett 0 | letter | письмо |
+väder | n | ett =vädret,väder,vädren | weather | погода |
+sol | n | en ar | sun | солнце |
+regn | n | ett x | rain | дождь |
+snö | n | en x | snow | снег |
+vind | n | en ar | wind | ветер |
+kläder | n | en =,kläder,kläderna | clothes | одежда |
+jacka | n | en or | jacket | куртка |
+sko | n | en r | shoe | ботинок, туфля |
+mössa | n | en or | hat, beanie | шапка |
+kropp | n | en ar | body | тело |
+huvud | n | ett =huvudet,huvuden,huvudena | head | голова |
+hand | n | en =handen,händer,händerna | hand | рука (кисть) |
+fot | n | en =foten,fötter,fötterna | foot | нога (ступня) |
+ben | n | ett 0 | leg; bone | нога; кость |
+arm | n | en ar | arm | рука |
+öga | n | ett =ögat,ögon,ögonen | eye | глаз |
+öra | n | ett =örat,öron,öronen | ear | ухо |
+mage | n | en ar | stomach | живот |
+rygg | n | en ar | back | спина |
+hals | n | en ar | throat, neck | горло, шея |
+tand | n | en =tanden,tänder,tänderna | tooth | зуб |
+hund | n | en ar | dog | собака |
+katt | n | en er | cat | кошка |
+djur | n | ett 0 | animal | животное |
+fågel | n | en =fågeln,fåglar,fåglarna | bird | птица |
+träd | n | ett 0 | tree | дерево |
+blomma | n | en or | flower | цветок |
+skog | n | en ar | forest | лес |
+sjö | n | en ar | lake | озеро |
+hav | n | ett 0 | sea | море |
+berg | n | ett 0 | mountain | гора |
+ö | n | en ar | island | остров |
+fika | n | en x | coffee break | фика, перерыв на кофе |
+fika | v | 1 | have a coffee break | пить кофе (с угощением) |
+sak | n | en er | thing | вещь, дело |
+grej | n | en er | thing, stuff | штука |
+del | n | en ar | part | часть |
+bit | n | en ar | piece, bit | кусок |
+sida | n | en or | side; page | сторона; страница |
+ord | n | ett 0 | word | слово |
+mening | n | en ar | sentence; meaning | предложение; смысл |
+språk | n | ett 0 | language | язык |
+svenska | n | en x | Swedish (language) | шведский язык |
+engelska | n | en x | English (language) | английский язык |
+ryska | n | en x | Russian (language) | русский язык |
+fråga | n | en or | question | вопрос |
+svar | n | ett 0 | answer | ответ |
+problem | n | ett 0 | problem | проблема |
+idé | n | en er | idea | идея |
+exempel | n | ett =exemplet,exempel,exemplen | example | пример |
+bild | n | en er | picture | картинка, фото |
+film | n | en er | film | фильм |
+musik | n | en x | music | музыка |
+spel | n | ett 0 | game | игра |
+fest | n | en er | party | вечеринка |
+present | n | en er | present, gift | подарок |
+semester | n | en =semestern,semestrar,semestrarna | holiday, vacation | отпуск |
+resa | n | en or | trip, journey | поездка |
+stor | adj | =stort,stora,större,störst | big | большой |
+liten | adj | =litet,små,mindre,minst | small | маленький |
+lilla | adj |  | little (definite) | маленький (опред. форма) |
+ny | adj |  | new | новый |
+gammal | adj | =gammalt,gamla,äldre,äldst | old | старый |
+ung | adj | =ungt,unga,yngre,yngst | young | молодой |
+bra | adj | =bra,bra,bättre,bäst | good | хороший |
+dålig | adj | =dåligt,dåliga,sämre,sämst | bad | плохой |
+god | adj | =gott,goda,godare,godast | good, tasty | хороший, вкусный |
+fin | adj |  | nice, fine | красивый, хороший |
+snäll | adj |  | kind | добрый |
+glad | adj |  | happy, glad | радостный |
+ledsen | adj | =ledset,ledsna | sad, sorry | грустный |
+trött | adj | =trött,trötta | tired | усталый |
+sjuk | adj |  | ill, sick | больной |
+frisk | adj |  | healthy | здоровый |
+hungrig | adj |  | hungry | голодный |
+varm | adj |  | warm, hot | тёплый, горячий |
+kall | adj |  | cold | холодный |
+lång | adj | =långt,långa,längre,längst | long; tall | длинный; высокий |
+kort | adj | =kort,korta | short | короткий |
+hög | adj | =högt,höga,högre,högst | high, tall; loud | высокий; громкий |
+låg | adj | =lågt,låga,lägre,lägst | low | низкий |
+tung | adj | =tungt,tunga,tyngre,tyngst | heavy | тяжёлый |
+lätt | adj | =lätt,lätta | easy; light | лёгкий |
+svår | adj |  | difficult | трудный |
+enkel | adj |  | simple | простой |
+viktig | adj |  | important | важный |
+rolig | adj |  | fun, funny | весёлый, интересный |
+tråkig | adj |  | boring | скучный |
+intressant | adj | =intressant,intressanta | interesting | интересный |
+vacker | adj |  | beautiful | красивый |
+ful | adj |  | ugly | некрасивый |
+dyr | adj |  | expensive | дорогой |
+billig | adj |  | cheap | дешёвый |
+gratis | adj | i | free (of charge) | бесплатный |
+ledig | adj |  | free, off (work) | свободный |
+upptagen | adj | =upptaget,upptagna | busy | занятый |
+öppen | adj |  | open | открытый |
+stängd | adj | =stängt,stängda | closed | закрытый |
+full | adj | =fullt,fulla | full | полный |
+tom | adj | =tomt,tomma | empty | пустой |
+rätt | adj | =rätt,rätta | right, correct | правильный |
+fel | adj | i | wrong | неправильный |
+sann | adj | =sant,sanna | true | правдивый |
+säker | adj |  | sure, safe | уверенный, безопасный |
+nöjd | adj | =nöjt,nöjda | satisfied | довольный |
+rädd | adj | =rätt,rädda | afraid | испуганный |
+arg | adj |  | angry | злой, сердитый |
+lugn | adj |  | calm | спокойный |
+snabb | adj |  | fast | быстрый |
+långsam | adj | =långsamt,långsamma,långsammare,långsammast | slow | медленный |
+nära | adj | i | close, near | близкий |
+långt | adv |  | far | далеко |
+röd | adj |  | red | красный |
+blå | adj | =blått,blå | blue | синий |
+grön | adj |  | green | зелёный |
+gul | adj |  | yellow | жёлтый |
+svart | adj | =svart,svarta | black | чёрный |
+vit | adj | =vitt,vita | white | белый |
+grå | adj | =grått,grå | grey | серый |
+svensk | adj |  | Swedish | шведский |
+rysk | adj |  | Russian | русский |
+egen | adj | =eget,egna | own | собственный |
+hel | adj |  | whole | целый |
+nästa | adj | i | next | следующий |
+sista | adj | i | last | последний |
+förra | adj | i | last, previous | прошлый |
+vanlig | adj |  | common, usual | обычный |
+möjlig | adj |  | possible | возможный |
+olika | adj | i | different | разный |
+klar | adj |  | ready, done; clear | готовый; ясный |
+färdig | adj |  | finished, ready | готовый |
+mycket | det | f:mer,mest | much | много |
+många | det | f:fler,flest,flesta | many | много (исчисл.) |
+få | det | f:färre,färst | few | мало, немногие |
+lite | det | f:mindre,minst | a little, little | немного |
