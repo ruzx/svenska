@@ -1,7 +1,7 @@
 // Service worker: the whole site works offline (data and any generated audio are pre-cached).
 // Code & data: network first (fresh when online). Media: cache first.
 // Bump VERSION after publishing changes (tools/list_files.py does it for you).
-const VERSION = 'svenska-v4';
+const VERSION = 'svenska-v5';
 const fresh = (u) => fetch(new Request(u, { cache: 'reload' }));
 
 self.addEventListener('install', (e) => {
