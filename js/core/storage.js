@@ -17,6 +17,7 @@ const DEFAULTS = {
   voice: '',         // preferred browser voice name
   muted: false,
   autoplay: true,    // read sentences aloud automatically in exercises
+  autoNext: true,    // continue by itself ~1 s after a right answer
 };
 export const getSettings = () => ({ ...DEFAULTS, ...store.get('settings', {}) });
 export const saveSettings = (s) => store.set('settings', { ...getSettings(), ...s });

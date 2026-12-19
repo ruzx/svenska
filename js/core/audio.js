@@ -19,8 +19,13 @@ export function stop() {
 }
 const muted = () => getSettings().muted;
 
-let HAS = null;   // set by setManifest
+let HAS = null;   // set by setManifest: {s,t,w,p: Set of ids, each with .hash = {id: hash8}}
 export function setManifest(has) { HAS = has; }
+/** URL of a clip; ?v=<hash> (when known) makes a regenerated clip a new cache key. */
+export function clipUrl(f, id, has = HAS) {
+  const hh = has?.[f]?.hash?.[id];
+  return new URL(`${f}/${encodeURIComponent(id)}.mp3${hh ? '?v=' + hh : ''}`, base).href;
+}
 
 /** Speak Swedish text. key = {f: 's'|'t'|'w'|'p', id}. rate multiplies the setting. */
 export async function say(text, key, { rate = 1 } = {}) {
@@ -30,7 +35,7 @@ export async function say(text, key, { rate = 1 } = {}) {
   if (key && st.audio !== 'browser' && HAS && HAS[key.f] && HAS[key.f].has(key.id)) {
     try {
       // fetch (served from the offline cache by the service worker), then play from a blob URL
-      const resp = await fetch(new URL(`${key.f}/${key.id}.mp3`, base));
+      const resp = await fetch(clipUrl(key.f, key.id));
       if (!resp.ok) throw new Error(resp.status);
       const url = URL.createObjectURL(await resp.blob());
       if (my !== token) return;

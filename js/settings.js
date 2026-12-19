@@ -7,6 +7,7 @@ import { h } from './core/ui.js';
 import { t, applyI18n } from './i18n.js';
 import { registerSW } from './pwa.js';
 import { pathEl } from './path.js';
+import { offlinePanel } from './core/offline.js';
 
 registerSW(); applyI18n();
 const app = document.getElementById('app');
@@ -26,6 +27,7 @@ function sel(label, key, options, onchange) {
     options.map(([v, l]) => h('option', { value: v, selected: String(st[key]) === String(v) }, l)));
   return h('label', { class: 'field' }, h('span', {}, label), s);
 }
+let offline = null;
 function render(D) {
   const m = model(); const st = getSettings(); const ru = st.ui === 'ru';
   const voices = svVoices();
@@ -44,6 +46,7 @@ function render(D) {
   const days = []; const d = new Date();
   for (let i = 13; i >= 0; i--) { const x = new Date(d); x.setDate(d.getDate() - i); const k = today(x); days.push([k, Math.round((m.log[k]?.sec || 0) / 60)]); }
   const max = Math.max(10, ...days.map(([, v]) => v));
+  offline ??= offlinePanel(D);   // built once: a running download survives re-renders
   app.replaceChildren(
     m.placed ? pathEl(m.theta, { words: knownCount(D) }) : null,
     h('section', { class: 'panel' }, h('h3', {}, t('yourWords')),
@@ -63,7 +66,9 @@ function render(D) {
         h('button', { class: 'btn', onclick: () => say('Hej! Hur mår du idag? Ska vi ta en fika?', null) }, '🔊 ' + t('testVoice')))
         : h('p', { class: 'muted small' }, t('noSvVoice')),
       h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.autoplay, onchange: (e) => saveSettings({ autoplay: e.target.checked }) }), h('span', {}, t('autoplay'))),
+      h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.autoNext, onchange: (e) => saveSettings({ autoNext: e.target.checked }) }), h('span', {}, t('autoNext'))),
       h('p', { class: 'muted small' }, `Audio clips: ${D.has.s.size + D.has.t.size} sentences, ${D.has.w.size} words.`)),
+    offline,
     h('section', { class: 'panel' },
       h('div', { class: 'row wrap' },
         h('button', { class: 'btn', onclick: exportP }, '⬇ ' + t('exportP')),

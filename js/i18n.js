@@ -2,7 +2,7 @@
 import { getSettings } from './core/storage.js';
 const S = {
   en: {
-    app: 'Svenska — step by step', tagline: 'Swedish for the intermediate plateau: read, listen, speak, write — at exactly your level.',
+    app: 'Svenska — step by step', drillNav: 'Phrase drills', deskNav: 'Type & video', drillTile: 'Listen, say it, hear it — your hard words in short phrases', deskTile: 'Type what you hear (desktop) — also with your own videos and subtitles', tagline: 'Swedish for the intermediate plateau: read, listen, speak, write — at exactly your level.',
     start: 'Start today’s session', startFirst: 'Start — first session', minutes: '≈ {n} min', read: 'Reading room', progress: 'Progress & settings',
     install: 'Install app', streak: '{n}-day streak', thisWeek: '{n} min this week', due: '{n} things to review',
     path: 'Your path', step: 'Step {n} of {m}', words: '≈ {n} words you know', nextStep: 'Next: {s}',
@@ -26,6 +26,12 @@ const S = {
     questions: 'Questions', writePrompt: 'Writing', topicFor: 'Topic',
     settings: 'Settings', uiLang: 'Interface language', glossLang: 'Translations', sessionLen: 'Session length', voiceRate: 'Voice speed',
     audioSrc: 'Voice', audioAuto: 'Recorded clips (browser voice if missing)', audioBrowser: 'Always browser voice', browserVoice: 'Browser voice', testVoice: 'Test',
+    autoNext: 'Continue automatically after a right answer',
+    offAudio: 'Offline audio', offIntro: 'Download voice clips so that they also play without internet. Clips you hear are saved anyway; the site also quietly fetches the clips you will need next.',
+    offPackTexts: 'Texts, words and sounds', offPackNear: 'Sentences near my level', offPackAll: 'All sentences',
+    offClips: '{n} clips ≈ {mb} MB', offGet: 'Download', offPause: 'Pause', offResume: 'Resume', offCancel: 'Cancel', offDelete: 'Delete offline audio', offDeleteConfirm: 'Delete all downloaded voice clips from this device?',
+    offCached: '{n} clips saved on this device', offStorage: 'Storage used: {u} of {q}', offSafari: 'Safari and iPhone may delete saved files if the device is short of space or the app is unused for weeks; if so, download again.',
+    offProgress: '{d} / {n} clips', offDone: 'Done', offFailed: '{n} clips failed (try again)', offOnline: 'Go online to download.', offPersist: 'Storage protected from automatic cleanup.',
     autoplay: 'Read sentences aloud automatically', noSvVoice: 'No Swedish browser voice found. On Windows add Swedish in Settings → Time & language → Speech, or use Edge / Chrome.',
     yourWords: 'Your words', stSeen: 'seen', stRec: 'recognised', stRecall: 'recalled', stProd: 'used', grammarPts: 'Grammar', gNew: 'not yet', gLearning: 'practising', gSolid: 'solid',
     history: 'Last 14 days', exportP: 'Export progress', importP: 'Import progress', resetP: 'Reset everything', resetConfirm: 'Delete all progress on this device?',
@@ -44,7 +50,7 @@ const S = {
     offline: 'Works offline once loaded.', loading: 'Loading…', of: 'of',
   },
   ru: {
-    app: 'Svenska — шаг за шагом', tagline: 'Шведский для тех, кто застрял на среднем уровне: читать, слушать, говорить, писать — точно на вашем уровне.',
+    app: 'Svenska — шаг за шагом', drillNav: 'Фразы', deskNav: 'Печать и видео', drillTile: 'Послушать, сказать, услышать — трудные слова в коротких фразах', deskTile: 'Печатайте услышанное (ПК) — и со своими видео и субтитрами', tagline: 'Шведский для тех, кто застрял на среднем уровне: читать, слушать, говорить, писать — точно на вашем уровне.',
     start: 'Начать занятие', startFirst: 'Начать — первое занятие', minutes: '≈ {n} мин', read: 'Читальный зал', progress: 'Прогресс и настройки',
     install: 'Установить', streak: '{n} дн. подряд', thisWeek: '{n} мин за неделю', due: 'Повторить: {n}',
     path: 'Ваш путь', step: 'Шаг {n} из {m}', words: '≈ {n} знакомых слов', nextStep: 'Дальше: {s}',
@@ -68,6 +74,12 @@ const S = {
     questions: 'Вопросы', writePrompt: 'Письмо', topicFor: 'Тема',
     settings: 'Настройки', uiLang: 'Язык интерфейса', glossLang: 'Переводы', sessionLen: 'Длительность занятия', voiceRate: 'Скорость речи',
     audioSrc: 'Голос', audioAuto: 'Записанные файлы (иначе голос браузера)', audioBrowser: 'Всегда голос браузера', browserVoice: 'Голос браузера', testVoice: 'Тест',
+    autoNext: 'Переходить дальше автоматически после верного ответа',
+    offAudio: 'Аудио офлайн', offIntro: 'Скачайте озвучку, чтобы она работала без интернета. Прослушанные фразы сохраняются сами; сайт также тихо подгружает то, что понадобится дальше.',
+    offPackTexts: 'Тексты, слова и звуки', offPackNear: 'Предложения вашего уровня', offPackAll: 'Все предложения',
+    offClips: '{n} клипов ≈ {mb} МБ', offGet: 'Скачать', offPause: 'Пауза', offResume: 'Продолжить', offCancel: 'Отмена', offDelete: 'Удалить офлайн-аудио', offDeleteConfirm: 'Удалить все скачанные аудиоклипы с этого устройства?',
+    offCached: 'Сохранено клипов на устройстве: {n}', offStorage: 'Занято: {u} из {q}', offSafari: 'Safari и iPhone могут удалить сохранённые файлы при нехватке места или если приложением не пользуются неделями; тогда скачайте снова.',
+    offProgress: '{d} / {n} клипов', offDone: 'Готово', offFailed: 'Не удалось скачать клипов: {n} (повторите)', offOnline: 'Для загрузки нужен интернет.', offPersist: 'Хранилище защищено от автоочистки.',
     autoplay: 'Автоматически озвучивать предложения', noSvVoice: 'В браузере нет шведского голоса. В Windows добавьте шведский: Параметры → Время и язык → Речь, или используйте Edge / Chrome.',
     yourWords: 'Ваши слова', stSeen: 'встречено', stRec: 'узнаёте', stRecall: 'вспоминаете', stProd: 'используете', grammarPts: 'Грамматика', gNew: 'ещё нет', gLearning: 'в работе', gSolid: 'уверенно',
     history: 'Последние 14 дней', exportP: 'Сохранить прогресс', importP: 'Загрузить прогресс', resetP: 'Сбросить всё', resetConfirm: 'Удалить весь прогресс на этом устройстве?',

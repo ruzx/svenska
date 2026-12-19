@@ -272,6 +272,9 @@ kelly = {}
 kp = os.path.join(CACHE, 'kelly.json')
 if os.path.exists(kp):
     kelly = json.load(open(kp, encoding='utf-8'))      # {lemma_lower: {"rank":int,"cefr":"A1",...}}
+    _cm = {'1': 'A1', '2': 'A2', '3': 'B1', '4': 'B2', '5': 'C1', '6': 'C2'}     # older kelly.json cache stored digits
+    for _v in kelly.values():
+        if _v.get('cefr') in _cm: _v['cefr'] = _cm[_v['cefr']]
 try:
     from wordfreq import word_frequency, top_n_list
     top = top_n_list('sv', 60000)

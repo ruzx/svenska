@@ -7,6 +7,7 @@ import { h, closePopup } from './core/ui.js';
 import { t, applyI18n } from './i18n.js';
 import { registerSW } from './pwa.js';
 import { pathEl } from './path.js';
+import { prefetchForNext } from './core/offline.js';
 import * as vocab from './acts/vocab.js';
 import * as gram from './acts/grammar.js';
 import * as lis from './acts/listening.js';
@@ -57,6 +58,7 @@ async function main() {
     if (!P.placement && elapsed > budget * 1.08 && n >= 6) break;
   }
   P.finish();
+  setTimeout(() => prefetchForNext(D), 1500);      // quietly fetch the clips for the next session
   summary(D, { theta0, minutes: Math.max(1, Math.round((Date.now() - t0) / 60000)), stats, placement: P.placement });
 }
 function summary(D, { theta0, minutes, stats }) {

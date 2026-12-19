@@ -35,6 +35,7 @@ def get(url, name):
 def local(el):  # tag without namespace
     return el.tag.rsplit('}', 1)[-1]
 
+CEFR_MAP = {'1': 'A1', '2': 'A2', '3': 'B1', '4': 'B2', '5': 'C1', '6': 'C2'}   # Kelly stores CEFR as digits
 if 'kelly' in args.only:
     print('Kelly list')
     p = get('https://svn.spraakbanken.gu.se/sb-arkiv/pub/lmf/kelly/kelly.xml', 'kelly.xml')
@@ -56,7 +57,7 @@ if 'kelly' in args.only:
     rows.sort(key=lambda r: -r[2])
     for i, (w, cefr, wpm) in enumerate(rows):
         k = w.lower()
-        if k not in out: out[k] = {'rank': i + 1, 'cefr': (cefr or '').upper()[:2] or None}
+        if k not in out: out[k] = {'rank': i + 1, 'cefr': CEFR_MAP.get(str(cefr or '').strip().upper()[:2], (cefr or '').upper()[:2] or None)}
     json.dump(out, open(os.path.join(CACHE, 'kelly.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     print(f'  kelly.json: {len(out)} lemmas')
 

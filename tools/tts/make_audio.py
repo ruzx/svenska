@@ -12,7 +12,7 @@
 
 Every clip is cleaned: silence trimmed, a short separate "uh"-like burst before the speech is cut off
 (some TTS models add one), loudness normalised, then encoded to MP3 (mono 24 kHz 48 kbit/s).
-Finally data/audio.json (list of available clips) and data/files.json + sw.js version are updated.
+Finally data/audio.json ({"v":2,"s":{id: hash8},...} of available clips) and data/files.json + sw.js version are updated.
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, unicodedata, urllib.request, webbrowser
 import numpy as np
@@ -181,13 +181,15 @@ def load_mp3(path):
     x, sr = sf.read(name, dtype='float32'); os.unlink(name); return x, sr
 
 def write_manifest():
-    man = {}
+    import hashlib
+    man = {'v': 2}      # {"v":2,"s":{id: md5(mp3)[:8]}}: the hash becomes ?v= on the clip URL, so a regenerated clip is re-downloaded
     for f in ('s', 't', 'w', 'p'):
         d = os.path.join(AUDIO, f)
-        man[f] = sorted(n[:-4] for n in os.listdir(d) if n.endswith('.mp3')) if os.path.isdir(d) else []
+        names = sorted(n[:-4] for n in os.listdir(d) if n.endswith('.mp3')) if os.path.isdir(d) else []
+        man[f] = {n: hashlib.md5(open(os.path.join(d, n + '.mp3'), 'rb').read()).hexdigest()[:8] for n in names}
     json.dump(man, open(os.path.join(DATA, 'audio.json'), 'w'), separators=(',', ':'))
     subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'list_files.py')], check=False)
-    print('data/audio.json:', {k: len(v) for k, v in man.items()})
+    print('data/audio.json:', {k: len(v) for k, v in man.items() if k != 'v'})
 
 # ------------------------------------------------------------------ samples page
 if args.samples:

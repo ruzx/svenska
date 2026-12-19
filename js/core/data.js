@@ -34,8 +34,13 @@ export function loadData() {
       s.words = s.tk.filter((t) => t[4] !== 'p').length;
     }
     // audio manifest -> Set per folder
-    D.has = {};
-    for (const k of ['s', 't', 'w', 'p']) D.has[k] = new Set((audio && audio[k]) || []);
+    // (old format: lists of ids; v2: {id: hash8} maps, hash used as ?v= cache-buster)
+    D.has = {}; D.audioHash = {};
+    for (const k of ['s', 't', 'w', 'p']) {
+      const a = (audio && audio[k]) || [];
+      D.has[k] = new Set(Array.isArray(a) ? a : Object.keys(a));
+      D.audioHash[k] = Array.isArray(a) ? {} : a; D.has[k].hash = D.audioHash[k];   // so setManifest(D.has) is enough
+    }
     return D;
   })());
 }

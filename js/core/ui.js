@@ -107,7 +107,9 @@ export function markChoices(box, chosen, correct) {
     else if (i === chosen) b.classList.add('bad');
   });
 }
+let lastOk = false;   // result of the last feedback(); nextBtn auto-advances after a right answer
 export function feedback(container, { ok, partial, title, notes = [], answer, extra }) {
+  lastOk = !!ok;
   const cls = ok ? 'fb ok' : partial ? 'fb partial' : 'fb bad';
   const el = h('div', { class: cls, role: 'status' },
     h('b', {}, title || (ok ? t('correct') : partial ? t('almost') : t('wrong'))),
@@ -117,14 +119,29 @@ export function feedback(container, { ok, partial, title, notes = [], answer, ex
   container.append(el);
   return el;
 }
-/** A big "Next" button; resolves when pressed (Enter works too). */
-export function nextBtn(container, label) {
+/** A big "Next" button; resolves when pressed (Enter works too). After a right answer (and with the autoNext
+ *  setting) it fills up and continues by itself; any other click/key cancels that. Pass {auto:false} to never do so. */
+export function nextBtn(container, label, { auto } = {}) {
+  const go = auto !== false && getSettings().autoNext && lastOk; lastOk = false;
   return new Promise((res) => {
+    let timer = 0;
     const b = h('button', { class: 'btn primary next', onclick: () => { cleanup(); res(); } }, label || t('next'));
+    const cancel = (e) => {
+      if (e.type === 'keydown' && (e.key === 'Enter' || e.key === 'Shift' || e.key === 'Control' || e.key === 'Alt' || e.key === 'Meta')) return;
+      if (e.type === 'pointerdown' && b.contains(e.target)) return;
+      clearTimeout(timer); b.classList.remove('auto');
+      document.removeEventListener('pointerdown', cancel, true); document.removeEventListener('keydown', cancel, true);
+    };
     const onKey = (e) => { if (e.key === 'Enter' && !e.target.matches('input,textarea')) { e.preventDefault(); b.click(); } };
-    const cleanup = () => document.removeEventListener('keydown', onKey);
+    const cleanup = () => { clearTimeout(timer); document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', cancel, true); document.removeEventListener('keydown', cancel, true); };
     setTimeout(() => document.addEventListener('keydown', onKey), 50);
     container.append(h('div', { class: 'row end' }, b)); b.focus({ preventScroll: true });
+    if (go) {
+      const ms = container.querySelector('.opts button:disabled') ? 700 : 1200;   // multiple choice: snappier
+      b.style.setProperty('--auto-ms', ms + 'ms'); b.classList.add('auto');
+      timer = setTimeout(() => { if (b.isConnected) b.click(); }, ms);
+      setTimeout(() => { document.addEventListener('pointerdown', cancel, true); document.addEventListener('keydown', cancel, true); }, 60);
+    }
   });
 }
 export function textInput({ placeholder = '', multiline = false, sv = true } = {}) {

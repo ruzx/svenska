@@ -22,7 +22,7 @@ export async function intro(ctx, task) {
       h('div', { class: 'gl' }, gloss(D, x, G()))),
     h('p', { class: 'tr' }, L1(s))));
   autoplay(s, skey(s));
-  await nextBtn(root, t('gotIt'));
+  await nextBtn(root, t('gotIt'), { auto: false });
   return [{ key: 'l:' + x.id, y: 1, act: 'intro', sentenceId: s.id, hinted: true }];
 }
 

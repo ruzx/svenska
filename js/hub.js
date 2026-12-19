@@ -7,6 +7,7 @@ import { t, applyI18n } from './i18n.js';
 import { registerSW, setupInstallButton } from './pwa.js';
 import { pathEl } from './path.js';
 import { fitOf } from './fit.js';
+import { prefetchForNext } from './core/offline.js';
 
 registerSW(); applyI18n(); setupInstallButton(document.getElementById('install'));
 document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
@@ -32,6 +33,9 @@ const app = document.getElementById('app');
     h('nav', { class: 'tiles' },
       h('a', { class: 'tile-link', href: 'read.html' }, h('span', { class: 'ico' }, '📖'), h('b', {}, t('read')),
         rec ? h('small', {}, `${rec.x.title} · ${t(rec.f.key)}`) : h('small', {}, ru ? '30 текстов, 10 тем' : '30 texts, 10 topics')),
+      h('a', { class: 'tile-link', href: 'drill.html' }, h('span', { class: 'ico' }, '🎧'), h('b', {}, t('drillNav')), h('small', {}, t('drillTile'))),
+      h('a', { class: 'tile-link', href: 'desk.html' }, h('span', { class: 'ico' }, '⌨️'), h('b', {}, t('deskNav')), h('small', {}, t('deskTile'))),
       h('a', { class: 'tile-link', href: 'settings.html' }, h('span', { class: 'ico' }, '📈'), h('b', {}, t('progress')), h('small', {}, t('focus')))),
   );
+  setTimeout(() => prefetchForNext(D, { minGapMin: 20 }), 3000);
 })().catch((e) => { console.error(e); app.append(h('p', { class: 'err' }, String(e))); });

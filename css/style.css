@@ -127,3 +127,14 @@ textarea { resize: vertical; } input:focus, textarea:focus, select:focus { outli
   body { font-size: 16px; } .sv { font-size: 1.2rem; } .links { gap: 10px; font-size: .85rem; } .opts { grid-template-columns: 1fr; }
   .wrap { padding: 12px 12px 56px; }
 }
+
+/* auto-advance: the Next button fills up, then continues by itself */
+.btn.next.auto { position: relative; overflow: hidden; isolation: isolate; }
+.btn.next.auto::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(255,255,255,.28); transform-origin: left; transform: scaleX(0); animation: autofill var(--auto-ms, 1.2s) linear forwards; }
+@keyframes autofill { to { transform: scaleX(1); } }
+
+/* offline audio panel (settings) */
+.pack { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
+.pack > span { flex: 1 1 200px; }
+.pbar { height: 10px; border-radius: 6px; background: var(--line); overflow: hidden; margin: 8px 0; }
+.pbar > div { height: 100%; width: 0; background: var(--blue); transition: width .2s; }

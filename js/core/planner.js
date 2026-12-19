@@ -35,12 +35,14 @@ function rnd(a) { return a[Math.floor(Math.random() * a.length)]; }
 function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 export class Planner {
-  constructor(D, { minutes, only } = {}) {
-    this.D = D; this.m = model(); this.only = only || null;
+  // dryRun: plan only (offline prefetch); leaves the saved state untouched
+  constructor(D, { minutes, only, dryRun } = {}) {
+    this.D = D; this.dry = !!dryRun; this.m = model(); this.only = only || null;
     this.minutes = minutes || getSettings().minutes || 15;
     this.budget = this.minutes * 60; this.spent = 0;
     this.used = new Set(); this.usedL = new Set(); this.queue = []; this.last = null; this.done = 0;
-    this.m.usedS = this.m.usedS || {};
+    if (!this.dry) this.m.usedS = this.m.usedS || {};
+    else this.m = { ...this.m, usedS: { ...(this.m.usedS || {}) } };   // private copy of the top level: markUsed writes land here
     this.pk = new Map(); for (const x of D.lex) this.pk.set(x.id, pKnown(D, 'l:' + x.id));
     this.placement = !this.m.placed && !only;
     if (this.placement) this.slots = ['meaning', 'cloze', 'form', 'meaning', 'listen', 'cloze', 'reorder', 'meaning', 'chunk', 'cloze',
@@ -61,7 +63,7 @@ export class Planner {
     return n ? k / n : 1;
   }
   recent(sid) { const ts = this.m.usedS[sid]; return ts && Date.now() - ts < 3 * 86400000; }
-  markUsed(s) { if (!s) return; this.used.add(s.id); this.m.usedS[s.id] = Date.now(); }
+  markUsed(s) { if (!s) return; this.used.add(s.id); this.m.usedS[s.id] = Date.now(); }   // (dry: private usedS copy)
   /** Best sentence for practising lemma lid: all other words known (i+1), short, not used recently. */
   sentenceFor(lid, { maxWords = 14, pred } = {}) {
     const cands = (this.D.byLemma.get(lid) || []).filter((s) => !this.used.has(s.id) && s.words <= maxWords && (!pred || pred(s)));

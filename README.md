@@ -138,10 +138,23 @@ On your Windows PC (64-bit Python 3.10–3.13 from python.org; everything goes i
 4. `tools\tts\4_redo_flagged.bat` — regenerates flagged clips with other seeds/speeds and keeps the best.
 
 Every clip is also cleaned when generated: silence trimmed, the leading burst cut off, loudness normalised, MP3 48 kbit/s.
-The script then writes `data/audio.json` (which clips exist) and refreshes the offline file list and `sw.js` version.
+The script then writes `data/audio.json` — `{"v":2,"s":{id: hash8},…}`, the hash being the first 8 hex digits of the MP3's md5, used as `?v=` on the clip URL so a regenerated clip is downloaded again (the old list format still works) — and refreshes the offline file list and `sw.js` version.
 
 Known limitation: TTS cannot pronounce homographs that differ only in word accent (*anden* "the duck" / *anden* "the spirit",
 *tomten*), so the accent exercise uses unambiguous words. Listen to the accent words once after generating.
+
+## Offline
+
+- **Two caches** (`sw.js`): `svenska-core-vN` (html, js, css, icons, data; listed in `data/files.json`, replaced on every
+  version bump) and `svenska-audio-v1` (voice clips; filled on demand and never deleted by an update). `files.json` no longer
+  lists audio. Code and data are network-first, clips cache-first.
+- **Smart prefetch** (`js/core/offline.js`): after a session and on the home page (online, not "data saver") the clips for
+  due reviews, the next planned session (a dry-run `Planner`), the 3 best-fitting unread texts and their words are fetched, 4 at a time.
+- **Settings → Offline audio**: download packs (texts + words + sounds; sentences near my level; all sentences) with
+  progress, pause/resume, retry, storage estimate and "Delete offline audio". Safari/iOS may evict stored data.
+- Not cached while offline → the browser's Swedish voice is used. After a right answer the next task starts by itself
+  (setting *Continue automatically*; Enter or any click cancels the countdown).
+- Test: `python tools/test_site.py` (builds a temp copy with dummy clips, checks auto-advance, offline playback, cache survival).
 
 ## Data pipeline (`tools/`)
 
