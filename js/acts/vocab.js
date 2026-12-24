@@ -1,7 +1,7 @@
 // Vocabulary activities: new word in context (sentence mining), meaning, cloze (choice / typing), recall, chunks.
 import { h, testAnswer, sentenceEl, choices, markChoices, feedback, nextBtn, textInput, swedishKeys, speakBtn, transToggle, shuffle, L1 } from '../core/ui.js';
 import { gloss, formLine } from '../core/data.js';
-import { checkWord, words } from '../core/check.js';
+import { checkWord, words, synonymOf } from '../core/check.js';
 import { say, sfx } from '../core/audio.js';
 import { getSettings } from '../core/storage.js';
 import { t } from '../i18n.js';
@@ -22,7 +22,8 @@ export async function intro(ctx, task) {
       h('div', { class: 'gl' }, gloss(D, x, G()))),
     h('p', { class: 'tr' }, L1(s))));
   autoplay(s, skey(s));
-  await nextBtn(root, t('gotIt'), { auto: false });
+  const r = await nextBtn(root, t('gotIt'), { auto: false, alt: t('knowIt') });
+  if (r === 'alt') { ctx.planner?.claim(task); return []; }      // not a new word: a typing task checks it soon
   return [{ key: 'l:' + x.id, y: 1, act: 'intro', sentenceId: s.id, hinted: true }];
 }
 
@@ -74,12 +75,16 @@ export async function clozeType(ctx, task) {
     h('p', { class: 'hint' }, `(${gloss(D, x, G())})`));
   root.append(card, swedishKeys(inp)); testAnswer(root, ans);
   inp.focus();
-  let tries = 0; let hinted = false;
+  let tries = 0; let hinted = false; let synSeen = false;
   const btns = h('div', { class: 'row end' });
   const res = await new Promise((done) => {
     const go = () => {
       const r = checkWord(D, inp.value, ans);
       if (r.ok || tries >= 1) return done(r);
+      const syn = !synSeen && synonymOf(D, inp.value, x, G());
+      if (syn) {                      // right meaning, another word: no penalty, one more go
+        synSeen = true; card.querySelector('.hint').textContent = t('synonym', { w: syn.l, a: ans[0], n: ans.length }); inp.select(); return;
+      }
       tries++; hinted = true; sfx.soft();
       card.querySelector('.hint').textContent = `(${gloss(D, x, G())}) — ${ans[0]}…  ${r.notes.join(' ')}`;
       inp.select();
@@ -101,14 +106,19 @@ export async function recall(ctx, task) {
   const { D, root } = ctx; const x = D.L.get(task.lemma); const s = task.sentence;
   const noun = x.p === 'n' && x.g && x.f && x.f.pl !== undefined;
   head(root, 'tRecall', t('recallQ'), noun ? t('recallNoun') : null);
+  const note = h('p', { class: 'hint', role: 'status' }); let synSeen = false;
   const inp = textInput({ placeholder: noun ? 'en … / ett …' : '…' });
   root.append(h('div', { class: 'card center' }, h('div', { class: 'big' }, gloss(D, x, G())),
-    s ? h('p', { class: 'muted' }, L1(s)) : null), h('div', { class: 'row' }, inp), swedishKeys(inp));
+    s ? h('p', { class: 'muted' }, L1(s)) : null), h('div', { class: 'row' }, inp), swedishKeys(inp), note);
   inp.focus();
   const target = noun ? `${x.g} ${x.l}` : x.l; testAnswer(root, target);
   const btns = h('div', { class: 'row end' });
   const res = await new Promise((done) => {
-    const go = () => done(checkWord(D, inp.value, target, { article: noun }));
+    const go = () => {
+      const r = checkWord(D, inp.value, target, { article: noun }); const syn = !r.ok && !synSeen && synonymOf(D, inp.value, x, G());
+      if (!syn) return done(r);
+      synSeen = true; note.textContent = t('synonym', { w: syn.l, a: x.l[0], n: x.l.length }); inp.select();
+    };
     inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
     btns.append(h('button', { class: 'btn', onclick: () => done({ y: 0, ok: false, notes: [] }) }, t('iDontKnow')), h('button', { class: 'btn primary', onclick: go }, t('check')));
     root.append(btns);

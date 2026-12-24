@@ -41,6 +41,27 @@ from the learner's current estimated vocabulary. **Progress & settings** (`setti
 stage (seen → recognised → recalled → used), grammar points (*not yet / practising / solid*), minutes per day, focused practice
 of one activity type, export/import of progress.
 
+**Listen** (`listen.html`) is the hands-free part: 5–30 minutes to play while washing dishes or walking.
+
+| Training | What you hear |
+|---|---|
+| 🔁 Sentences | English, a pause to say it, Swedish twice; the sentence comes back later in the session and on day 1, 3, 7, 14 and 30 |
+| 🩹 Your mistakes | the same, with the words and grammar points answered wrong lately in the other exercises |
+| 🧱 Sentence builder | a one-line grammar tip, then longer and longer sentences to say; starts with the weakest grammar point |
+| 👥 Shadowing | Swedish slowly, then at normal speed, with room to speak along |
+| 📖 Stories | a graded text whole, line by line with English, whole again, then questions |
+| 🎵 Phrases with music | a phrase and an example in rhythm over calm music |
+| 👂 Sounds | two similar words, then "which one was it?" |
+
+- Sentences are picked like in the exercises: about at the learner's level, hard ones come back sooner.
+- **One session = one MP3 track**, joined in the browser from ready clips (`js/listen/mp3.js`), so nothing has to run between
+  sentences while the screen is off. Lock-screen and headphone buttons skip or repeat. *Save as MP3* works in any player.
+- English clips are packed: `audio/en/NN.mp3` with positions in `data/en.json`. A session fetches only the packs it needs. A sentence
+  without an English clip is not used here, and a training without its clips is not shown.
+- Files: `js/listen/` (`programs.js` = what is played, `clips.js`, `mp3.js`, `listen.js` = the page), `tools/src/builders.txt`
+  (sentence builder), `tools/build_listen.py` (lines to record), `tools/make_beat.py` (music), `tools/pack_english.py` (packs).
+- Test: `python tools/test_listen.py`.
+
 ## The hidden level model
 
 - **Ability θ and item difficulty on one scale: ln(frequency rank).** A word's prior difficulty is `ln(rank + 30)`; grammar
@@ -58,6 +79,11 @@ of one activity type, export/import of progress.
   activity types harder or easier.
 - **Coverage**: texts are chosen so that **~95–98 % of running words are known** (Hu & Nation 2000; Nation 2006; Laufer &
   Ravenhorst-Kalovski 2010); new words are introduced in sentences where they are the *only* unknown word (i+1).
+- **During a session**: a missed word, phrase or grammar point returns about four tasks later as a different question, one step
+  easier. Looking a word up before answering counts as "not remembered yet". Another word with the same meaning (*arbeta* for
+  *jobba*) is not a mistake. "I already know this" on a new word swaps its follow-up for a typing task and, if right, puts it ~45 days ahead.
+  From the third review on, a word is asked in new sentences. When many reviews wait, fewer new words are added.
+- **Keyboard**: 1–9 choose an option or word tile, Backspace undoes a tile, Enter checks/continues, R plays the audio again.
 - **Session builder** (`js/core/planner.js`): due FSRS reviews (≈35 % of the time), 4–8 new words (the most frequent words just
   beyond the current vocabulary, each followed by a test ≥ 3 tasks later), probes of probably-known words (keeps the estimate
   honest), the two weakest grammar points, listening + dictation or shadowing, a minimal-pair task, a translation, a chunk,
@@ -147,10 +173,16 @@ Known limitation: TTS cannot pronounce homographs that differ only in word accen
 
 - **Two caches** (`sw.js`): `svenska-core-vN` (html, js, css, icons, data; listed in `data/files.json`, replaced on every
   version bump) and `svenska-audio-v1` (voice clips; filled on demand and never deleted by an update). `files.json` no longer
-  lists audio. Code and data are network-first, clips cache-first.
+  lists audio. Everything is served from the saved copy first, so repeat visits do not wait for the network. An update downloads
+  only the files whose hash changed, then a "New version ready" note appears (never during practice).
+  **Run `python tools/list_files.py` before every publish**; without it visitors keep the old copy. On `http://localhost` files
+  come from the network first, so edits show at once.
 - **Smart prefetch** (`js/core/offline.js`): after a session and on the home page (online, not "data saver") the clips for
   due reviews, the next planned session (a dry-run `Planner`), the 3 best-fitting unread texts and their words are fetched, 4 at a time.
-- **Settings → Offline audio**: download packs (texts + words + sounds; sentences near my level; all sentences) with
+- **Automatic download on Wi-Fi** (Settings → Offline audio): off, "for my level" or everything. It uses `navigator.connection.type`, which
+  only some browsers give (Chrome on Android does; Safari, Firefox and computers do not, there the buttons remain). It runs while the
+  app is open, stops when the phone goes to mobile data and goes on at the next visit. On mobile data nothing is fetched ahead.
+- **Settings → Offline audio**: download packs (texts + words + sounds; sentences near my level; all sentences; English for the Listen page) with
   progress, pause/resume, retry, storage estimate and "Delete offline audio". Safari/iOS may evict stored data.
 - Not cached while offline → the browser's Swedish voice is used. After a right answer the next task starts by itself
   (setting *Continue automatically*; Enter or any click cancels the countdown).
@@ -167,8 +199,10 @@ tools/build_data.py        → data/lex.json sentences.json texts.json grammar.j
                              + tools/build_report.txt (coverage, unknown words, grammar tag counts)
 tools/fetch_sources.py     downloads Kelly list, Tatoeba (swe↔eng/rus), Folkets lexikon into tools/cache/
 tools/suggest_lemmas.py    next words to add (Kelly CEFR level, Folkets gloss) → tools/src/suggested.txt
+tools/build_listen.py      builders.txt → data/builders.json, and the lists of lines to record for the Listen page
+tools/make_beat.py         phrases over music;  tools/pack_english.py  clips → audio/en + data/en.json
 tools/list_files.py        offline file list + sw.js version bump
-tools/test_site.py         headless-browser test (a scripted learner plays several sessions)
+tools/test_site.py         headless-browser test (a scripted learner plays several sessions);  tools/test_listen.py
 tools/build_data.bat       Windows: (optionally fetch sources), build, list files
 ```
 
@@ -199,6 +233,7 @@ css/style.css   icons/   audio/{s,t,w,p}/*.mp3   data/*.json
 js/core/  data.js  model.js (Elo/IRT + knowledge)  fsrs.js  planner.js (sessions)  check.js (answer diagnosis)  audio.js  ui.js  storage.js
 js/acts/  vocab.js (intro, meaning, cloze, clozeType, recall, chunk)  grammar.js (form, reorder, translate)
           listening.js (listen, dictation, shadow, pairs)  reading.js (read, write)
+js/listen/ programs.js clips.js mp3.js listen.js strings.js (listen.html)
 js/       hub.js play.js read.js settings.js path.js fit.js i18n.js pwa.js
 ```
 
@@ -213,4 +248,6 @@ js/       hub.js play.js read.js settings.js path.js fit.js i18n.js pwa.js
 - **Folkets lexikon** (optional, for suggestions): KTH / Viggo Kann & Joachim Hollman — **CC BY-SA 2.5**.
 - **Voices**: Piper (MIT) with the `sv_SE-nst-medium` / `sv_SE-lisa-medium` voices from `rhasspy/piper-voices` (trained on the NST
   Swedish dataset) or Supertonic-3 (check its model licence before publishing clips). Speech check: faster-whisper (MIT).
+- **Listen page**: English voice made with [Kokoro-82M v0.19](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0); extra Swedish lines with
+  Supertonic-3 (same voice as the other clips). The music is synthesised by `tools/make_beat.py`, no samples. Sentence builder: **CC BY-SA 4.0**.
 - Code: MIT.

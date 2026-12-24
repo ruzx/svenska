@@ -114,7 +114,8 @@ export class Planner {
     else if (st === 2) type = off > 0.3 || predict(this.D, 'l:' + lid, 'clozeType') > 0.7 ? 'clozeType' : 'cloze';
     else type = rnd(x.p === 'n' || x.p === 'v' || x.p === 'adj' ? ['recall', 'clozeType', 'clozeType'] : ['clozeType', 'cloze']);
     if (type === 'cloze' && !['n', 'v', 'adj', 'adv'].includes(x.p)) type = 'meaning';
-    const sent = it?.sent && this.D.S.get(it.sent) && !this.used.has(it.sent) && type !== 'meaning' ? this.D.S.get(it.sent) : this.sentenceFor(lid);
+    // the first review uses the sentence the word was met in; later ones a new sentence, so the word is remembered, not the sentence
+    const sent = it?.sent && (it.card?.reps || 0) <= 2 && this.D.S.get(it.sent) && !this.used.has(it.sent) && type !== 'meaning' ? this.D.S.get(it.sent) : this.sentenceFor(lid);
     if (!sent && type !== 'recall') return null;
     this.markUsed(sent); this.usedL.add(lid);
     return { type, lemma: lid, sentence: sent, key: 'l:' + lid };
@@ -162,7 +163,8 @@ export class Planner {
       else if (ty === 'c') add(this.chunkTask(id), 3);
     }
     // 2. new words: the most frequent words just above the current knowledge, each met in an i+1 sentence
-    const nNew = Math.max(3, Math.round(this.minutes / 2.5));
+    const nFull = Math.max(3, Math.round(this.minutes / 2.5));
+    const nNew = due.length > capDue * 2 ? Math.max(2, Math.round(nFull / 2)) : nFull;   // fewer new words while many reviews wait
     const frontier = D.lex.filter((x) => !m.items['l:' + x.id]?.card && !x.l.includes(' ') && ['n', 'v', 'adj', 'adv'].includes(x.p) && x.n > 0)
       .map((x) => ({ x, p: this.pk.get(x.id) })).filter((o) => o.p > 0.08 && o.p < 0.6)
       .sort((a, b) => a.x.rank - b.x.rank);
@@ -307,6 +309,30 @@ export class Planner {
     }
     return null;
   }
+  // ---------------- during the session
+  /** A missed word, phrase or grammar point comes back a few tasks later as a different question (once per session). */
+  retry(task) {
+    const key = task.key || ''; const id = key.slice(2); const k = key[0];
+    this.retried = this.retried || new Set();
+    if (this.placement || !'lcg'.includes(k || '-') || this.retried.has(key)) return false;
+    this.retried.add(key);
+    let t = null;
+    if (k === 'l') {
+      t = this.lemmaTask(id);
+      if (t && ['recall', 'clozeType'].includes(t.type) && t.sentence) t.type = ['n', 'v', 'adj', 'adv'].includes(this.D.L.get(id).p) ? 'cloze' : 'meaning';   // one step easier
+    } else if (k === 'c') t = this.chunkTask(id);
+    else if (this.D.G.has(id)) t = this.grammarTask(id);
+    if (!t || (this.only && t.type !== this.only)) return false;
+    this.queue.splice(Math.min(4, this.queue.length), 0, { ...t, again: true });
+    return true;
+  }
+  /** "I already know this" on a new word: its follow-up becomes a typing task; if that goes well the word is put far ahead. */
+  claim(task) {
+    const i = this.queue.findIndex((q) => q.after === task.lemma);
+    const q = i >= 0 ? this.queue[i] : { key: task.key, lemma: task.lemma, sentence: task.sentence };
+    const t = { ...q, type: i >= 0 && q.type !== 'recall' ? 'clozeType' : 'recall', claimed: true };
+    if (i >= 0) this.queue[i] = t; else this.queue.splice(Math.min(3, this.queue.length), 0, t);
+  }
   // ---------------- public
   next() {
     let t;
@@ -322,9 +348,10 @@ export class Planner {
     this.last = t.type; this.done++;
     return t;
   }
-  finish() {
-    if (this.placement) { this.m.placed = true; this.m.placedAt = Date.now(); }
-    this.m.sessions = (this.m.sessions || 0) + 1;
+  /** complete=false: stopped early. A warm-up counts once it has 12 answers; before that it continues next time. */
+  finish(complete = true) {
+    if (this.placement && (complete || this.done >= 12)) { this.m.placed = true; this.m.placedAt = Date.now(); }
+    if (complete || this.done >= 5) this.m.sessions = (this.m.sessions || 0) + 1;
     const keys = Object.keys(this.m.usedS); if (keys.length > 900) for (const k of keys.sort((a, b) => this.m.usedS[a] - this.m.usedS[b]).slice(0, 300)) delete this.m.usedS[k];
     save();
   }

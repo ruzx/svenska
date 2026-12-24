@@ -1,6 +1,7 @@
 // Answer checking with diagnostic feedback (word order V2/inversion/BIFF, en/ett, adjective agreement,
 // definite forms, tense, typos and å/ä/ö). Pure functions; D = loaded data.
 import { t } from '../i18n.js';
+import { sharesSense } from './data.js';
 
 export const norm = (s) => (s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/[.,!?;:"«»()–—]/g, ' ')
   .replace(/\s+/g, ' ').trim();
@@ -90,6 +91,13 @@ export function checkWord(D, ans, target, { article } = {}) {
   const d = diagnoseWord(D, a.join(' '), tw.join(' '));
   const sameLemma = lemmaOf(D, a.join(' ')).some((id) => lemmaOf(D, tw.join(' ')).includes(id));
   return { y: sameLemma ? 0.4 : 0, ok: false, notes: d ? [d] : [], form: sameLemma };
+}
+
+/** The learner typed another Swedish word with the same meaning (arbeta for jobba)? Returns that word, or null. */
+export function synonymOf(D, ans, x, lang) {
+  const a = words(ans); if (a.length > 1 && (a[0] === 'en' || a[0] === 'ett' || a[0] === 'att')) a.shift();
+  for (const id of lemmaOf(D, a.join(' '))) { const y = D.L.get(id); if (y && y.id !== x.id && y.l !== x.l && y.p === x.p && sharesSense(x, y, lang)) return y; }
+  return null;
 }
 
 // LCS alignment with fuzzy equality

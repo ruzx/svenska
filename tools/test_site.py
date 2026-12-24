@@ -186,9 +186,50 @@ with sync_playwright() as p:
     check('autoNext off: waits', page.locator('.task .fb.ok').count() == 1 and page.locator('button.next.auto').count() == 0)
     page.evaluate("localStorage.setItem('sv:settings', JSON.stringify({...JSON.parse(localStorage.getItem('sv:settings')||'{}'), autoNext:true}))")
 
+    # ---------- learning flow: number keys, looked-up words, retry, early finish, old progress
+    set_model = lambda items: page.evaluate("""(items) => { const d = new Date().toISOString().slice(0, 10);
+      localStorage.setItem('sv:model', JSON.stringify({ v: 1, theta: 7.4, n: 120, placed: true, sessions: 3, items, log: { [d]: { sec: 600, n: 40, ok: 33, nw: 0 } } })); }""", items)
+    model = lambda: page.evaluate("JSON.parse(localStorage.getItem('sv:model'))")
+    page.goto(URL + 'settings.html')
+    set_model({'l:bil_n': {'b': 5, 'n': 3, 'ok': 3, 'st': 3, 'card': {'s': 20, 'd': 5, 'due': 4e12, 'last': int(time.time() * 1000), 'reps': 3, 'lapses': 0}}})
+    page.goto(URL + 'play.html?only=meaning&min=3'); page.wait_for_selector('.task')
+    n_right = page.evaluate("[...document.querySelectorAll('.opt')].findIndex(b => b.dataset.ok) + 1")
+    page.keyboard.press(str(n_right)); page.wait_for_selector('.fb.ok')
+    check('number key picks an option', True)
+    page.keyboard.press('Enter'); page.wait_for_timeout(300); page.wait_for_selector('.task .w.mark')
+    lid = page.locator('.task .w.mark').get_attribute('data-l'); page.locator('.task .w.mark').click(); page.wait_for_selector('.pop'); page.keyboard.press('Escape')
+    page.locator('.opts .opt[data-ok]').first.click(); page.click('button.next'); page.wait_for_timeout(200)
+    check('a word looked up first comes back soon', model()['items']['l:' + lid]['card']['lapses'] == 1)
+    seen = []
+    for _ in range(8):                                             # it returns within the next tasks, in another sentence
+        if not page.locator('.task .w.mark').count(): break
+        seen.append(page.locator('.task .w.mark').get_attribute('data-l'))
+        if seen[-1] == lid: break
+        page.locator('.opts .opt[data-ok]').first.click(); page.click('button.next'); page.wait_for_timeout(200)
+    check('missed word returns in the same session', lid in seen, str(seen))
+    page.click('#exit'); page.wait_for_selector('.summary .stronger'); shot(page, 'summary_stronger')
+    check('Finish shows the summary with what got stronger', page.locator('.stronger .wlist li').count() > 0)
+    check('older progress is kept', model()['items']['l:bil_n']['card']['s'] == 20 and model()['theta'] > 5)
+    r = page.evaluate("""async () => { const c = await import('./js/core/check.js'); const { groups } = await import('./js/acts/grammar.js');
+      const D = await (await import('./js/core/data.js')).loadData(); const x = D.lex.find((y) => y.l === 'jobba' && y.p === 'v');
+      return { syn: c.synonymOf(D, 'arbeta', x, 'en')?.l, no: c.synonymOf(D, 'springa', x, 'en'), bad: D.sentences.filter((s) => groups(D, s).some((g) => typeof g !== 'string')).length }; }""")
+    check('synonyms are recognised', r['syn'] == 'arbeta' and r['no'] is None, str(r)); check('word order works for every sentence', r['bad'] == 0)
+    # "I already know this"
+    page.goto(URL + 'play.html'); page.wait_for_selector('.task')
+    for _ in range(25):
+        typ = page.locator('.task').get_attribute('data-type')
+        if typ == 'intro': break
+        el = page.locator('.task').element_handle(); answer_task(page, typ, {}); page.wait_for_function('(e) => !e.isConnected', arg=el)
+    page.click('button.alt'); page.wait_for_timeout(300)
+    check('"I already know this" moves on', page.locator('.task').get_attribute('data-type') != 'intro' or page.locator('.task').count() == 1)
+    claimed = page.evaluate("""async () => { const { Planner } = await import('./js/core/planner.js'); const D = await (await import('./js/core/data.js')).loadData();
+      const P = new Planner(D, { dryRun: true }); const t = P.queue.find((q) => q.type === 'intro'); P.claim(t); const q = P.queue.find((q) => q.claimed);
+      const m = await import('./js/core/model.js'); m.record(D, q.key, 1, { act: q.type, claimed: true }); return [q.type, m.model().items[q.key].card.s]; }""")
+    check('a known word is checked by typing, then put far ahead', claimed[0] in ('clozeType', 'recall') and claimed[1] >= 25, str(claimed))
+
     # ---------- offline audio
     page.goto(URL + 'settings.html'); page.wait_for_selector('#offline .pack')
-    check('settings: autoNext checkbox + 3 packs', page.locator('#offline .pack').count() == 3)
+    check('settings: autoNext checkbox + 4 packs', page.locator('#offline .pack').count() == 4)
     for pk in ('texts', 'near', 'all'): print('   pack', pk, page.locator(f'.pack[data-pack={pk}] small').inner_text())
     page.evaluate("caches.delete('svenska-audio-v1')")
     page.locator('.pack[data-pack=texts] button.primary').click()
@@ -251,6 +292,9 @@ with sync_playwright() as p:
     subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'list_files.py')], check=True)     # bumps CORE
     core_now = [k for k in page.evaluate("caches.keys()") if k.startswith('svenska-core')]
     page.evaluate("navigator.serviceWorker.getRegistration().then(r => r.update())")
+    page.wait_for_selector('.newver button', timeout=30000)
+    check('new version waits for a tap', all(k in page.evaluate("caches.keys()") for k in core_now))
+    page.click('.newver button')
     ok = False
     def keys():
         for _ in range(20):

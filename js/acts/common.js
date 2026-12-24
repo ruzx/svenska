@@ -3,6 +3,7 @@ import { h, L1 } from '../core/ui.js';
 import { t } from '../i18n.js';
 import { getSettings } from '../core/storage.js';
 import { say } from '../core/audio.js';
+import { sharesSense } from '../core/data.js';
 
 /** word index (non-punctuation tokens) of lemma `lid` in sentence s, or -1 */
 export function wordIndex(s, lid) {
@@ -17,13 +18,13 @@ export function head(root, typeKey, q, sub) {
 }
 /** Lemmas similar to x (same POS, similar frequency) for distractors. */
 export function similar(D, x, n, { tag, exclude = new Set(), sameGender = null } = {}) {
-  const pool = D.lex.filter((y) => y.p === x.p && y.id !== x.id && !exclude.has(y.id) && Math.abs(y.b - x.b) < 1.2 && y.en !== x.en
+  const pool = D.lex.filter((y) => y.p === x.p && y.id !== x.id && !exclude.has(y.id) && Math.abs(y.b - x.b) < 1.2 && !sharesSense(x, y, 'en') && !sharesSense(x, y, 'ru')
     && (!tag || (y.f && y.f[tag])) && (sameGender == null || y.g === sameGender) && !y.l.includes(' '));
   const out = []; const used = new Set([x.en, x.ru]);
   const sh = pool.sort(() => Math.random() - 0.5);
   for (const y of sh) { if (used.has(y.en) || used.has(y.ru)) continue; used.add(y.en); used.add(y.ru); out.push(y); if (out.length >= n) break; }
   if (out.length < n) {   // widen
-    for (const y of D.lex.filter((y) => y.p === x.p && y.id !== x.id && !used.has(y.en))) { out.push(y); used.add(y.en); if (out.length >= n) break; }
+    for (const y of D.lex.filter((y) => y.p === x.p && y.id !== x.id && !used.has(y.en) && !sharesSense(x, y, 'en'))) { out.push(y); used.add(y.en); if (out.length >= n) break; }
   }
   return out;
 }

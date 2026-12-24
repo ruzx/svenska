@@ -62,7 +62,7 @@ export function groups(D, s) {
   if (cur.length) out.push(cur);
   // keep it manageable: merge adjacent small groups from the end while > 8
   while (out.length > 8) { const a = out.pop(); out[out.length - 1] = out[out.length - 1].concat(a); }
-  if (out.length < 3) return W.map((_, i) => [i]);
+  if (out.length < 3) return W.map((tk) => surf(s, tk));
   return out.map((g) => g.map((i) => surf(s, W[i])).join(' '));
 }
 export async function reorder(ctx, task) {
@@ -80,12 +80,25 @@ export async function reorder(ctx, task) {
   const picked = [];
   const render = () => {
     line.replaceChildren(...picked.map((gi, k) => h('button', { class: 'tile in', lang: 'sv', onclick: () => { picked.splice(k, 1); render(); } }, gs[gi])), picked.length ? h('span', { class: 'end' }, end) : '');
-    bank.replaceChildren(...order.map((gi) => h('button', { class: 'tile', lang: 'sv', disabled: picked.includes(gi), onclick: () => { picked.push(gi); render(); } }, gs[gi])));
+    bank.replaceChildren(...order.map((gi, k) => h('button', { class: 'tile', lang: 'sv', disabled: picked.includes(gi), onclick: () => { picked.push(gi); render(); } }, h('kbd', { 'aria-hidden': 'true' }, k + 1), gs[gi])));
   };
   render(); testAnswer(root, gs);
-  const btns = h('div', { class: 'row end' });
+  const btns = h('div', { class: 'row end dock' });
   await new Promise((done) => {
-    const go = h('button', { class: 'btn primary', onclick: () => { if (picked.length === gs.length) done(); } }, t('check'));
+    const check = () => { if (picked.length === gs.length) { document.removeEventListener('keydown', onKey); done(); } };
+    const go = h('button', { class: 'btn primary', onclick: check }, t('check'));
+    // keyboard: number = pick that tile, Backspace = undo, Enter = check
+    const onKey = (e) => {
+      if (!line.isConnected) return document.removeEventListener('keydown', onKey);
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+      const gi = order[+e.key - 1];
+      if (gi !== undefined) { if (!picked.includes(gi)) { picked.push(gi); render(); } }
+      else if (e.key === 'Backspace') { picked.pop(); render(); }
+      else if (e.key === 'Enter' && picked.length === gs.length) check();
+      else return;
+      e.preventDefault();
+    };
+    document.addEventListener('keydown', onKey);
     btns.append(h('button', { class: 'btn', onclick: () => { picked.length = 0; render(); } }, '↺'), go);
     root.append(btns);
   });

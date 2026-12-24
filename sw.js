@@ -1,21 +1,34 @@
 // Service worker: the site works offline.
 // Two caches: svenska-core-vN (html/js/css/icons/data; versioned, replaced on update) and
 // svenska-audio-v1 (voice clips; filled on demand or by the offline-audio pack download; NEVER deleted on update).
-// Code & data: network first (fresh when online). Audio and images: cache first.
-// Bump CORE after publishing changes (tools/list_files.py does it for you).
-const CORE = 'svenska-core-v6';
+// Everything is served from the saved copy first, so repeat visits do not wait for the network. A new version is downloaded
+// in the background (only the files whose hash in data/files.json changed) and takes over when the learner taps "Reload"
+// or has closed the app. While developing on http://localhost files come from the network first.
+// ALWAYS run tools/list_files.py before publishing: it bumps CORE, and without that visitors keep the old copy.
+const CORE = 'svenska-core-v9';
 const AUDIO = 'svenska-audio-v1';
 const fresh = (u) => fetch(new Request(u, { cache: 'reload' }));
 
+const LIST = 'data/files.json';
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
+    const res = await fresh(LIST); if (!res.ok) throw new Error('no file list');
+    const files = await res.clone().json();
+    const prev = (await caches.keys()).filter((k) => /^svenska-core-v\d+$/.test(k) && k !== CORE)
+      .sort((x, y) => +y.split('-v')[1] - +x.split('-v')[1])[0];
+    const old = prev ? await caches.open(prev) : null; let had = {};
+    try { had = await (await old.match(LIST)).json(); } catch { /* first install */ }
     const cache = await caches.open(CORE);
-    let files = ['./', 'index.html', 'play.html', 'read.html', 'settings.html', 'data/files.json'];
-    try { files = await (await fresh('data/files.json')).json(); } catch { /* offline */ }
-    await Promise.allSettled(files.map(async (u) => { const r = await fresh(u); if (r.ok) await cache.put(u, r); }));
-    await self.skipWaiting();
+    // all or nothing: if one file fails, the install fails, the old version stays and the next visit tries again
+    await Promise.all(Object.entries(files).map(async ([u, hash]) => {
+      let r = had[u] === hash && (await old.match(u));
+      if (!r) { r = await fresh(u); if (!r.ok) throw new Error(u); }
+      await cache.put(u, r);
+    }));
+    await cache.put(LIST, res);
   })());
 });
+self.addEventListener('message', (e) => { if (e.data === 'activate') self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const audio = await caches.open(AUDIO);
@@ -30,7 +43,6 @@ self.addEventListener('activate', (e) => {
     await self.clients.claim();
   })());
 });
-const isImg = (p) => /\.(png|svg|woff2?)$/i.test(p);
 self.addEventListener('fetch', (e) => {
   const req = e.request; const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin || req.headers.has('range')) return;
@@ -46,14 +58,9 @@ self.addEventListener('fetch', (e) => {
       } catch { return new Response('', { status: 504 }); }
     }
     const cache = await caches.open(CORE);
-    const net = () => fetch(req, { cache: 'no-cache' }).then((r) => { if (r.ok && r.status === 200) cache.put(req, r.clone()); return r; });
-    if (isImg(url.pathname)) {
-      const hit = await cache.match(req);
-      if (hit) return hit;
-      return net().catch(() => new Response('', { status: 504 }));
-    }
-    try { return await net(); } catch {
-      return (await cache.match(req, { ignoreSearch: req.mode === 'navigate' })) || new Response('Offline', { status: 503 });
-    }
+    const saved = () => cache.match(req, { ignoreSearch: req.mode === 'navigate' });
+    const net = () => fetch(req, { cache: 'no-cache' });
+    if (location.hostname === 'localhost') return net().catch(async () => (await saved()) || new Response('Offline', { status: 503 }));
+    return (await saved()) || net().catch(() => new Response('Offline', { status: 503 }));
   })());
 });

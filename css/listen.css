@@ -1,0 +1,21 @@
+/* Listening page */
+.l-kinds { display: grid; gap: 8px; } @media (min-width: 640px) { .l-kinds { grid-template-columns: 1fr 1fr; } }
+.l-opt { display: flex; border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 12px 14px; cursor: pointer; min-height: 44px; }
+.l-opt.on { border-color: var(--blue); background: var(--blue2); box-shadow: 0 0 0 1px var(--blue) inset; }
+.l-opt:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+.l-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.l-opt span { display: flex; flex-direction: column; gap: 2px; } .l-opt small { font-size: .85rem; } .l-n { color: var(--warn); font-weight: 600; }
+.l-row { display: flex; gap: 8px; } .l-row .l-opt { flex: 1; justify-content: center; align-items: center; padding: 8px 4px; text-align: center; }
+.l-start { padding-bottom: 80px; }
+.l-card { min-height: 230px; text-align: center; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.l-phase { font-weight: 700; font-size: .95rem; letter-spacing: .03em; color: var(--blue); min-height: 1.4em; }
+.l-phase.sayIt, .l-phase.repeat, .l-phase.along { color: var(--ok); }
+.l-en { font-size: 1.15rem; color: var(--muted); margin: 0; } .l-sv .sv { font-size: 1.5rem; } .l-sv { transition: opacity .2s; } .l-sv.wait { opacity: 0; pointer-events: none; }
+.l-ctl { display: flex; justify-content: center; align-items: center; gap: 18px; margin: 18px 0 6px; } .l-ctl .btn { min-width: 64px; min-height: 64px; font-size: 1.4rem; border-radius: 50%; padding: 0; }
+.l-ctl .l-play { min-width: 84px; min-height: 84px; font-size: 1.8rem; }
+.l-time { gap: 20px; } .l-speed { display: flex; gap: 8px; align-items: center; } .l-speed select { width: auto; padding: 4px 8px; font-size: .95rem; }
+.l-rate { display: flex; gap: 10px; margin: 14px 0; } .l-rate .btn { flex: 1; }
+.l-save { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; margin: 18px 0; }
+@media (hover: none) { .l-keys { display: none; } }
+.page-listen [hidden] { display: none; }
+.l-en { transition: opacity .2s; } .l-en.wait { opacity: 0; } .l-more { font-size: 1.15rem; margin: 14px 0 0; }

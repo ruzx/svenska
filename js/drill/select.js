@@ -16,14 +16,15 @@ export function l1Of(s, gloss) {
   return { text: s.en || '', lang: 'en-US' };
 }
 
-export function pickSentence(D, target, { theta, gloss, usedSent, state, relax = 0 }) {
+export function pickSentence(D, target, { theta, gloss, usedSent, state, relax = 0, ok = null, maxW = MAXW }) {
   const pool = target.kind === 'l' ? D.byLemma.get(target.id) : D.byGrammar.get(target.id);
   if (!pool || !pool.length) return null;
-  const cand = pool.length > 500 ? shuffle(pool).slice(0, 500) : pool;
+  const all = ok ? pool.filter(ok) : pool;
+  const cand = all.length > 500 ? shuffle(all).slice(0, 500) : all;
   const pk = (l) => pKnown(D, 'l:' + l);
   let best = null, bestScore = 1e9;
   for (const s of cand) {
-    if (usedSent.has(s.id) || s.words < MINW || s.words > MAXW || !l1Of(s, gloss).text) continue;
+    if (usedSent.has(s.id) || s.words < MINW || s.words > maxW || (ok && !ok(s)) || !l1Of(s, gloss).text) continue;
     if (/\d/.test(s.sv)) continue;
     let unknown = 0;
     for (const l of s.lemmas) if (!(target.kind === 'l' && l === target.id) && pk(l) < 0.5) unknown++;
@@ -35,8 +36,8 @@ export function pickSentence(D, target, { theta, gloss, usedSent, state, relax =
   return best;
 }
 
-/** Returns [{s, target:{kind,id,why}}] — up to `count` distinct phrases. */
-export function buildSession(D, count, gloss) {
+/** Returns [{s, target:{kind,id,why}}] — up to `count` distinct phrases. ok(s): only these sentences; maxW: longest length. */
+export function buildSession(D, count, gloss, { ok, maxW } = {}) {
   const m = model(); const theta = m.theta; const state = loadState(); const now = Date.now();
   const weakL = [], weakG = [];
   for (const [key, it] of Object.entries(m.items)) {
@@ -70,8 +71,8 @@ export function buildSession(D, count, gloss) {
   const used = new Set(); const out = [];
   for (const tg of shuffle(targets)) {
     if (out.length >= count) break;
-    let s = pickSentence(D, tg, { theta, gloss, usedSent: used, state });
-    if (!s) s = pickSentence(D, tg, { theta, gloss, usedSent: used, state, relax: 1 });
+    let s = pickSentence(D, tg, { theta, gloss, usedSent: used, state, ok, maxW });
+    if (!s) s = pickSentence(D, tg, { theta, gloss, usedSent: used, state, relax: 1, ok, maxW });
     if (!s) continue;
     used.add(s.id); out.push({ s, target: tg });
   }

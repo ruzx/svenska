@@ -62,7 +62,7 @@ export async function read(ctx, task) {
   head(root, 'tRead', t('readQ'));
   const r = reader(D, text, { unknownHint: task.unknown });
   root.append(r.el);
-  await nextBtn(root, t('readDone'), { auto: false });
+  await nextBtn(root, t('readDone'), { auto: false, dock: false });
   r.stopAudio();
   root.querySelector('.row.end:last-child')?.remove();
   noteReading(D, Object.keys(text.lem), r.tapped, text.id);

@@ -1,0 +1,250 @@
+# Sentence builder (Listen page): one ladder per grammar point. "# id | tip", then English | Swedish, from short to long.
+# Written for this project, CC BY-SA 4.0. New or changed lines need recordings (see tools/pack_english.py).
+
+# v2 | In Swedish the verb is always the second thing in the sentence.
+I live here | jag bor här
+I live in Sweden now | jag bor i Sverige nu
+Now I live in Sweden | nu bor jag i Sverige
+Now I live in Sweden with my family | nu bor jag i Sverige med min familj
+Today we eat at home | idag äter vi hemma
+Today we eat at home because it is raining | idag äter vi hemma eftersom det regnar
+
+# inversion | When you start with a time or a place, the verb comes next, and the person after it.
+I work | jag jobbar
+Tomorrow I work | imorgon jobbar jag
+Yesterday I worked | igår jobbade jag
+Yesterday I worked from home | igår jobbade jag hemifrån
+In the summer we work less | på sommaren jobbar vi mindre
+In the summer we work less and swim more | på sommaren jobbar vi mindre och badar mer
+
+# question | To ask a yes or no question, start with the verb.
+You have time | du har tid
+Do you have time? | har du tid?
+Do you have time tomorrow? | har du tid imorgon?
+When do you have time? | när har du tid?
+When do you have time to meet? | när har du tid att träffas?
+Where do you want to meet tomorrow? | var vill du träffas imorgon?
+
+# neg_main | The word for not is inte. In a main sentence it comes after the verb.
+I know | jag vet
+I don't know | jag vet inte
+I don't understand | jag förstår inte
+I don't understand what you mean | jag förstår inte vad du menar
+Unfortunately I don't have time | tyvärr har jag inte tid
+Unfortunately I don't have time to help you today | tyvärr har jag inte tid att hjälpa dig idag
+
+# subclause | After words like that and because, inte moves in front of the verb.
+He is not coming | han kommer inte
+I think that he is not coming | jag tror att han inte kommer
+because he is not coming | eftersom han inte kommer
+We can start because he is not coming | vi kan börja eftersom han inte kommer
+She says that she doesn't have time | hon säger att hon inte har tid
+She says that she doesn't have time because she is not finished | hon säger att hon inte har tid eftersom hon inte är klar
+
+# indirect_q | In a question inside a sentence, the person comes before the verb.
+Where does she live? | var bor hon?
+I don't know where she lives | jag vet inte var hon bor
+Is he coming? | kommer han?
+I don't know whether he is coming | jag vet inte om han kommer
+Do you know when the train leaves? | vet du när tåget går?
+Can you ask whether they are open tomorrow? | kan du fråga om de har öppet imorgon?
+
+# gender | Some nouns take en and some take ett. Learn the little word together with the noun.
+a car | en bil
+a house | ett hus
+We have a car and a house | vi har en bil och ett hus
+We are looking for an apartment | vi letar efter en lägenhet
+We are looking for a house by a lake | vi letar efter ett hus vid en sjö
+We are looking for a house by a lake with a garden | vi letar efter ett hus vid en sjö med en trädgård
+
+# definite | In Swedish the word the becomes an ending on the noun.
+the car | bilen
+the house | huset
+The car is outside the house | bilen står utanför huset
+The key is on the table | nyckeln ligger på bordet
+The key is on the table in the kitchen | nyckeln ligger på bordet i köket
+Can you take the key from the table in the kitchen? | kan du ta nyckeln från bordet i köket?
+
+# plural | Many nouns get an ending in the plural, but most ett words that end in a consonant stay the same.
+a car, two cars | en bil, två bilar
+a house, two houses | ett hus, två hus
+two weeks | två veckor
+The children have two weeks off | barnen är lediga i två veckor
+We need three chairs | vi behöver tre stolar
+We need three chairs and two tables | vi behöver tre stolar och två bord
+
+# adj_agree | The adjective gets a T with ett words, and an A in the plural.
+a big car | en stor bil
+a big house | ett stort hus
+two big houses | två stora hus
+The house is expensive | huset är dyrt
+The apartments are expensive | lägenheterna är dyra
+The house is old but the apartments are new | huset är gammalt men lägenheterna är nya
+
+# adj_def | When there is an adjective, you say the twice: once in front, and once as an ending.
+the big car | den stora bilen
+the big house | det stora huset
+They live in the big house | de bor i det stora huset
+the red house by the lake | det röda huset vid sjön
+They live in the red house by the lake | de bor i det röda huset vid sjön
+Do you remember the old man in the red house? | minns du den gamla mannen i det röda huset?
+
+# possessive | Swedish has a special word for his own and her own. It points back to the person who does something.
+He calls his brother | han ringer sin bror
+She loves her job | hon älskar sitt jobb
+She loves her job and her colleagues | hon älskar sitt jobb och sina kollegor
+His brother lives in Lund | hans bror bor i Lund
+He visits his brother every summer | han hälsar på sin bror varje sommar
+He visits his brother and his children every summer | han hälsar på sin bror och sina barn varje sommar
+
+# comparison | To compare, many adjectives just add an ending, but good and big change completely.
+warmer | varmare
+Today it is warmer | idag är det varmare
+Today it is warmer than yesterday | idag är det varmare än igår
+This is better | det här är bättre
+This is better than I thought | det här är bättre än jag trodde
+This is the best coffee I have had | det här är det bästa kaffe jag har druckit
+
+# past | Regular verbs get an ending in the past. The most common verbs change inside.
+I called | jag ringde
+I called you yesterday | jag ringde dig igår
+I called you yesterday but you didn't answer | jag ringde dig igår men du svarade inte
+We went home | vi gick hem
+We ate and then we went home | vi åt och sedan gick vi hem
+We ate at a restaurant and then we went home | vi åt på restaurang och sedan gick vi hem
+
+# perfect | I have done something works as in English: have, plus a special form of the verb.
+I have eaten | jag har ätit
+I have already eaten | jag har redan ätit
+Have you seen my keys? | har du sett mina nycklar?
+I have lived here for five years | jag har bott här i fem år
+I have never been to Norway | jag har aldrig varit i Norge
+I have lived here for five years but I have never been to Norway | jag har bott här i fem år men jag har aldrig varit i Norge
+
+# pluperfect | I had done something uses had, plus the same form of the verb as I have done.
+The train had left | tåget hade gått
+When we came, the train had left | när vi kom hade tåget gått
+I had forgotten | jag hade glömt
+I had forgotten my phone | jag hade glömt min mobil
+I had forgotten my phone at work | jag hade glömt min mobil på jobbet
+I couldn't call because I had forgotten my phone at work | jag kunde inte ringa eftersom jag hade glömt min mobil på jobbet
+
+# future | Swedish has two futures: one for plans, and one for predictions.
+I am going to cook | jag ska laga mat
+I am going to cook tonight | jag ska laga mat ikväll
+It will rain | det kommer att regna
+It will rain tomorrow | det kommer att regna imorgon
+We are going to go to the sea this weekend | vi ska åka till havet i helgen
+We are going to go to the sea, but it will rain | vi ska åka till havet, men det kommer att regna
+
+# modal | After can, must and want, the next verb has its basic form.
+I can come | jag kan komma
+I can't come | jag kan inte komma
+I can't come tomorrow | jag kan inte komma imorgon
+I must work | jag måste jobba
+I can't come tomorrow because I must work | jag kan inte komma imorgon eftersom jag måste jobba
+I want to come, but I can't, because I must work | jag vill komma, men jag kan inte, eftersom jag måste jobba
+
+# conditional | One word covers would. After an if part, the verb comes before the person.
+I would like a coffee | jag skulle vilja ha en kaffe
+I would buy a boat | jag skulle köpa en båt
+If I had money | om jag hade pengar
+If I had money, I would buy a boat | om jag hade pengar skulle jag köpa en båt
+If I had time | om jag hade tid
+If I had more time, I would read more books | om jag hade mer tid skulle jag läsa fler böcker
+
+# imperative | To tell someone what to do, use the short form of the verb.
+Wait! | vänta!
+Wait a moment! | vänta ett ögonblick!
+Come here! | kom hit!
+Don't forget the keys! | glöm inte nycklarna!
+Close the door, please | stäng dörren, är du snäll
+Close the door and turn off the light, please | stäng dörren och släck lampan, är du snäll
+
+# s_passive | Add an S to the verb, and something is done, without saying who does it.
+The shop opens at nine | affären öppnas klockan nio
+The door is locked at ten | dörren låses klockan tio
+The bread is baked here | brödet bakas här
+The bread is baked here every morning | brödet bakas här varje morgon
+The letter must be sent today | brevet måste skickas idag
+The letter must be sent before twelve o'clock today | brevet måste skickas före klockan tolv idag
+
+# bli_passive | To say that something happened to someone, you can say that they became invited, or became hired.
+He was invited | han blev bjuden
+He was invited to the party | han blev bjuden på festen
+She was hired | hon blev anställd
+She was hired last week | hon blev anställd förra veckan
+The bike was stolen | cykeln blev stulen
+The bike was stolen outside the station | cykeln blev stulen utanför stationen
+
+# deponent | Some verbs always end in S, like meet, hope and remember.
+We'll meet tomorrow | vi träffas imorgon
+We'll meet at the station tomorrow | vi träffas på stationen imorgon
+I hope | jag hoppas
+I hope that it goes well | jag hoppas att det går bra
+I remember | jag minns
+I hope that you remember where we are meeting | jag hoppas att du minns var vi ska träffas
+
+# particle | A small word after the verb changes its meaning, and that small word gets the stress.
+I like coffee | jag tycker om kaffe
+Can you turn off the TV? | kan du stänga av teven?
+I get up at six | jag går upp klockan sex
+On Sundays I get up late | på söndagar går jag upp sent
+I agree with you | jag håller med dig
+I agree with you, but I don't like the idea | jag håller med dig, men jag tycker inte om idén
+
+# reflexive | Some verbs need an extra word like myself or yourself, for example feel and hurry.
+I feel tired | jag känner mig trött
+She feels tired | hon känner sig trött
+Hurry up! | skynda dig!
+We must hurry | vi måste skynda oss
+The children are learning Swedish | barnen lär sig svenska
+The children are learning Swedish faster than we are | barnen lär sig svenska snabbare än vi
+
+# time_prep | Listen for the small word: for a week, and in a week, use different ones.
+in a week | om en vecka
+We are leaving in a week | vi åker om en vecka
+for a week | i en vecka
+We are staying for a week | vi stannar i en vecka
+a year ago | för ett år sedan
+We moved here a year ago | vi flyttade hit för ett år sedan
+
+# place_prep | At work and at the hospital use a different small word than at school.
+at work | på jobbet
+at school | i skolan
+She is at work | hon är på jobbet
+She is at work and the children are at school | hon är på jobbet och barnen är i skolan
+He works at a hospital | han jobbar på ett sjukhus
+He works at a hospital in Malmö | han jobbar på ett sjukhus i Malmö
+
+# det_finns | To say there is, Swedish says it is found.
+There is coffee | det finns kaffe
+There is coffee in the kitchen | det finns kaffe i köket
+Is there a pharmacy here? | finns det ett apotek här?
+Is there a pharmacy near the station? | finns det ett apotek nära stationen?
+There is no milk | det finns ingen mjölk
+There is coffee in the kitchen, but there is no milk | det finns kaffe i köket, men det finns ingen mjölk
+
+# relative | One short word means who, which, and that.
+the woman who lives here | kvinnan som bor här
+I know the woman who lives here | jag känner kvinnan som bor här
+the book that I read | boken som jag läste
+The book that I read was good | boken som jag läste var bra
+I have a friend who speaks Swedish | jag har en vän som pratar svenska
+I have a friend who speaks Swedish and works at a school | jag har en vän som pratar svenska och jobbar på en skola
+
+# conjunction | Because and that's why are different words. After that's why, the verb comes first.
+I am tired | jag är trött
+I am tired because I slept badly | jag är trött eftersom jag sov dåligt
+I slept badly, so I am tired | jag sov dåligt, så jag är trött
+I slept badly. That's why I am tired | jag sov dåligt. Därför är jag trött
+I am tired, but I am going to work | jag är trött, men jag går till jobbet
+Although I am tired, I am going to work | fastän jag är trött går jag till jobbet
+
+# ju_desto | The more, the better uses two different words for the.
+the more, the better | ju mer, desto bättre
+the earlier, the better | ju tidigare, desto bättre
+the more I read | ju mer jag läser
+The more I read, the more I learn | ju mer jag läser, desto mer lär jag mig
+the more you practise | ju mer du övar
+The more you practise, the easier it gets | ju mer du övar, desto lättare blir det

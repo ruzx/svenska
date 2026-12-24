@@ -1,15 +1,22 @@
 // Loads data/*.json once and builds indexes.
 const base = new URL('../../data/', import.meta.url);
 let P = null;
+const files = new Map();   // one download per file, shared by loadHome and loadData
+const once = (name, fallback) => { if (!files.has(name)) files.set(name, j(name, fallback)); return files.get(name); };
 async function j(name, fallback) {
   try { const r = await fetch(new URL(name, base)); if (!r.ok) throw new Error(r.status); return await r.json(); } catch (e) {
     if (fallback !== undefined) return fallback; throw e;
   }
 }
+/** Just the words and texts: enough for the home page (sentences.json is 7 MB and only needed for practice). */
+export async function loadHome() {
+  const [lex, texts] = await Promise.all([once('lex.json'), once('texts.json')]);
+  return { lex, texts, L: new Map(lex.map((x) => [x.id, x])), T: new Map(texts.map((t) => [t.id, t])) };
+}
 export function loadData() {
   return (P ??= (async () => {
     const [lex, sentences, texts, grammar, chunks, sounds, audio] = await Promise.all([
-      j('lex.json'), j('sentences.json'), j('texts.json'), j('grammar.json'), j('chunks.json'), j('sounds.json'), j('audio.json', {}),
+      once('lex.json'), once('sentences.json'), once('texts.json'), once('grammar.json'), once('chunks.json'), once('sounds.json'), once('audio.json', {}),
     ]);
     const D = { lex, sentences, texts, grammar, chunks, sounds, audio };
     D.L = new Map(lex.map((x) => [x.id, x]));
@@ -45,6 +52,11 @@ export function loadData() {
   })());
 }
 export const gloss = (D, x, lang) => (lang === 'ru' ? x.ru : x.en) || x.en;
+/** The separate meanings in a gloss: "work, job; task (at work)" -> work | job | task */
+export function senses(x, lang) {
+  return gloss(null, x, lang).toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;/]/).map((s) => s.trim().replace(/^to /, '')).filter(Boolean);
+}
+export const sharesSense = (x, y, lang) => { const a = senses(x, lang); return senses(y, lang).some((s) => a.includes(s)); };
 /** "en bil – bilen – bilar" etc. for the word popup */
 export function formLine(x) {
   const f = x.f || {};

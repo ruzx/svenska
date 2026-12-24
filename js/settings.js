@@ -8,6 +8,7 @@ import { t, applyI18n } from './i18n.js';
 import { registerSW } from './pwa.js';
 import { pathEl } from './path.js';
 import { offlinePanel } from './core/offline.js';
+import { loadEnglish } from './listen/clips.js';
 
 registerSW(); applyI18n();
 const app = document.getElementById('app');
@@ -16,6 +17,7 @@ const TYPES = [['meaning', 'tMeaning'], ['cloze', 'tCloze'], ['clozeType', 'tClo
 
 (async () => {
   const D = await loadData(); setManifest(D.has);
+  D.en = await loadEnglish().catch(() => null);
   document.addEventListener('pointerdown', unlock, { once: true });
   render(D);
   if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => render(D);

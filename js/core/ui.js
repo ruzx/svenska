@@ -46,6 +46,9 @@ export function sentenceEl(D, s, opts = {}) {
   if (pos < text.length) el.append(text.slice(pos));
   return el;
 }
+// Words looked up during the current task before it was answered: a looked-up word was not remembered (see play.js).
+export const peeked = new Set(); let answered = false;
+export function startTask() { peeked.clear(); answered = false; }
 let pop = null;
 export function closePopup() { if (pop) { pop.remove(); pop = null; } }
 document.addEventListener('click', (e) => { if (pop && !pop.contains(e.target)) closePopup(); });
@@ -55,6 +58,7 @@ export function wordPopup(D, anchor, lid, { sid, pre, surface, tapped, onTap } =
   closePopup();
   const x = D.L.get(lid); if (!x) return;
   if (tapped) tapped.add(lid);
+  if (!answered) peeked.add(lid);
   noteTap(D, lid, sid); onTap?.(lid);
   const p = pre && D.L.get(pre);
   const inDeck = !!model().items['l:' + lid]?.mined;
@@ -92,12 +96,18 @@ export function transToggle(s) {
   const b = h('button', { class: 'link', onclick: () => { tr.hidden = !tr.hidden; } }, t('showTranslation'));
   return h('div', { class: 'trwrap' }, b, tr);
 }
-/** Multiple-choice options; resolves with the chosen index. */
+/** Multiple-choice options; resolves with the chosen index. Number keys 1-9 pick one too. */
 export function choices(container, labels, { lang, correct } = {}) {
   return new Promise((res) => {
     const box = h('div', { class: 'opts' });
-    labels.forEach((l, i) => box.append(h('button', { class: 'opt', lang: lang || null, 'data-ok': TEST && i === correct ? '1' : null, onclick: () => res({ i, box }) }, l)));
-    container.append(box);
+    const pick = (i) => { document.removeEventListener('keydown', onKey); answered = true; res({ i, box }); };
+    const onKey = (e) => {
+      if (!box.isConnected) return document.removeEventListener('keydown', onKey);
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.target.matches?.('input,textarea,select')) return;
+      const i = +e.key - 1; if (i >= 0 && i < labels.length) { e.preventDefault(); pick(i); }
+    };
+    labels.forEach((l, i) => box.append(h('button', { class: 'opt', lang: lang || null, 'data-ok': TEST && i === correct ? '1' : null, onclick: () => pick(i) }, h('kbd', { 'aria-hidden': 'true' }, i + 1), l)));
+    container.append(box); document.addEventListener('keydown', onKey);
   });
 }
 export function markChoices(box, chosen, correct) {
@@ -109,7 +119,7 @@ export function markChoices(box, chosen, correct) {
 }
 let lastOk = false;   // result of the last feedback(); nextBtn auto-advances after a right answer
 export function feedback(container, { ok, partial, title, notes = [], answer, extra }) {
-  lastOk = !!ok;
+  lastOk = !!ok; answered = true;
   const cls = ok ? 'fb ok' : partial ? 'fb partial' : 'fb bad';
   const el = h('div', { class: cls, role: 'status' },
     h('b', {}, title || (ok ? t('correct') : partial ? t('almost') : t('wrong'))),
@@ -117,25 +127,30 @@ export function feedback(container, { ok, partial, title, notes = [], answer, ex
     notes.length ? h('ul', {}, notes.map((n) => h('li', {}, n))) : null,
     extra || null);
   container.append(el);
+  // on a phone the Next button is fixed at the bottom: keep the explanation above it
+  requestAnimationFrame(() => el.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
   return el;
 }
 /** A big "Next" button; resolves when pressed (Enter works too). After a right answer (and with the autoNext
- *  setting) it fills up and continues by itself; any other click/key cancels that. Pass {auto:false} to never do so. */
-export function nextBtn(container, label, { auto } = {}) {
+ *  setting) it fills up and continues by itself; any other click/key cancels that. Pass {auto:false} to never do so.
+ *  dock: on phones the button sits at the bottom of the screen; alt: label of a second button (resolves with 'alt'). */
+export function nextBtn(container, label, { auto, dock = true, alt } = {}) {
   const go = auto !== false && getSettings().autoNext && lastOk; lastOk = false;
   return new Promise((res) => {
     let timer = 0;
     const b = h('button', { class: 'btn primary next', onclick: () => { cleanup(); res(); } }, label || t('next'));
     const cancel = (e) => {
+      if (!b.isConnected) return cleanup();
       if (e.type === 'keydown' && (e.key === 'Enter' || e.key === 'Shift' || e.key === 'Control' || e.key === 'Alt' || e.key === 'Meta')) return;
       if (e.type === 'pointerdown' && b.contains(e.target)) return;
       clearTimeout(timer); b.classList.remove('auto');
       document.removeEventListener('pointerdown', cancel, true); document.removeEventListener('keydown', cancel, true);
     };
-    const onKey = (e) => { if (e.key === 'Enter' && !e.target.matches('input,textarea')) { e.preventDefault(); b.click(); } };
+    const onKey = (e) => { if (!b.isConnected) return cleanup(); if (e.repeat) return; if (e.key === 'Enter' && !e.target.matches('input,textarea')) { e.preventDefault(); b.click(); } };
     const cleanup = () => { clearTimeout(timer); document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', cancel, true); document.removeEventListener('keydown', cancel, true); };
     setTimeout(() => document.addEventListener('keydown', onKey), 50);
-    container.append(h('div', { class: 'row end' }, b)); b.focus({ preventScroll: true });
+    container.append(h('div', { class: 'row end' + (dock ? ' dock' : '') },
+      alt ? h('button', { class: 'btn alt', onclick: () => { cleanup(); res('alt'); } }, alt) : null, b)); b.focus({ preventScroll: true });
     if (go) {
       const ms = container.querySelector('.opts button:disabled') ? 700 : 1200;   // multiple choice: snappier
       b.style.setProperty('--auto-ms', ms + 'ms'); b.classList.add('auto');

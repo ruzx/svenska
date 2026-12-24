@@ -30,6 +30,7 @@ const blank = () => ({
   v: 1, theta: 7.0, n: 0, placed: false, placedAt: null,
   items: {},            // key -> {b, n, ok, st, card, last, lapse, sent}
   taps: {}, read: {}, recent: [], offset: 0,
+  miss: [],              // latest mistakes: {k: item key, s: sentence id, at}
   log: {}, types: {}, lastTypes: [], sessions: 0, created: Date.now(),
 });
 let M = null;
@@ -74,7 +75,7 @@ export function predict(D, key, act) {
   return a.guess + (1 - a.guess) * sig(logit - a.d);
 }
 
-/** Record one answer. y in [0,1]; opts: {act, sentenceId, fast, hinted, primary}
+/** Record one answer. y in [0,1]; opts: {act, sentenceId, fast, hinted, primary, claimed ("I already know this")}
  *  primary=false: incidental evidence (other words in a sentence) — small updates, no new cards. */
 export function record(D, key, y, opts = {}) {
   const m = model(); const now = Date.now();
@@ -101,7 +102,7 @@ export function record(D, key, y, opts = {}) {
       const g = y < 0.5 ? 1 : opts.hinted || y < 0.9 ? 2 : (opts.fast && a.stage >= 3 ? 4 : 3);
       it.card = review(it.card, g, now);
       if (g === 1) it.lapse = (it.lapse || 0) + 1;
-    } else if (y >= 0.9 && p > 0.8 && a.stage >= 2) {
+    } else if (y >= 0.9 && !opts.hinted && (p > 0.8 || opts.claimed) && a.stage >= 2) {
       it.card = knownCard(now, a.stage >= 3 ? 45 : 25);      // clearly known already
     } else if (y >= 0.5) {
       it.card = review(null, opts.hinted ? 2 : 3, now);
@@ -111,6 +112,7 @@ export function record(D, key, y, opts = {}) {
   }
   // session success tracking → challenge controller aims at 80–85 %
   if (opts.primary !== false) {
+    if (y < 0.5 && key[0] !== 'p' && key[0] !== 't' && key[0] !== 'w' && cardable) { (m.miss ??= []).push({ k: key, s: opts.sentenceId, at: now }); if (m.miss.length > 80) m.miss.shift(); }
     m.recent.push(y >= 0.5 ? 1 : 0); if (m.recent.length > 40) m.recent.shift();
     const k = m.types[act] || (m.types[act] = { n: 0, ok: 0 }); k.n++; if (y >= 0.5) k.ok++;
     if (m.recent.length >= 10) {

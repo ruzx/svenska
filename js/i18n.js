@@ -2,7 +2,7 @@
 import { getSettings } from './core/storage.js';
 const S = {
   en: {
-    app: 'Svenska — step by step', drillNav: 'Phrase drills', deskNav: 'Type & video', drillTile: 'Listen, say it, hear it — your hard words in short phrases', deskTile: 'Type what you hear (desktop) — also with your own videos and subtitles', tagline: 'Swedish for the intermediate plateau: read, listen, speak, write — at exactly your level.',
+    app: 'Svenska — step by step', listenNav: 'Listen', listenTile: 'Hands-free: English, then Swedish. Works with the screen off', offPackEn: 'English recordings (for Listen)', drillNav: 'Phrase drills', deskNav: 'Type & video', drillTile: 'Listen, say it, hear it — your hard words in short phrases', deskTile: 'Type what you hear (desktop) — also with your own videos and subtitles', tagline: 'Swedish for the intermediate plateau: read, listen, speak, write — at exactly your level.',
     start: 'Start today’s session', startFirst: 'Start — first session', minutes: '≈ {n} min', read: 'Reading room', progress: 'Progress & settings',
     install: 'Install app', streak: '{n}-day streak', thisWeek: '{n} min this week', due: '{n} things to review',
     path: 'Your path', step: 'Step {n} of {m}', words: '≈ {n} words you know', nextStep: 'Next: {s}',
@@ -27,6 +27,7 @@ const S = {
     settings: 'Settings', uiLang: 'Interface language', glossLang: 'Translations', sessionLen: 'Session length', voiceRate: 'Voice speed',
     audioSrc: 'Voice', audioAuto: 'Recorded clips (browser voice if missing)', audioBrowser: 'Always browser voice', browserVoice: 'Browser voice', testVoice: 'Test',
     autoNext: 'Continue automatically after a right answer',
+    autoTitle: 'Download by itself on Wi-Fi', autoOff: 'Off', autoLevel: 'For my level (≈ {mb} MB)', autoAll: 'Everything (≈ {mb} MB)', autoHow: 'Texts, Listen and sentences. Only on Wi-Fi, never on mobile data. It downloads while the app is open and goes on next time.', autoWait: 'You are on mobile data. The download goes on when you are on Wi-Fi.', autoRun: 'On Wi-Fi, downloading:', autoReady: 'All saved. New clips will be added on Wi-Fi.', autoUnknown: 'This browser does not say whether you are on Wi-Fi (iPhone, Firefox and computers do not; Chrome on Android does). Use the buttons below while you are on Wi-Fi.',
     offAudio: 'Offline audio', offIntro: 'Download voice clips so that they also play without internet. Clips you hear are saved anyway; the site also quietly fetches the clips you will need next.',
     offPackTexts: 'Texts, words and sounds', offPackNear: 'Sentences near my level', offPackAll: 'All sentences',
     offClips: '{n} clips ≈ {mb} MB', offGet: 'Download', offPause: 'Pause', offResume: 'Resume', offCancel: 'Cancel', offDelete: 'Delete offline audio', offDeleteConfirm: 'Delete all downloaded voice clips from this device?',
@@ -47,10 +48,12 @@ const S = {
     fbDiacritics: 'Watch å, ä, ö: {w}', fbTypo: 'Small typo — accepted: {w}', fbSin: '“sin/sitt/sina” refers back to the subject of the same clause.',
     lintInversion: 'Check the word order after “{w}”: verb before subject.', lintBiff: 'In “{w} …” clauses “inte” comes before the verb.', lintEtt: '“{w}” is an ett-word.', lintEn: '“{w}” is an en-word.',
     lintAdj: 'Adjective agreement: “{w}”.', lintUnknown: 'Check: {w}', lintShort: 'Try to write at least one full sentence.', lintNone: 'No common errors spotted. Compare with the model answer.',
+    knowIt: 'I already know this', synonym: '“{w}” also fits! Here another word is wanted: {a}… ({n} letters)', stronger: 'Stronger today', comingBack: 'Coming back soon', backIn: 'back in {n} d', showAll: 'All {n} words',
+    newVersion: 'New version ready', reload: 'Reload',
     offline: 'Works offline once loaded.', loading: 'Loading…', of: 'of',
   },
   ru: {
-    app: 'Svenska — шаг за шагом', drillNav: 'Фразы', deskNav: 'Печать и видео', drillTile: 'Послушать, сказать, услышать — трудные слова в коротких фразах', deskTile: 'Печатайте услышанное (ПК) — и со своими видео и субтитрами', tagline: 'Шведский для тех, кто застрял на среднем уровне: читать, слушать, говорить, писать — точно на вашем уровне.',
+    app: 'Svenska — шаг за шагом', listenNav: 'Слушать', listenTile: 'Без рук: по-английски, затем по-шведски. Работает с выключенным экраном', offPackEn: 'Английские записи (для «Слушать»)', drillNav: 'Фразы', deskNav: 'Печать и видео', drillTile: 'Послушать, сказать, услышать — трудные слова в коротких фразах', deskTile: 'Печатайте услышанное (ПК) — и со своими видео и субтитрами', tagline: 'Шведский для тех, кто застрял на среднем уровне: читать, слушать, говорить, писать — точно на вашем уровне.',
     start: 'Начать занятие', startFirst: 'Начать — первое занятие', minutes: '≈ {n} мин', read: 'Читальный зал', progress: 'Прогресс и настройки',
     install: 'Установить', streak: '{n} дн. подряд', thisWeek: '{n} мин за неделю', due: 'Повторить: {n}',
     path: 'Ваш путь', step: 'Шаг {n} из {m}', words: '≈ {n} знакомых слов', nextStep: 'Дальше: {s}',
@@ -75,6 +78,7 @@ const S = {
     settings: 'Настройки', uiLang: 'Язык интерфейса', glossLang: 'Переводы', sessionLen: 'Длительность занятия', voiceRate: 'Скорость речи',
     audioSrc: 'Голос', audioAuto: 'Записанные файлы (иначе голос браузера)', audioBrowser: 'Всегда голос браузера', browserVoice: 'Голос браузера', testVoice: 'Тест',
     autoNext: 'Переходить дальше автоматически после верного ответа',
+    autoTitle: 'Скачивать автоматически по Wi-Fi', autoOff: 'Нет', autoLevel: 'Для моего уровня (≈ {mb} МБ)', autoAll: 'Всё (≈ {mb} МБ)', autoHow: 'Тексты, «Слушать» и предложения. Только по Wi-Fi, никогда через мобильный интернет. Скачивается, пока приложение открыто, и продолжается в следующий раз.', autoWait: 'Сейчас мобильный интернет. Загрузка продолжится по Wi-Fi.', autoRun: 'Wi-Fi, скачивается:', autoReady: 'Всё сохранено. Новые клипы добавятся по Wi-Fi.', autoUnknown: 'Этот браузер не сообщает, Wi-Fi это или нет (iPhone, Firefox и компьютеры не сообщают, Chrome на Android сообщает). Пользуйтесь кнопками ниже, когда вы в сети Wi-Fi.',
     offAudio: 'Аудио офлайн', offIntro: 'Скачайте озвучку, чтобы она работала без интернета. Прослушанные фразы сохраняются сами; сайт также тихо подгружает то, что понадобится дальше.',
     offPackTexts: 'Тексты, слова и звуки', offPackNear: 'Предложения вашего уровня', offPackAll: 'Все предложения',
     offClips: '{n} клипов ≈ {mb} МБ', offGet: 'Скачать', offPause: 'Пауза', offResume: 'Продолжить', offCancel: 'Отмена', offDelete: 'Удалить офлайн-аудио', offDeleteConfirm: 'Удалить все скачанные аудиоклипы с этого устройства?',
@@ -95,6 +99,8 @@ const S = {
     fbDiacritics: 'Внимание к å, ä, ö: {w}', fbTypo: 'Опечатка — засчитано: {w}', fbSin: '«sin/sitt/sina» относится к подлежащему того же предложения.',
     lintInversion: 'Проверьте порядок слов после «{w}»: глагол перед подлежащим.', lintBiff: 'В придаточном «{w} …» «inte» стоит перед глаголом.', lintEtt: '«{w}» — слово ett.', lintEn: '«{w}» — слово en.',
     lintAdj: 'Согласование прилагательного: «{w}».', lintUnknown: 'Проверьте: {w}', lintShort: 'Попробуйте написать хотя бы одно полное предложение.', lintNone: 'Типичных ошибок не найдено. Сравните с образцом.',
+    knowIt: 'Я уже знаю это слово', synonym: '«{w}» тоже подходит! Здесь нужно другое слово: {a}… (букв: {n})', stronger: 'Сегодня окрепло', comingBack: 'Скоро вернётся', backIn: 'снова через {n} дн.', showAll: 'Все слова: {n}',
+    newVersion: 'Готова новая версия', reload: 'Обновить',
     offline: 'Работает офлайн после загрузки.', loading: 'Загрузка…', of: 'из',
   },
 };
