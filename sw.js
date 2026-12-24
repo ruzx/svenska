@@ -5,7 +5,7 @@
 // in the background (only the files whose hash in data/files.json changed) and takes over when the learner taps "Reload"
 // or has closed the app. While developing on http://localhost files come from the network first.
 // ALWAYS run tools/list_files.py before publishing: it bumps CORE, and without that visitors keep the old copy.
-const CORE = 'svenska-core-v9';
+const CORE = 'svenska-core-v10';
 const AUDIO = 'svenska-audio-v1';
 const fresh = (u) => fetch(new Request(u, { cache: 'reload' }));
 
