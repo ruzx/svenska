@@ -2,7 +2,9 @@
 import { getSettings } from '../core/storage.js';
 const S = {
   en: {
-    title: 'Listen', book: 'For longer listening: the audiobook', intro: 'For washing dishes, walking or commuting. Each session is one audio track, so it keeps playing when the screen is off.',
+    title: 'Listen', all: 'Listen to everything', tap: 'Tap to start', homeQ: 'A button for this on the phone\'s home screen',
+    homeA: 'In Chrome, first add the site to the home screen (menu ⋮, then Install or Add to Home screen). Then press and hold the Svenska icon until “Listen to everything” appears, and drag it to the home screen. One tap on it starts the sound. The length is the one you used last.',
+    book: 'For longer listening: the audiobook', intro: 'For washing dishes, walking or commuting. Each session is one audio track, so it keeps playing when the screen is off.',
     mix: 'Everything mixed', mixD: 'A bit of every training in one go, with a short announcement before each: sentences, mistakes, builder, sounds, a story, shadowing and music. In 5 minutes there is no room for the builder and the story.',
     sentences: 'Sentences', sentencesD: 'English, then Swedish twice. Later the English comes back and you say the Swedish first. Chosen from what is hard at your level.',
     mistakes: 'Your mistakes', mistakesD: 'The words and grammar you got wrong lately, in the same sentence or a new one.',
@@ -23,7 +25,9 @@ const S = {
     returns: 'Sentences you heard return after 1, 3, 7, 14 and 30 days. Listening alone does not change your level.',
   },
   ru: {
-    title: 'Слушать', book: 'Слушать подольше: аудиокнига', intro: 'Для мытья посуды, прогулки или дороги. Каждое занятие — одна звуковая дорожка, поэтому она играет и с выключенным экраном.',
+    title: 'Слушать', all: 'Слушать всё подряд', tap: 'Нажмите, чтобы начать', homeQ: 'Кнопка для этого на экране телефона',
+    homeA: 'В Chrome сначала добавьте сайт на главный экран (меню ⋮, затем «Установить» или «Добавить на главный экран»). Потом нажмите и удерживайте значок Svenska, пока не появится “Listen to everything”, и перетащите его на экран. Одно нажатие включает звук. Длительность берётся с прошлого раза.',
+    book: 'Слушать подольше: аудиокнига', intro: 'Для мытья посуды, прогулки или дороги. Каждое занятие — одна звуковая дорожка, поэтому она играет и с выключенным экраном.',
     mix: 'Всё вместе', mixD: 'Понемногу из каждой тренировки подряд, с коротким объявлением перед каждой: предложения, ошибки, конструктор, звуки, история, шэдоуинг и музыка. В 5 минут конструктор и история не помещаются.',
     sentences: 'Предложения', sentencesD: 'По-английски, затем дважды по-шведски. Позже звучит английский, и вы первым говорите по-шведски. Подобрано из того, что трудно на вашем уровне.',
     mistakes: 'Ваши ошибки', mistakesD: 'Слова и грамматика, где вы недавно ошиблись, в том же предложении или в новом.',

@@ -1,4 +1,7 @@
 /* Listening page */
+#all { display: flex; flex-direction: column; width: 100%; margin: 6px 0; } .l-how { margin: 0 0 16px; } .l-how summary { cursor: pointer; color: var(--muted); font-size: .9rem; padding: 6px 0; }
+.l-tap { position: fixed; inset: 0; z-index: 50; border: 0; background: var(--blue); color: #fff; font: inherit; font-size: 1.6rem; font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: pointer; }
+.l-tap span { font-size: 6rem; line-height: 1; }
 .l-kinds { display: grid; gap: 8px; } @media (min-width: 640px) { .l-kinds { grid-template-columns: 1fr 1fr; } }
 .l-opt { display: flex; border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 12px 14px; cursor: pointer; min-height: 44px; }
 .l-opt.on { border-color: var(--blue); background: var(--blue2); box-shadow: 0 0 0 1px var(--blue) inset; }

@@ -58,6 +58,10 @@ It has chapter 1 of *Nils Holgersson* (Selma Lagerlöf, public domain) and opens
 
 **Listen** (`listen.html`) is the hands-free part: 5–30 minutes to play while washing dishes or walking.
 
+**One-tap start:** `listen.html?go=1` plays *Everything mixed* at once, with the length of last time. The manifest offers it as an app shortcut:
+press and hold the Svenska icon on Android, then drag *Listen to everything* to the home screen. Chrome allows sound without a tap for sites on
+the home screen; if it is blocked, one big button covers the page.
+
 | Training | What you hear |
 |---|---|
 | 🔀 Everything mixed | a bit of each training below, with a short spoken announcement before each (`mixPlan` in `programs.js`) |

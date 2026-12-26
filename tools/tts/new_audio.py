@@ -7,11 +7,14 @@
 
 Swedish: Supertonic-3, voice F2 (story questions: M1). English: Kokoro v0.19, voice am_michael. Every sentence is heard by speech
 recognition (faster-whisper) and spoken again, a little differently, until it is understood; the best take is kept.
-It may be stopped at any time (close the window); the next run goes on where it stopped. Nothing is published.
+It may be stopped at any time (close the window); the next run goes on where it stopped. Only one run at a time.
+It works quietly, with half of the processor. speed_full.bat makes it faster and louder, speed_quiet.bat quiet again, also while it runs. Nothing is published.
 tools/tts/recorded.json remembers which text each clip says, so a changed line is recorded again."""
 import argparse, difflib, glob, hashlib, html, json, os, random, re, shutil, subprocess, sys, tarfile, time, unicodedata, urllib.request, webbrowser, zipfile
 import numpy as np
 import soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import speed
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE)); TOOLS = os.path.join(ROOT, 'tools')
 DATA, AUDIO, MODELS = os.path.join(ROOT, 'data'), os.path.join(ROOT, 'audio'), os.path.join(HERE, 'models')
@@ -23,10 +26,10 @@ SR = 24000
 # ------------------------------------------------------------------ the English voice runs as its own process: its DLLs and those of
 # Supertonic / faster-whisper do not get along in one
 def english_worker():
-    import sherpa_onnx
+    import sherpa_onnx; speed.apply()
     d = os.path.join(MODELS, KOKORO); f = lambda n: os.path.join(d, n)
     k = sherpa_onnx.OfflineTtsKokoroModelConfig(model=f('model.onnx'), voices=f('voices.bin'), tokens=f('tokens.txt'), data_dir=f('espeak-ng-data'))
-    tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=k, num_threads=max(1, (os.cpu_count() or 2) // 2))))
+    tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=k, num_threads=speed.threads())))
     print('ready', flush=True)
     for line in sys.stdin:
         j = json.loads(line); a = tts.generate(j['text'], sid=6, speed=j['speed'])
@@ -167,7 +170,7 @@ class Swedish:
     TAKES = ((1, 16), (.9, 16), (1, 24), (.85, 24), (.95, 16), (1.05, 32), (.8, 16))
     def __init__(self):
         from supertonic import TTS
-        print('  starting the Swedish voice (the first time it downloads about 300 MB)…'); self.t = TTS(model='supertonic-3'); self.styles = {}
+        print('  starting the Swedish voice (the first time it downloads about 300 MB)…'); self.t = TTS(model='supertonic-3', intra_op_num_threads=speed.threads()); self.styles = {}
     def say(self, text, voice, take, slow=1):
         speed, steps = self.TAKES[take]
         if voice not in self.styles: self.styles[voice] = self.t.get_voice_style(voice)
@@ -219,19 +222,35 @@ class Ear:
     def hears(self, x, sr, texts, lang):
         if lang not in self.m:
             from faster_whisper import WhisperModel
-            n = {'sv': 'small', 'en': 'base.en'}[lang]; print(f'  starting speech recognition ({n}; downloaded the first time)…'); self.m[lang] = WhisperModel(n, device='cpu', compute_type='int8')
+            n = {'sv': 'small', 'en': 'base.en'}[lang]; print(f'  starting speech recognition ({n}; downloaded the first time)…'); self.m[lang] = WhisperModel(n, device='cpu', compute_type='int8', cpu_threads=speed.threads())
         n = int(len(x) * 16000 / sr); y = np.interp(np.arange(n) * sr / 16000, np.arange(len(x)), x).astype(np.float32)
         seg, _ = self.m[lang].transcribe(y, language=lang, beam_size=1, vad_filter=False, condition_on_previous_text=False)
         h = ' '.join(s.text for s in seg).strip(); return max(difflib.SequenceMatcher(None, plain(t, lang), plain(h, lang), False).ratio() for t in texts), h
 
+def one_run_only():
+    """holds tools/tts/work/lock while this window is open; Windows lets go of it by itself when the program ends or is closed"""
+    f = open(os.path.join(HERE, 'work', 'lock'), 'a+')
+    try:
+        if os.name == 'nt': import msvcrt; f.seek(0); msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+        else: import fcntl; fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError: sys.exit('Another recording is already running. Wait until it has finished, nothing was changed.')
+    return f
+def order(W, own=()):
+    """what to record first: the pages made by build_x_*.py, then our own lines, then the many Tatoeba sentences"""
+    pages = {l[0] for _, lines in extra('clips', []) for l in lines}
+    return lambda k: (0 if k in pages else 1 if not k.startswith('s/') or k[2:] in own else 2, W[k][0] != 'sv')
 def record(W, keys, rec, todo, saved):
     """→ {key: (score, heard)}"""
-    voices, ear, out, t0 = {}, Ear(), {}, time.time(); new = {'sv': Swedish, 'en': English}; failed = {}
-    man = data('audio'); keys = sorted(keys, key=lambda k: W[k][0] != 'sv'); done = 0
+    voices, ear, out, t0 = {}, Ear(), {}, time.time(); new = {'sv': Swedish, 'en': English}; failed = {}; pace = speed.mode()
+    man = data('audio'); keys = sorted(keys, key=order(W, {s['id'] for s in data('sentences') if not s.get('attr')})); done = 0
     def save(): dump(rec, REC, separators=(',', ':'), indent=0, sort_keys=True); dump(todo, os.path.join(TODO, 'todo.json')); dump(man, os.path.join(DATA, 'audio.json'), separators=(',', ':'))
     for k in keys:
         lang, voice, _ = W[k]; text = say(W[k])
         if lang in failed: continue
+        if speed.mode() != pace:                                           # somebody chose another speed: the voices start again with it
+            pace = speed.mode(); print(f'  speed: {pace}', flush=True)
+            if 'en' in voices: voices['en'].p.terminate()
+            voices.clear(); ear = Ear(); speed.apply()
         try: v = voices.get(lang) or voices.setdefault(lang, new[lang]())
         except Exception as e: failed[lang] = str(e); print(f'  ! the {"Swedish" if lang == "sv" else "English"} voice could not start: {e}'); continue
         word = k[:2] in ('w/', 'p/'); best = None
@@ -302,7 +321,7 @@ def report(W, res, lines, words):
 # ------------------------------------------------------------------ run
 REC = os.path.join(HERE, 'recorded.json')
 if __name__ == '__main__':
-    os.makedirs(TODO, exist_ok=True); lines = []
+    os.makedirs(TODO, exist_ok=True); lock = one_run_only(); speed.apply(); lines = []
     print('1. Exercises'); bad = [] if args.no_build else check_sources()
     if bad: sys.exit('There is a mistake in tools\\src, so nothing was changed:\n   ' + '\n   '.join(bad[:20]))
     saved = None if args.dry else backup(); old = snapshot()

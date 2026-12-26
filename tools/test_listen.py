@@ -50,6 +50,20 @@ with sync_playwright() as p:
         warn = [x for x in subprocess.run(['ffmpeg', '-v', 'warning', '-i', f, '-f', 'null', '-'], capture_output=True, text=True).stderr.splitlines() if 'Estimating' not in x]
         dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
         check(kind + ' file is clean', not warn and 150 < dur < 480, (warn[:2], round(dur)))
+    # one tap plays everything; the home screen button (listen.html?go=1) needs no tap, or shows one big button if the browser blocks sound
+    was = g.evaluate("JSON.parse(localStorage.getItem('sv:listen')).prefs"); g.goto(URL + 'listen.html'); g.click('#all'); g.wait_for_selector('.l-card', timeout=60000); g.wait_for_timeout(2000)
+    check('"Listen to everything" plays with one tap', not g.evaluate("!!document.querySelector('.l-tap')") and not g.locator('.l-time span').first.inner_text().startswith('0:00'))
+    check('the last chosen training is remembered', g.evaluate("JSON.parse(localStorage.getItem('sv:listen')).prefs") == was, str(was))
+    for policy, name in (('no-user-gesture-required', 'sound allowed'), ('user-gesture-required', 'tap while it prepares'), ('user-gesture-required', 'tap when it is ready')):
+        b2 = p.chromium.launch(args=['--autoplay-policy=' + policy], **({'executable_path': args.chrome} if args.chrome else {})); g2 = b2.new_page(viewport={'width': 390, 'height': 844})
+        # no evaluate() or selector before the tap: Playwright's own calls count as a tap for the browser
+        g2.on('pageerror', lambda e: errors.append(str(e))); g2.add_init_script(f"if (!localStorage.getItem('sv:model')) ({MODEL})()"); g2.goto(URL + 'listen.html?go=1', wait_until='commit')
+        if name == 'tap while it prepares': g2.wait_for_timeout(1500); g2.mouse.click(195, 420)
+        g2.wait_for_timeout(12000)
+        if name == 'tap when it is ready':
+            g2.screenshot(path=f'{args.shots or TMP}/tap.png'); check('blocked sound: one big button waits', g2.locator('.l-tap').count() == 1 and g2.locator('.l-card').count() == 1)
+            g2.mouse.click(195, 420); g2.wait_for_timeout(2000)
+        at = g2.locator('.l-time span').first.inner_text(); check(f'home screen button plays ({name})', g2.locator('.l-tap').count() == 0 and not at.startswith('0:00'), at); b2.close()
     check('a "hard" sentence is planned', len(g.evaluate("JSON.parse(localStorage.getItem('sv:listen')).sent")) > 0)
     # automatic download: only on Wi-Fi, stops on mobile data
     g.context.add_init_script("{const c=new EventTarget();c.type=localStorage.getItem('testnet')||'cellular';Object.defineProperty(navigator,'connection',{value:c});window.net=(t)=>{c.type=t;c.dispatchEvent(new Event('change'));}}")

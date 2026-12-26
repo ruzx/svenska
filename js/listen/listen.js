@@ -21,7 +21,7 @@ const RATED = new Set(['sentences', 'mistakes', 'shadow']);          // single s
 const HIDE = new Set(['en', 'sayIt', 'which', 'tip']);                 // the Swedish is hidden while you think
 const PAUSE = { short: 0.7, normal: 1, long: 1.5 };
 const audio = new Audio(); audio.preload = 'auto'; audio.preservesPitch = true;
-let D; let run = null;
+let D; let run = null; let auto = Q.has('go');          // listen.html?go=1 (the button on the phone's home screen): plays everything mixed at once
 
 // ---------- start screen
 function start() {
@@ -39,6 +39,8 @@ function start() {
     h('select', { onchange: (e) => { P.text = e.target.value; } }, h('option', { value: '' }, T('storyAuto')),
       stories.map(({ x, f, heard: n }) => h('option', { value: x.id }, `${x.title} (${ru ? x.title_ru : x.title_en}) · ${x.lv}${f ? ' · ' + t0(f.key) : ''}${n ? ' · ' + T('heardN', { n }) : ''}`))));
   const root = h('section', { class: 'l-start' }, h('h2', {}, '🎧 ' + T('title')), h('p', { class: 'muted' }, T('intro')),
+    h('button', { class: 'btn primary huge', id: 'all', onclick: playAll }, '▶ ' + T('all'), h('small', {}, T('min', { n: allMinutes() }))),
+    h('details', { class: 'l-how' }, h('summary', {}, T('homeQ')), h('p', { class: 'small' }, T('homeA'))),
     h('p', {}, h('a', { href: 'book.html' }, '📚 ' + T('book'))),
     h('div', { class: 'l-kinds' }, KINDS.filter(([k]) => available(D, k)).map(([k, ico]) => radio('kind', k, h('b', {}, `${ico} ${T(k)}`), h('small', { class: 'muted' }, T(k + 'D')),
       k === 'mistakes' ? h('small', { class: 'l-n' }, nMiss ? T('mistakesN', { n: nMiss }) : T('mistakes0')) : null))),
@@ -50,15 +52,26 @@ function start() {
   app.replaceChildren(root); window.scrollTo(0, 0);
 }
 
+// ---------- everything mixed with one tap: the length, pauses and speed of last time
+const allMinutes = () => loadState().prefs?.len || 20;
+const playAll = () => prepare({ pause: 'normal', speed: 1, ...loadState().prefs, kind: 'mix', len: allMinutes(), text: '', keep: true });
+
+/** The browser did not allow sound without a tap: one big button over the page. */
+function askTap(play) {
+  document.querySelector('.l-tap')?.remove();
+  const b = h('button', { class: 'l-tap', onclick: () => { b.remove(); play(); } }, h('span', {}, '▶'), T('tap')); document.body.append(b); b.focus();
+}
+const blocked = (e) => e?.name === 'NotAllowedError';
+
 // ---------- preparing
 async function prepare(P) {
-  const st = loadState(); st.prefs = { kind: P.kind, len: P.len, pause: P.pause, speed: P.speed }; saveState(st);
+  if (!P.keep) { const st = loadState(); st.prefs = { kind: P.kind, len: P.len, pause: P.pause, speed: P.speed }; saveState(st); }
   // phones only allow sound that starts with a tap: play a moment of silence now, the real track follows when it is ready
-  audio.src = URL.createObjectURL(toBlob([silence(0.3)])); audio.play().catch(() => {});
+  audio.src = URL.createObjectURL(toBlob([silence(0.3)])); const unlock = () => audio.play().catch((e) => { if (blocked(e) && !run) askTap(unlock); }); unlock();
   const fill = h('div', {}); app.replaceChildren(h('section', { class: 'card center' }, h('p', {}, T('preparing')), h('div', { class: 'pbar' }, fill)));
   let track = null;
   try { track = await build(D, P.kind, { minutes: +Q.get('min') || P.len, pause: PAUSE[P.pause], text: P.text, onProgress: (x) => { fill.style.width = Math.round(x * 100) + '%'; } }); } catch (e) { console.warn('track', e); }
-  if (!track?.items.length) { app.replaceChildren(h('p', { class: 'card note' }, T('failed')), h('div', { class: 'row center' }, h('button', { class: 'btn primary', onclick: start }, '↺'))); return; }
+  if (!track?.items.length) { document.querySelector('.l-tap')?.remove(); app.replaceChildren(h('p', { class: 'card note' }, T('failed')), h('div', { class: 'row center' }, h('button', { class: 'btn primary', onclick: start }, '↺'))); return; }
   player(P, track);
 }
 
@@ -149,7 +162,8 @@ function player(P, track) {
   if ('mediaSession' in navigator) for (const [a, f] of [['play', resume], ['pause', () => audio.pause()], ['previoustrack', back], ['nexttrack', forward],
     ['seekto', (d) => { audio.currentTime = d.seekTime; update(); }]]) try { navigator.mediaSession.setActionHandler(a, f); } catch { /* not supported */ }
   audio.src = url; r.i = 0; update();
-  audio.play().catch(() => { playB.textContent = '▶'; });        // refused: the learner taps play
+  document.querySelector('.l-tap')?.remove();
+  audio.play().catch((e) => { playB.textContent = '▶'; if (blocked(e) && run === r) askTap(() => audio.play().catch(() => {})); });
 }
 
 document.addEventListener('keydown', (e) => {
@@ -163,6 +177,7 @@ window.addEventListener('pagehide', () => { if (run && !run.over) run.note(); })
 
 (async () => {
   const get = (f) => fetch(new URL('../../data/' + f, import.meta.url)).then((r) => r.json());
-  let builders; [D, , builders] = await Promise.all([loadData(), loadEnglish(), get('builders.json')]); D.builders = builders; D.book = await bookSentences(); setManifest(D.has); start();
+  let builders; [D, , builders] = await Promise.all([loadData(), loadEnglish(), get('builders.json')]); D.builders = builders; D.book = await bookSentences(); setManifest(D.has);
+  if (auto && available(D, 'mix')) { auto = false; playAll(); } else start();
   setTimeout(() => fetchQuietly(D, { minGapMin: 20 }), 3000);
 })().catch((e) => { console.error(e); app.replaceChildren(h('p', { class: 'err' }, String(e))); });
