@@ -17,6 +17,8 @@ const DEFAULTS = {
   voice: '',         // preferred browser voice name
   muted: false,
   autoplay: true,    // read sentences aloud automatically in exercises
+  fx: true,          // small signals and moving words
+  talkHide: false,   // puzzle stories: hide the text until asked
   autoNext: true,    // continue by itself ~1 s after a right answer
 };
 export const getSettings = () => ({ ...DEFAULTS, ...store.get('settings', {}) });

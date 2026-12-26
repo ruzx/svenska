@@ -76,7 +76,7 @@ def noun_forms(lemma, code):
     elif c == 'ar':
         pl = (lemma[:-1] if lemma.endswith('e') else lemma) + 'ar'
     elif c == 'er':
-        pl = lemma + 'er'
+        pl = lemma + ('r' if lemma.endswith('e') else 'er')      # händelse → händelser
     elif c == 'r':
         pl = lemma + 'r'
     elif c == 'n':
@@ -115,11 +115,14 @@ def verb_forms(lemma, code):
         if code == '2a':
             if st.endswith('nd'):
                 past, sup = st + 'e', st[:-1] + 't'
-            elif st.endswith('mm'):
+            elif st.endswith(('mm', 'nn')):               # drömma → drömde, bränna → brände
                 past, sup = st[:-1] + 'de', st[:-1] + 't'
+            elif st.endswith('d'):                        # inleda → inledde, inlett
+                past, sup = st + 'de', st[:-1] + 'tt'
             else:
                 past, sup = st + 'de', st + 't'
-            part = (imp + 'd', sup, imp + 'da')
+            b = st if st.endswith('nd') else past[:-2]
+            part = (b if b.endswith('nd') else b + 'd', sup, b + 'a' if b.endswith('nd') else b + 'da')
         else:
             if st.endswith('t'):
                 past, sup = st + 'te', st + 't'
@@ -144,7 +147,15 @@ def verb_forms(lemma, code):
                     imp = imp[:-1]
         if sup.endswith('it'):
             s = sup[:-2]
-            part = (s + 'en', s + 'et', s + 'na')
+            part = (s + 'en', s + 'et', (s[:-1] if s.endswith('nn') else s) + 'na')
+        elif sup.endswith('tt') and past.endswith('dde'):   # förbereda: förberedd, förberett, förberedda
+            part = (past[:-1], sup, past[:-1] + 'a')
+        elif sup.endswith('tt') and lemma.endswith(('gå', 'stå')):
+            part = (lemma + 'dd', sup, lemma + 'dda')
+        elif sup.endswith('tt') and lemma.endswith('ge'):  # uppge: uppgiven, uppgivet, uppgivna
+            part = (lemma[:-1] + 'iven', lemma[:-1] + 'ivet', lemma[:-1] + 'ivna')
+        elif sup.endswith('tt') and lemma.endswith('se'):
+            part = (lemma + 'dd', sup, lemma + 'dda')
         elif sup.endswith('tt'):
             part = (sup, sup, sup + 'a')
         elif sup.endswith('t'):
@@ -189,6 +200,7 @@ def adj_forms(lemma, code):
             comp, sup = parts[2], parts[3]
         elif lemma[-1] not in VOW:
             st = lemma[:-2] + lemma[-1] if (len(lemma) > 4 and lemma[-2:] in ('el', 'er', 'en')) else lemma
+            if pl == lemma + 'ma': st = lemma + 'm'       # dum, dumma → dummare
             comp, sup = st + 'are', st + 'ast'
     else:
         L = lemma
@@ -325,6 +337,20 @@ def pick(cands, prev, nxt, idx, toks_low, text=''):
         m = [c for c in cands if pred(c)]
         return m[0] if m else None
     tok = toks_low[idx] if idx < len(toks_low) else ''
+    # words from lemmas_*_more.txt share some forms with older words: in these the older word is nearly always meant
+    is_more = lambda c: lemmas[c[0]]['src'].endswith('_more.txt')
+    if tok in ('för', 'ont', 'engelska', 'finska', 'mätt', 'kön', 'faktiskt') and any(not is_more(c) for c in cands):
+        cands = [c for c in cands if not is_more(c)]
+        if len(cands) == 1: return cands[0]
+    if tok in ('nämnd', 'innehåll') and prev not in ('är', 'blev', 'blir', 'inte'):      # the nouns, not "named" / "contain!"
+        c = prefer(lambda c: pos_of(c) == 'n')
+        if c: return c
+    if tok == 'rädda':                             # "de är rädda" / "rädda Tom"
+        c = prefer(lambda c: pos_of(c) == ('adj' if prev in ('är', 'var', 'blir', 'blev', 'varit', 'så', 'mycket') else 'v'))
+        if c: return c
+    if tok == 'bort':                              # "ta bort", not the past form of "böra"
+        c = prefer(lambda c: pos_of(c) == 'adv')
+        if c: return c
     c = prefer(lambda c: pos_of(c) in ('pron', 'det') and lemmas[c[0]]['l'].lower() == tok)
     if c: return c
     if idx == 0 and text.rstrip().endswith('!'):
@@ -346,6 +372,8 @@ def pick(cands, prev, nxt, idx, toks_low, text=''):
     if prev in SUBJ or prev in ('inte',):
         c = prefer(lambda c: c[1] in ('pres', 'past'))
         if c: return c
+    if tok not in ('steg', 'försök', 'stöd', 'uttryck', 'håll', 'hållet', 'självklart', 'modern', 'syns', 'inför', 'besök') and any(not is_more(c) for c in cands):
+        cands = [c for c in cands if not is_more(c)]
     best = min(cands, key=lambda c: lemmas[c[0]]['rank'])
     same = [c for c in cands if c[0] == best[0]]
     if len(same) > 1:                              # same lemma, several forms: prefer a finite verb form
@@ -415,7 +443,7 @@ def tag_tokens(text):
         if cands:
             lid, t = pick(cands, prev, nxt, i, low, text)
             out[i].update(l=lid, g=t, k='w')
-        elif cmp:
+        elif cmp and w not in NAMES:
             (lid, t), pre = cmp
             out[i].update(l=lid, g=t, k='w', c=pre)
         elif w[0].isupper() and (j > 0 or w in NAMES):
@@ -657,6 +685,7 @@ for ch in chunks:
 # optional Tatoeba sentences (fully covered by our lemmas only)
 tp = os.path.join(CACHE, 'tatoeba_extra.tsv')
 n_tat = 0
+MORE_N = Counter()
 if os.path.exists(tp):
     for ln in open(tp, encoding='utf-8'):
         p = ln.rstrip('\n').split('\t')
@@ -667,6 +696,13 @@ if os.path.exists(tp):
         toks = tag_tokens(sv)
         if any(d['k'] == 'unk' for d in toks):
             continue
+        # words from lemmas_*_more.txt open up thousands of sentences: keep the first 2 for each word, enough to practise it
+        more = {d['l'] for d in toks if d.get('l') and lemmas[d['l']]['src'].endswith('_more.txt')}
+        was_there = all(not (d.get('l') and lemmas[d['l']]['src'].endswith('_more.txt')) or (d['t'][0].isupper() and d is not toks[0]) or split_compound(d['t'].lower())
+                        or any(not lemmas[c[0]]['src'].endswith('_more.txt') for c in FORM.get(d['t'].lower(), [])) for d in toks)      # it did not need the new words
+        if more and not was_there and all(MORE_N[l] >= 2 for l in more):
+            continue
+        MORE_N.update(more)
         s = add_sentence(sv, en, ru, 'tatoeba', 'tatoeba', attrib=f'Tatoeba #{sidt} (CC BY 2.0 FR)')
         if s:
             n_tat += 1

@@ -11,6 +11,7 @@ import { T } from './strings.js';
 import { loadEnglish } from './clips.js';
 import { build, available, mistakes, storyList, loadState, saveState, heard } from './programs.js';
 import { silence, toBlob } from './mp3.js';
+import { bookSentences } from '../book/shared.js';
 
 registerSW(); applyI18n();
 const app = document.getElementById('app'); const bar = document.getElementById('bar');
@@ -38,6 +39,7 @@ function start() {
     h('select', { onchange: (e) => { P.text = e.target.value; } }, h('option', { value: '' }, T('storyAuto')),
       stories.map(({ x, f, heard: n }) => h('option', { value: x.id }, `${x.title} (${ru ? x.title_ru : x.title_en}) · ${x.lv}${f ? ' · ' + t0(f.key) : ''}${n ? ' · ' + T('heardN', { n }) : ''}`))));
   const root = h('section', { class: 'l-start' }, h('h2', {}, '🎧 ' + T('title')), h('p', { class: 'muted' }, T('intro')),
+    h('p', {}, h('a', { href: 'book.html' }, '📚 ' + T('book'))),
     h('div', { class: 'l-kinds' }, KINDS.filter(([k]) => available(D, k)).map(([k, ico]) => radio('kind', k, h('b', {}, `${ico} ${T(k)}`), h('small', { class: 'muted' }, T(k + 'D')),
       k === 'mistakes' ? h('small', { class: 'l-n' }, nMiss ? T('mistakesN', { n: nMiss }) : T('mistakes0')) : null))),
     pick,
@@ -161,6 +163,6 @@ window.addEventListener('pagehide', () => { if (run && !run.over) run.note(); })
 
 (async () => {
   const get = (f) => fetch(new URL('../../data/' + f, import.meta.url)).then((r) => r.json());
-  let builders; [D, , builders] = await Promise.all([loadData(), loadEnglish(), get('builders.json')]); D.builders = builders; setManifest(D.has); start();
+  let builders; [D, , builders] = await Promise.all([loadData(), loadEnglish(), get('builders.json')]); D.builders = builders; D.book = await bookSentences(); setManifest(D.has); start();
   setTimeout(() => fetchQuietly(D, { minGapMin: 20 }), 3000);
 })().catch((e) => { console.error(e); app.replaceChildren(h('p', { class: 'err' }, String(e))); });

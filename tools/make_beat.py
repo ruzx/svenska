@@ -11,6 +11,7 @@ import numpy as np
 SR, BAR, BARS, FRAME = 24000, 3.0, 12, 144
 MUSIC = 0.42      # how loud the music is
 N = int(BAR * SR); BEAT = N // 4
+FFMPEG = os.environ.get('FFMPEG', 'ffmpeg')          # tools/tts/new_audio.py passes its own
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rng = np.random.default_rng(7)
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -48,7 +49,7 @@ def music(style):
     return lowpass(x, 6000)
 
 def load(p, tempo=1):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-af', f'atempo={tempo}', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    raw = subprocess.run([FFMPEG, '-v', 'error', '-i', p, '-af', f'atempo={tempo}', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     x = np.frombuffer(raw, np.float32); fit = len(x) / SR / (BAR - .15)
     if fit > 1 and tempo == 1: return load(p, round(fit, 3))              # a long example is spoken a little faster, so it stays in its bar
     return x / (np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) + 1e-9) * 0.16
@@ -66,7 +67,7 @@ if __name__ == '__main__':
         env = np.convolve(np.abs(voice) > .01, np.ones(4800) / 4800, 'same')                    # music steps back a little under the voice
         m = back[i % 4] * (1 - 0.35 * np.clip(env * 2, 0, 1)); x = m * MUSIC + voice; x = np.tanh(x * 1.05)
         ctx = np.concatenate([back[i % 4][-N:] * MUSIC, x, back[i % 4][:N] * MUSIC]).astype(np.float32)  # neighbours, so that cut edges fit
-        mp3 = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '48k', '-reservoir', '0',
+        mp3 = subprocess.run([FFMPEG, '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '48k', '-reservoir', '0',
                               '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', '-'], input=ctx.tobytes(), capture_output=True, check=True).stdout
         a = round(BAR / .024) + 1; n = round(BAR * BARS / .024)                                  # +1: the encoder's own delay
         open(out, 'wb').write(mp3[a * FRAME:(a + n) * FRAME]); done += 1

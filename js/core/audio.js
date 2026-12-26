@@ -139,7 +139,11 @@ function tone(freq, start, dur, { type = 'sine', gain = 0.1 } = {}) {
   g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(gain, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   o.connect(g).connect(c.destination); o.start(t); o.stop(t + dur + 0.05);
 }
+const fx = () => !muted() && getSettings().fx;
 export const sfx = {
+  ask() { if (fx()) { tone(587, 0, 0.12, { gain: 0.04 }); tone(880, 0.1, 0.22, { gain: 0.04 }); } },                      // your turn
+  think() { if (fx()) [440, 523, 494].forEach((f, i) => tone(f, i * 0.16, 0.3, { type: 'triangle', gain: 0.04 })); },     // a guess in a puzzle story
+  move() { if (fx()) tone(740, 0, 0.1, { type: 'triangle', gain: 0.04 }); },                                             // a word moves to its place
   correct() { if (!muted()) { tone(660, 0, 0.1, { gain: 0.07 }); tone(990, 0.08, 0.18, { gain: 0.07 }); } },
   soft() { if (!muted()) tone(330, 0, 0.16, { type: 'triangle', gain: 0.05 }); },
   done() { if (!muted()) [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.1, 0.3, { gain: 0.06 })); },

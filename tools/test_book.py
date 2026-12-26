@@ -1,0 +1,93 @@
+"""Headless browser test of the audiobook page. Sounds are tones, so no recordings are needed; the text and the page are the real ones.
+
+    pip install playwright && python -m playwright install chromium       (and ffmpeg)
+    python tools/test_book.py [--shots DIR] [--chrome PATH] [--files book.mp3 book.srt … or book.zip]     --files: also open this real book"""
+import argparse, http.server, json, os, socketserver, subprocess, tempfile, threading
+from playwright.sync_api import sync_playwright
+ap = argparse.ArgumentParser()
+for a in ('--shots', '--chrome'): ap.add_argument(a, default='')
+ap.add_argument('--files', nargs='*', default=[]); args = ap.parse_args()
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TMP = tempfile.mkdtemp(prefix='svbook_')
+if args.shots: os.makedirs(args.shots, exist_ok=True)
+def tone(path, d, *enc): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', f'sine=frequency=300:duration={d}', *enc, path], check=True)
+tone(f'{TMP}/pack.mp3', 1, '-ac', '1', '-ar', '24000', '-b:a', '48k', '-write_xing', '0', '-id3v2_version', '0'); size = os.path.getsize(f'{TMP}/pack.mp3')
+books = json.load(open(f'{ROOT}/data/book.json', encoding='utf-8')); c = books[0]['ch'][0]; site = f"[data-ch={c['id']}]"
+ids = [f"{p}bk_{c['id']}_{i}" for i in range(len(c['s'])) for p in ('', 'sv@')] + [f"sv@bk_{k}{c['id']}_{i}" for i in range(len(c['q'])) for k in 'qa'] + [f"bk_{c['id']}_p{i}" for i in range(len(c['parts']))] \
+    + [p + w[0] for w in c['w'] for p in ('bk_w_', 'sv@bk_w_')] + ['bk_say_' + x for x in 'words again story marks none q'.split()]
+EN = json.dumps({'packs': [{'h': 'x', 'b': size}], 'clips': {i: [0, 0, size] for i in ids}}).encode()
+# a book of 40 min as 44.1 kHz stereo with a changing bit rate; lines of 2 cues; Latin-1 text; the translation has other times
+def st(t): return f'{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{t % 60:06.3f}'.replace('.', ',')
+tone(f'{TMP}/min bok.mp3', 2400, '-ac', '2', '-ar', '44100', '-q:a', '9')
+sv = [x for n in range(400) for x in ((n * 6 + .5, n * 6 + 2, 'Pojken såg en gammal'), (n * 6 + 2, n * 6 + 4, f'spegel på väggen.'))]
+open(f'{TMP}/min bok.srt', 'w', encoding='latin-1').write('\n'.join(f'{k}\n{st(a)} --> {st(b)}\n{t}\n' for k, (a, b, t) in enumerate(sv, 1)))
+open(f'{TMP}/min bok.en.srt', 'w', encoding='utf-8').write('\n'.join(f'{n + 1}\n{st(n * 6 + .3)} --> {st(n * 6 + 4.2)}\nLine {n}: the boy saw an old mirror.\n' for n in range(400)))
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *a, **k): super().__init__(*a, directory=ROOT, **k)
+    def do_GET(self):
+        if self.path.split('?')[0].endswith('data/en.json'): self.send_response(200); self.send_header('Content-Length', str(len(EN))); self.end_headers(); self.wfile.write(EN); return
+        super().do_GET()
+    def translate_path(self, path): q = super().translate_path(path).replace(os.sep, '/'); return f'{TMP}/pack.mp3' if '/audio/' in q else q
+    def log_message(self, *a): pass
+class Server(socketserver.ThreadingTCPServer): daemon_threads = True; request_queue_size = 64
+srv = Server(('127.0.0.1', 0), Handler); URL = f'http://127.0.0.1:{srv.server_address[1]}/'; threading.Thread(target=srv.serve_forever, daemon=True).start()
+fails = 0
+def check(name, ok, info=''):
+    global fails; fails += not ok; print('PASS' if ok else 'FAIL', name, info, flush=True)
+with sync_playwright() as p:
+    b = p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'], **({'executable_path': args.chrome} if args.chrome else {}))
+    g = b.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True).new_page(); errors = []
+    g.on('pageerror', lambda e: errors.append(str(e))); g.on('console', lambda m: m.type in ('error', 'warning') and errors.append(m.text))
+    shot = lambda n: args.shots and g.screenshot(path=f'{args.shots}/{n}.png')
+    g.goto(URL); g.evaluate("localStorage.setItem('sv:test','1');localStorage.setItem('sv:model',JSON.stringify({v:1,theta:7.4,n:120,placed:true,items:{},log:{},miss:[]}))")
+    g.goto(URL); check('tile on the home page', g.locator('a[href="book.html"]').count() > 0)
+    g.goto(URL + 'book.html'); g.wait_for_selector(site + ' .go'); shot('start')
+    st_ = lambda: g.evaluate("(()=>{const r=bookTest.run,g=r.track.segs[r.i];return {stage:r.stage,phase:g.phase,i:g.i,rate:bookTest.audio.playbackRate,paused:bookTest.audio.paused,t:bookTest.audio.currentTime,over:r.over}})()")
+    marks = lambda ch: g.evaluate("(id)=>JSON.parse(localStorage.getItem('sv:model')).book.ch[id].marks", ch)
+    jump = lambda phase, i=None, d=1.8: (g.evaluate("([p,i,d])=>{const s=bookTest.run.track.segs.find(x=>x.phase===p&&(i==null||x.i===i));bookTest.audio.currentTime=s.t+Math.min(d,s.end-s.t-0.05)}", [phase, i, d]), g.wait_for_timeout(350))
+    press = lambda k: (g.evaluate("(k)=>bookTest.run.media[k]()", k), g.wait_for_timeout(250))
+    until = lambda js, ms=20000: g.wait_for_function(js, timeout=ms)
+    # --- the book of the site
+    g.locator(site + ' .go').click(); g.wait_for_selector('.l-card'); g.wait_for_timeout(1500)
+    n = g.evaluate("new Set(bookTest.run.track.segs.filter(s=>s.x).map(s=>s.x.id)).size"); check('words before the chapter', 5 <= n <= 8, n)
+    w = g.evaluate("bookTest.run.track.segs.find(s=>s.phase==='story').t"); check('  about a minute', 25 < w < 90, round(w)); jump('word'); shot('word')
+    jump('story', 5, .7); press('nexttrack'); check('"next" on the headphones marks', len(marks(c['id'])) == 1 and st_()['stage'] == 'story' and not st_()['paused'], marks(c['id'])); shot('story')
+    check('  soon after the start of a line it means the line before', marks(c['id']) == [4], marks(c['id']))
+    jump('story', 20, .9); press('pause'); check('pause pauses', st_()['paused']); press('play'); check('pause and play at once marks too', len(marks(c['id'])) == 2 and not st_()['paused'], marks(c['id']))
+    press('pause'); g.wait_for_timeout(2700); press('play'); check('  a longer pause does not', len(marks(c['id'])) == 2)
+    g.click('#exit'); g.wait_for_selector('.summary'); g.locator('.summary .btn.primary').click(); g.locator(site + ' .go-on').click(); g.wait_for_selector('.l-card'); g.wait_for_timeout(700)
+    check('goes on at the same line, with the marks', 18 <= (st_()['i'] or 0) <= 22 and g.locator('.b-list li').count() == 2, st_())
+    until("performance.now()>0&&bookTest.run.after"); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.4"); until("bookTest.run.stage==='after'"); g.wait_for_timeout(1500)
+    check('at the end the marked places follow by themselves', not st_()['paused'])
+    ph = g.evaluate("bookTest.run.track.segs.filter(s=>s.first||s.phase==='en'&&!s.quiet).map(s=>s.phase+(s.i??''))"); check('  slowly, English; then questions', ph[:4] == ['slow4', 'en4', 'slow19', 'en19'] and ph.count('question') == len(c['q']), ph)
+    jump('slow', None, .4); check('  slower', st_()['rate'] == .8, st_()['rate']); jump('en', None, .3); shot('after'); check('  at normal speed again', st_()['rate'] == 1)
+    g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.3"); g.wait_for_selector('.summary'); shot('done')
+    plan = g.evaluate("JSON.parse(localStorage.getItem('sv:listen')).sent"); check('marked lines are planned for later days', f"bk_{c['id']}_4" in plan and len(plan) == 7, len(plan))
+    g.evaluate("(()=>{const s=JSON.parse(localStorage.getItem('sv:listen'));for(const x of Object.values(s.sent))x.due=1;localStorage.setItem('sv:listen',JSON.stringify(s))})()")
+    # Listen brings them back: the test packs have no ordinary sentences, so whatever plays comes from the book
+    g.goto(URL + 'listen.html?kind=sentences&min=1'); g.wait_for_selector('#go'); g.click('#go'); g.wait_for_selector('.l-card', timeout=30000); g.wait_for_timeout(1500)
+    t = g.locator('.l-sv').inner_text().strip(); check('Listen plays them on a later day', any(s['sv'] == t for s in c['s']), t)
+    # --- your own book
+    g.goto(URL + 'book.html'); g.wait_for_selector('#files', state='attached'); g.set_input_files('#files', [f'{TMP}/min bok.mp3']); g.wait_for_selector('#said'); check('a missing .srt is explained', '.srt' in g.locator('#said').inner_text(), g.locator('#said').inner_text())
+    g.set_input_files('#files', [f'{TMP}/min bok.{e}' for e in ('mp3', 'srt', 'en.srt')]); g.wait_for_selector('[data-book="own-min-bok"]', timeout=30000); shot('own')
+    check('own book: opened, long file in parts', g.locator('[data-book="own-min-bok"] .b-chapter').count() == 2, g.locator('#said').inner_text())
+    ch = '[data-ch="own-min-bok-2"]'; g.locator(ch + ' .go').click(); g.wait_for_selector('.l-card', timeout=30000); g.wait_for_timeout(500)
+    if st_()['stage'] == 'words': g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.2"); until("bookTest.run.stage==='story'")
+    g.wait_for_timeout(900); a = st_(); check('  part 2 starts at its place in the file', 700 < a['t'] < 1500 and not a['paused'], a); jump('story', 7, 2.5); press('nexttrack')
+    check('  two subtitle lines are one sentence', g.locator('.b-list li span').first.inner_text() == 'Pojken såg en gammal spegel på väggen.', g.locator('.b-list').inner_text()); shot('own-story')
+    until("bookTest.run.after"); g.wait_for_timeout(1500); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.6"); until("bookTest.run.stage==='after'"); g.wait_for_timeout(800)
+    x = g.evaluate("(()=>{const r=bookTest.run;return r.track.segs.filter(s=>s.phase==='slow'&&!s.quiet).map(s=>[s.i,+(s.end-s.t).toFixed(2)])})()"); check('  the marked place is cut out of the file', x == [[7, 3.77]], x)
+    jump('en', None, 1); check('  with the right translation', 'Line' in g.locator('.l-en').inner_text(), g.locator('.l-en').inner_text())
+    loud = g.evaluate("(async()=>{const r=bookTest.run;const s=r.track.segs.find(x=>x.phase==='slow');const a=await new OfflineAudioContext(1,1,24000).decodeAudioData(await r.track.blob.arrayBuffer());const d=a.getChannelData(0).subarray((s.t+.2)*24000|0,(s.end-.2)*24000|0);return Math.sqrt(d.reduce((p,q)=>p+q*q,0)/d.length)})()"); check('  and it has sound', loud > .02, round(loud, 3))
+    g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.3"); g.wait_for_selector('.summary')
+    g.evaluate("(()=>{const s=JSON.parse(localStorage.getItem('sv:listen'));for(const x of Object.values(s.sent))x.due=1;localStorage.setItem('sv:listen',JSON.stringify(s))})()")
+    g.reload(); g.wait_for_selector(ch + ' .review'); g.locator(ch + ' .review').click(); g.wait_for_selector('.l-card', timeout=30000); g.wait_for_timeout(1200); check('  review on a later day', st_()['stage'] == 'review'); shot('review'); g.click('#exit'); g.wait_for_selector('.summary')
+    # --- a real book
+    if args.files:
+        g.locator('.summary .btn.primary').click(); g.set_input_files('#files', args.files); g.wait_for_selector('#said', timeout=30000); check('real book opened', '✓' in g.locator('#said').inner_text(), g.locator('#said').inner_text())
+        r = g.locator('[data-book]').first; shot('real'); r.locator('.go').first.click(); g.wait_for_selector('.l-card', timeout=60000); g.wait_for_timeout(1500); print('   ', st_(), g.locator('.l-sv').inner_text()); shot('real-words')
+        if st_()['stage'] == 'words': print('    words:', g.evaluate("[...new Set(bookTest.run.track.segs.filter(s=>s.x).map(s=>s.x.l))].join(', ')+' · '+Math.round(bookTest.run.track.dur)+' s'")); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.2"); until("bookTest.run.stage==='story'")
+        jump('story', 12, 2); press('nexttrack'); shot('real-story'); until("bookTest.run.after"); g.wait_for_timeout(2500); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.3"); until("bookTest.run.stage==='after'"); g.wait_for_timeout(800)
+        ph = g.evaluate("bookTest.run.track.segs.filter(s=>!s.quiet).map(s=>s.phase+(s.i??''))"); check('  after it: English voice and questions', any(x.startswith('en') for x in ph) and 'question' in ph, ph); jump('en', None, .5); shot('real-after')
+    g.goto(URL + 'book.html'); g.wait_for_selector('[data-book="own-min-bok"]'); r = g.locator('[data-book="own-min-bok"] > .link'); r.click(); r.click(); g.wait_for_timeout(600); check('own book removed', g.locator('[data-book="own-min-bok"]').count() == 0)
+    check('no errors', not errors, errors[:4]); b.close()
+print('ALL PASSED' if not fails else f'{fails} FAILED'); raise SystemExit(bool(fails))

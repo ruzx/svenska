@@ -1,0 +1,119 @@
+# Puzzle stories: a short mystery in parts. Written for this project, CC BY-SA 4.0. After a change run tools\tts\5_new_audio.bat
+# === id | picture | level | Swedish title | English title | Russian title
+# i: what it is about || the same in Russian
+# @ A = voice | who it is, sv | en | ru       (lines without a letter are read by the storyteller, voice F2)
+# ---  a new part starts
+# ?? a guess: the story answers it later, so it is not marked at once. right || wrong || wrong
+# ?  a question about what was said. right || wrong || wrong
+# W: a writing task at the end || model answer
+
+=== mys-tartan | 🎂 | A2 | Tårtan som försvann | The cake that disappeared | Пропавший торт
+i: A cake disappears from the fridge at work. Everybody behaves strangely. || Из холодильника на работе пропадает торт. Все ведут себя странно.
+@ A = M1 | Omar | Omar | Омар
+@ B = F3 | Lena | Lena | Лена
+Det är torsdag, och Sara är trött. || It is Thursday, and Sara is tired. || Четверг, и Сара устала.
+Klockan två öppnar hon kylskåpet på jobbet för att ta sin yoghurt. || At two o'clock she opens the fridge at work to get her yoghurt. || В два часа она открывает на работе холодильник, чтобы взять свой йогурт.
+Där står en stor tårta med jordgubbar. || There is a big cake with strawberries in it. || Там стоит большой торт с клубникой.
+Klockan tre öppnar hon kylskåpet igen. || At three o'clock she opens the fridge again. || В три часа она снова открывает холодильник.
+Tårtan är borta. || The cake is gone. || Торта нет.
+?? Vad har hänt med tårtan? || Någon har gömt den || Någon har ätit upp den || Någon har slängt den
+---
+Sara letar i köket, men hon hittar inga smutsiga tallrikar. || Sara looks around the kitchen, but she finds no dirty plates. || Сара ищет на кухне, но не находит грязных тарелок.
+Papperskorgen är också tom. || The waste bin is empty too. || Мусорная корзина тоже пустая.
+Då har ingen ätit den här, tänker hon. || Then nobody has eaten it here, she thinks. || Значит, здесь его никто не ел, думает она.
+? Hur vet Sara att ingen har ätit tårtan i köket? || Det finns inga smutsiga tallrikar || Kylskåpet är låst || Lena har berättat det
+Hon frågar Omar om tårtan. || She asks Omar about the cake. || Она спрашивает Омара о торте.
+A: Tårta? Vilken tårta? Jag har inte sett någon tårta. || Cake? What cake? I haven't seen any cake. || Торт? Какой торт? Я не видел никакого торта.
+Men Omar blir röd i ansiktet. || But Omar goes red in the face. || Но Омар краснеет.
+?? Varför blir Omar röd? || Han ljuger || Han är sjuk || Han är arg
+---
+Sara går till Lena, som pratar tyst i telefon. || Sara goes to Lena, who is talking quietly on the phone. || Сара идёт к Лене, которая тихо говорит по телефону.
+B: Ja, tjugo ljus, tack. Nej, hon vet ingenting. || Yes, twenty candles, please. No, she doesn't know anything. || Да, двадцать свечей, пожалуйста. Нет, она ничего не знает.
+När Lena ser Sara lägger hon snabbt på. || When Lena sees Sara, she quickly hangs up. || Увидев Сару, Лена быстро кладёт трубку.
+B: Hej, Sara! Kan du komma till mötesrummet klockan fyra? Det är viktigt. || Hi, Sara! Can you come to the meeting room at four? It's important. || Привет, Сара! Можешь прийти в переговорную в четыре? Это важно.
+? Vad ska Sara göra klockan fyra? || Gå till mötesrummet || Köpa ljus || Ringa Lena
+?? Vad händer klockan fyra? || Kollegorna har en överraskning || Chefen är arg på Sara || Sara får ett nytt jobb
+---
+Klockan fyra öppnar Sara dörren till mötesrummet. || At four o'clock Sara opens the door to the meeting room. || В четыре часа Сара открывает дверь переговорной.
+Det är mörkt, och ingen säger något. || It is dark, and nobody says anything. || Темно, и все молчат.
+Plötsligt tänds lampan, och alla börjar sjunga. || Suddenly the light goes on, and everyone starts to sing. || Вдруг загорается свет, и все начинают петь.
+På bordet står tårtan med tjugo ljus. || On the table is the cake with twenty candles. || На столе стоит торт с двадцатью свечами.
+A: Grattis på födelsedagen! Du kom tillbaka till kylskåpet för tidigt, så vi fick gömma den. || Happy birthday! You came back to the fridge too early, so we had to hide it. || С днём рождения! Ты слишком рано вернулась к холодильнику, и нам пришлось его спрятать.
+Sara skrattar. Hon hade glömt sin egen födelsedag. || Sara laughs. She had forgotten her own birthday. || Сара смеётся. Она забыла о собственном дне рождения.
+B: Och nej, du är inte tjugo. Det fanns inte plats för fler ljus! || And no, you're not twenty. There was no room for more candles! || И нет, тебе не двадцать. Просто больше свечей не поместилось!
+? Varför hade tårtan bara tjugo ljus? || Det fanns inte plats för fler || Sara fyllde tjugo || Butiken hade inte fler
+W: Vad hände med tårtan? Berätta med två eller tre meningar. || Kollegorna gömde tårtan eftersom Sara fyllde år. Klockan fyra fick hon en överraskning i mötesrummet.
+
+=== mys-ljuset | 🏚️ | A2 | Ljuset i det tomma huset | The light in the empty house | Свет в пустом доме
+i: Nobody lives in the summer house in winter. So who turns on the light? || Зимой на даче никто не живёт. Кто же тогда включает свет?
+@ A = M4 | Erik | Erik | Эрик
+@ B = F1 | Anna | Anna | Анна
+@ C = F5 | den gamla kvinnan | the old woman | старушка
+Erik och Anna bor i en liten by i Norrland. || Erik and Anna live in a small village in Norrland. || Эрик и Анна живут в маленькой деревне в Норрланде.
+Huset bredvid är ett sommarhus, och det står tomt hela vintern. || The house next door is a summer house, and it stands empty all winter. || Соседний дом — дача, и всю зиму он стоит пустой.
+Men en kväll i januari ser Anna något konstigt. || But one evening in January Anna sees something strange. || Но однажды вечером в январе Анна видит нечто странное.
+B: Titta! Det lyser i köket där borta. || Look! There's a light on in the kitchen over there. || Смотри! Там на кухне горит свет.
+A: Det är säkert en timer. Många har det, så att tjuvar ska tro att någon är hemma. || It's surely a timer. Many people have one, so that thieves think somebody is home. || Наверняка это таймер. Он есть у многих, чтобы воры думали, что дома кто-то есть.
+? Varför har många en timer? || För att lura tjuvar || För att spara el || För att väcka barnen
+?? Har Erik rätt? || Nej, någon är där || Ja, det är en timer || Ja, men timern är trasig
+---
+Nästa kväll tittar de igen. || The next evening they look again. || На следующий вечер они смотрят снова.
+Först lyser det i köket, sedan i sovrummet och sedan i köket igen. || First there is light in the kitchen, then in the bedroom, and then in the kitchen again. || Сначала свет горит на кухне, потом в спальне, а потом опять на кухне.
+B: En timer går inte från rum till rum. || A timer doesn't walk from room to room. || Таймер не ходит из комнаты в комнату.
+Det snöade i går, så på morgonen går de ut för att leta efter spår. || It snowed yesterday, so in the morning they go out to look for tracks. || Вчера шёл снег, поэтому утром они идут искать следы.
+Det finns spår från dörren till brevlådan och tillbaka. || There are tracks from the door to the letter box and back. || Есть следы от двери до почтового ящика и обратно.
+Men inga spår går från vägen till huset. || But no tracks go from the road to the house. || Но от дороги к дому следов нет.
+? Vilka spår finns det? || Mellan dörren och brevlådan || Från vägen till huset || Runt hela huset
+?? Hur kom personen in i huset? || Hen kom innan det snöade || Hen kom genom fönstret || Hen kan flyga
+---
+A: Jag förstår! Den som är där inne kom innan snön föll. || I get it! Whoever is in there came before the snow fell. || Понял! Тот, кто внутри, пришёл до того, как выпал снег.
+B: Så någon har varit där i minst två dagar. Ska vi ringa polisen? || So somebody has been there for at least two days. Should we call the police? || Значит, кто-то там уже не меньше двух дней. Позвоним в полицию?
+A: Vänta. En tjuv går inte till brevlådan. || Wait. A thief doesn't walk to the letter box. || Подожди. Вор не ходит к почтовому ящику.
+? Varför tror Erik att det inte är en tjuv? || Personen har gått till brevlådan || Personen har ingen bil || Dörren är öppen
+?? Vem är i huset? || Kvinnan som äger huset || En tjuv || En hungrig älg
+---
+De knackar på dörren, och en gammal kvinna öppnar. || They knock on the door, and an old woman opens. || Они стучат в дверь, и открывает старушка.
+C: Äntligen kommer någon! Jag heter Birgitta, och det är mitt hus. || At last somebody comes! My name is Birgitta, and this is my house. || Наконец-то кто-то пришёл! Меня зовут Биргитта, и это мой дом.
+Hon kom med taxi i måndags, innan det började snöa. || She came by taxi on Monday, before it started to snow. || Она приехала на такси в понедельник, до того как пошёл снег.
+C: Min telefon är trasig, så jag lade ett brev i brevlådan. Men ingen har hämtat posten! || My phone is broken, so I put a letter in the letter box. But nobody has collected the post! || Мой телефон сломан, поэтому я положила письмо в почтовый ящик. Но почту никто не забрал!
+Erik hjälper henne med telefonen, och Anna kokar kaffe. || Erik helps her with the phone, and Anna makes coffee. || Эрик помогает ей с телефоном, а Анна варит кофе.
+C: Vet ni, jag har också sett ett konstigt ljus. Varje kväll står två personer i ert fönster och stirrar på mig! || You know, I have seen something strange too. Every evening two people stand in your window and stare at me! || Знаете, я тоже видела кое-что странное. Каждый вечер два человека стоят в вашем окне и смотрят на меня!
+? Vilka har Birgitta sett i fönstret? || Erik och Anna || Två tjuvar || Två poliser
+W: Hur förstod Erik att det inte var en tjuv? || Det fanns spår till brevlådan. En tjuv hämtar inte posten.
+
+=== mys-bussen | 🚌 | B1 | Mannen på buss 4 | The man on bus 4 | Мужчина в автобусе номер четыре
+i: Every day the same man takes the same bus to the last stop, and never gets off. || Каждый день один и тот же мужчина едет на одном и том же автобусе до конечной и никогда не выходит.
+@ A = F4 | Nadia | Nadia | Надя
+@ B = M3 | mannen | the man | мужчина
+@ C = F1 | föraren | the driver | водитель
+Nadia åker buss 4 till jobbet varje morgon. || Nadia takes bus 4 to work every morning. || Надя каждое утро ездит на работу на четвёртом автобусе.
+Längst fram sitter alltid samma äldre man i en brun rock. || At the very front there is always the same elderly man in a brown coat. || Впереди всегда сидит один и тот же пожилой мужчина в коричневом пальто.
+En dag somnar Nadia och vaknar först vid sista hållplatsen. || One day Nadia falls asleep and wakes up only at the last stop. || Однажды Надя засыпает и просыпается только на конечной.
+Alla går av, men mannen sitter kvar. || Everyone gets off, but the man stays in his seat. || Все выходят, а мужчина остаётся сидеть.
+Sedan vänder bussen, och han åker hela vägen tillbaka. || Then the bus turns around, and he rides all the way back. || Потом автобус разворачивается, и он едет всю дорогу назад.
+? Vad gör mannen vid sista hållplatsen? || Han sitter kvar || Han går av || Han somnar
+?? Varför åker han fram och tillbaka? || Han vill träffa någon på bussen || Han har glömt var han bor || Han vill hålla värmen
+---
+Nadia blir nyfiken och börjar lägga märke till detaljer. || Nadia gets curious and starts to notice details. || Наде становится любопытно, и она начинает замечать детали.
+Mannen åker bara på vardagar, och han har alltid två koppar kaffe med sig. || The man only travels on weekdays, and he always has two cups of coffee with him. || Мужчина ездит только по будням, и у него всегда с собой два стакана кофе.
+Han läser inte, och han tittar aldrig ut genom fönstret. || He doesn't read, and he never looks out of the window. || Он не читает и никогда не смотрит в окно.
+? Vad är det som är konstigt med kaffet? || Han har två koppar || Han dricker det aldrig || Han köper det på bussen
+En morgon kör en annan förare bussen. || One morning a different driver is driving the bus. || Однажды утром автобус ведёт другой водитель.
+Mannen ser föraren, vänder i dörren och går hem igen. || The man sees the driver, turns around in the doorway and goes back home. || Мужчина видит водителя, разворачивается в дверях и идёт домой.
+?? Vem är den andra koppen till? || Föraren || Nadia || Hans fru
+---
+Nästa dag är den vanliga föraren tillbaka, och mannen också. || The next day the usual driver is back, and so is the man. || На следующий день обычный водитель снова на месте, и мужчина тоже.
+Till slut vågar Nadia fråga honom. || In the end Nadia dares to ask him. || Наконец Надя решается его спросить.
+A: Förlåt att jag frågar, men vart är du på väg? || Sorry for asking, but where are you going? || Простите за вопрос, но куда вы едете?
+B: Ingenstans. Jag är redan framme. || Nowhere. I'm already there. || Никуда. Я уже на месте.
+Han nickar mot föraren, som ler i spegeln. || He nods towards the driver, who smiles in the mirror. || Он кивает в сторону водителя, и та улыбается в зеркале.
+? Vad menar mannen med att han är framme? || Han är där han vill vara || Bussen har stannat || Han bor vid hållplatsen
+?? Vem är föraren? || Hans dotter || Hans granne || Hans gamla lärare
+---
+B: Det är min dotter. Hon jobbar jämt, och jag är pensionär. || That's my daughter. She works all the time, and I'm retired. || Это моя дочь. Она всё время работает, а я на пенсии.
+B: Förut sågs vi två gånger om året. Nu ses vi varje dag. || Before, we saw each other twice a year. Now we see each other every day. || Раньше мы виделись два раза в год. А теперь видимся каждый день.
+C: Han pratar med mig vid sista hållplatsen, när jag har rast. || He talks to me at the last stop, when I have my break. || Он разговаривает со мной на конечной, когда у меня перерыв.
+? När pratar de med varandra? || När föraren har rast || Medan bussen kör || På helgerna
+C: Och kaffet är mycket godare än det på jobbet. || And the coffee is much better than the one at work. || И кофе гораздо вкуснее, чем на работе.
+På kvällen ringer Nadia till sin egen pappa. || In the evening Nadia calls her own father. || Вечером Надя звонит своему папе.
+W: Vad tycker du om mannens idé? Skriv två eller tre meningar. || Jag tycker att det är en fin idé. Man måste inte ha mycket tid för att träffas ofta.

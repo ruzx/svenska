@@ -1,0 +1,78 @@
+# Situations, part 2. The format is explained at the top of talks_1.txt.
+
+=== talk-felanmalan | 🔧 | A2 | Felanmälan till hyresvärden | Report a problem to the landlord | Сообщить хозяину о поломке
+i: The radiator is cold and the tap in the kitchen is dripping. You call the landlord. || Батарея холодная, а на кухне капает кран. Вы звоните арендодателю.
+@ A = M1 | hyresvärden | the landlord | арендодатель
+A: Hej, du har kommit till felanmälan. Vad gäller det? || Hello, you have reached fault reports. What is it about? || Здравствуйте, это служба заявок. Что случилось?
+J: Hej, det är kallt i min lägenhet. Elementet fungerar inte. || Hello, it's cold in my flat. The radiator isn't working. || Здравствуйте, у меня в квартире холодно. Батарея не работает.
+A: Är det kallt i alla rum eller bara i ett? || Is it cold in all the rooms or only in one? || Холодно во всех комнатах или только в одной?
+J: Bara i sovrummet. Och kranen i köket droppar. || Only in the bedroom. And the tap in the kitchen is dripping. || Только в спальне. А ещё на кухне капает кран.
+A: Då skickar jag någon. Vad är det för adress och lägenhetsnummer? || Then I'll send someone. What is the address and flat number? || Тогда я кого-нибудь пришлю. Какой адрес и номер квартиры?
+? Vad behöver han veta? || Var du bor || Hur gammal kranen är || Vad du betalar i hyra
+J: Storgatan 12, lägenhet 1104. || Storgatan 12, flat 1104. || Стургатан, 12, квартира 1104.
+A: Vi kan komma på torsdag mellan åtta och tolv. Är du hemma då? || We can come on Thursday between eight and twelve. Are you at home then? || Мы можем прийти в четверг с восьми до двенадцати. Вы будете дома?
+? När kommer de? || På torsdag förmiddag || På torsdag kväll || På tisdag förmiddag
+J: Nej, jag jobbar, men ni får använda huvudnyckeln. || No, I'm working, but you may use the master key. || Нет, я работаю, но вы можете открыть своим ключом.
+A: Bra. Har du några husdjur? || Good. Do you have any pets? || Хорошо. У вас есть домашние животные?
+J: Ja, en katt. Stäng dörren efter er, är ni snälla. || Yes, a cat. Please close the door behind you. || Да, кошка. Пожалуйста, закрывайте за собой дверь.
+A: Inga problem. Vi lämnar en lapp när vi är klara. || No problem. We'll leave a note when we're done. || Без проблем. Мы оставим записку, когда закончим.
+? Hur får du veta att de är klara? || De lämnar en lapp || De ringer dig || De skickar ett mejl
+J: Tack, vad bra! Hej då. || Thanks, great! Goodbye. || Спасибо, отлично! До свидания.
+
+=== talk-visning | 🏠 | B1 | Hyra i andra hand | Rent a flat second-hand | Снять квартиру в субаренду
+i: You are looking at a small flat that you may rent for a year. || Вы смотрите небольшую квартиру, которую, возможно, снимете на год.
+@ A = F5 | hon som hyr ut | the woman renting it out | хозяйка
+A: Kom in! Här är vardagsrummet, och köket ligger till höger. || Come in! Here is the living room, and the kitchen is on the right. || Проходите! Вот гостиная, а кухня справа.
+J: Vad ljust och fint! Hur stor är lägenheten? || How bright and nice! How big is the flat? || Как светло и красиво! Какая площадь у квартиры?
+A: Den är 42 kvadratmeter, och balkongen vetter mot gården. || It is 42 square metres, and the balcony faces the courtyard. || Сорок два квадратных метра, а балкон выходит во двор.
+? Vad ser man från balkongen? || Gården || Gatan || Havet
+J: Vad ingår i hyran? || What is included in the rent? || Что входит в аренду?
+A: Värme och vatten ingår, men elen betalar du själv. || Heating and water are included, but you pay for electricity yourself. || Отопление и вода входят, а электричество вы оплачиваете сами.
+? Vad betalar du själv? || Elen || Vattnet || Värmen
+J: Har hyresvärden godkänt att du hyr ut? || Has the landlord approved that you are renting it out? || Арендодатель разрешил вам сдавать квартиру?
+A: Ja, i ett år. Jag kan visa dig pappren. || Yes, for a year. I can show you the papers. || Да, на год. Могу показать бумаги.
+J: Bra. Jag vill gärna ha ett skriftligt kontrakt. || Good. I would like a written contract. || Хорошо. Я хочу письменный договор.
+A: Absolut. Och jag vill ha en månadshyra i deposition. || Absolutely. And I want one month's rent as a deposit. || Конечно. А я прошу залог в размере месячной аренды.
+J: Jag betalar när vi har skrivit på kontraktet. || I'll pay when we have signed the contract. || Я заплачу, когда мы подпишем договор.
+A: Det låter rimligt. När skulle du vilja flytta in? || That sounds reasonable. When would you like to move in? || Разумно. Когда вы хотели бы въехать?
+J: Helst den första mars. || Preferably on the first of March. || Лучше всего первого марта.
+A: Det är fler som är intresserade, så jag behöver ett svar senast i morgon. || There are others who are interested, so I need an answer by tomorrow. || Есть и другие желающие, поэтому ответ нужен не позднее чем завтра.
+? Varför har hon bråttom? || Fler vill ha lägenheten || Hon ska resa i kväll || Hyran blir högre
+J: Då hör jag av mig i kväll. || Then I'll be in touch this evening. || Тогда я свяжусь с вами сегодня вечером.
+
+=== talk-sjukt-barn | 🧸 | A2 | Anmäla sjukt barn | Report a sick child | Сообщить, что ребёнок болеет
+i: Your daughter Elsa has a cold. You call the preschool in the morning. || Ваша дочь Эльза простудилась. Утром вы звоните в детский сад.
+@ A = F1 | förskolläraren | the preschool teacher | воспитательница
+A: God morgon, förskolan Solen, det är Maria. || Good morning, Solen preschool, this is Maria. || Доброе утро, детский сад «Солнце», это Мария.
+J: God morgon! Elsa är sjuk och stannar hemma i dag. || Good morning! Elsa is ill and is staying at home today. || Доброе утро! Эльза болеет и сегодня останется дома.
+A: Stackars Elsa! Är hon förkyld eller magsjuk? || Poor Elsa! Does she have a cold or a stomach bug? || Бедная Эльза! У неё простуда или что-то с желудком?
+? Vad vill Maria veta? || Vilken sjukdom det är || När Elsa vaknade || Vem som är hemma
+J: Hon är förkyld och hostar mycket. || She has a cold and is coughing a lot. || Она простужена и сильно кашляет.
+A: Då är det bäst att hon vilar. Hon måste vara pigg när hon kommer tillbaka. || Then it's best that she rests. She has to be well when she comes back. || Тогда лучше ей отдохнуть. Когда она вернётся, она должна хорошо себя чувствовать.
+J: Vi hoppas att hon kan komma på torsdag. || We hope that she can come on Thursday. || Надеемся, что она сможет прийти в четверг.
+A: På torsdag ska vi åka till skogen, så ta med varma kläder och matsäck. || On Thursday we are going to the forest, so bring warm clothes and a packed lunch. || В четверг мы едем в лес, поэтому возьмите тёплую одежду и еду с собой.
+? Vad behöver Elsa på torsdag? || Varma kläder och mat || Badkläder || En present
+J: Vilken tid åker ni? || What time are you leaving? || Во сколько вы выезжаете?
+A: Vi åker klockan nio, så kom gärna före halv nio. || We leave at nine, so please come before half past eight. || Мы выезжаем в девять, поэтому приходите лучше до половины девятого.
+? När ska Elsa vara där? || Före 8.30 || Före 9.30 || Efter klockan nio
+J: Okej, jag skriver upp det. Tack! || Okay, I'll write it down. Thanks! || Хорошо, записываю. Спасибо!
+A: Tack själv, och hälsa Elsa! || Thank you, and say hello to Elsa! || И вам спасибо, передайте привет Эльзе!
+
+=== talk-utvecklingssamtal | 🏫 | B1 | Samtal med läraren | Talk with the teacher | Разговор с учителем
+i: You meet your son's teacher to hear how he is doing at school. || Вы встречаетесь с учителем сына, чтобы узнать, как у него дела в школе.
+@ A = M4 | läraren | the teacher | учитель
+A: Kul att du kunde komma! Hur tycker du att det går för Leo? || Glad you could come! How do you think Leo is doing? || Хорошо, что вы смогли прийти! Как, по-вашему, дела у Лео?
+J: Han trivs i klassen, men han tycker att matte är svårt. || He likes his class, but he finds maths difficult. || Ему нравится в классе, но математика даётся трудно.
+A: Jag håller med. Han kan mer än han tror, men han ger upp för snabbt. || I agree. He knows more than he thinks, but he gives up too quickly. || Согласен. Он знает больше, чем думает, но слишком быстро сдаётся.
+? Vad är Leos problem, enligt läraren? || Han ger upp för snabbt || Han kommer för sent || Han pratar för mycket
+J: Vad kan vi göra hemma? || What can we do at home? || Что мы можем делать дома?
+A: Öva en kvart om dagen. Det är bättre än två timmar på söndagen. || Practise a quarter of an hour a day. That's better than two hours on Sunday. || Занимайтесь по пятнадцать минут в день. Это лучше, чем два часа в воскресенье.
+? Vad är lärarens råd? || Lite varje dag || Mycket på söndagar || Ingen läxa alls
+J: Kan han få extra hjälp i skolan? || Can he get extra help at school? || Он может получить дополнительную помощь в школе?
+A: Ja, vi har läxhjälp på tisdagar efter skolan. || Yes, we have homework help on Tuesdays after school. || Да, по вторникам после уроков у нас помогают с домашними заданиями.
+J: Det låter bra. Hur är han mot de andra barnen? || That sounds good. How is he with the other children? || Хорошо. А как он ведёт себя с другими детьми?
+A: Han är omtänksam. I förra veckan tröstade han en kille som var ledsen. || He is caring. Last week he comforted a boy who was sad. || Он заботливый. На прошлой неделе он утешал мальчика, которому было грустно.
+? Vad gjorde Leo förra veckan? || Han tröstade någon || Han bråkade med någon || Han var ledsen
+J: Vad glad jag blir! Tack för att du berättar. || That makes me so happy! Thank you for telling me. || Как приятно это слышать! Спасибо, что рассказали.
+A: Ska vi boka ett nytt samtal i vår? || Shall we book a new meeting in the spring? || Назначим новую встречу весной?
+J: Ja, gärna. Kan vi ses efter klockan fyra? || Yes, please. Can we meet after four o'clock? || Да, с удовольствием. Можно после четырёх?

@@ -1,0 +1,134 @@
+# Sentences for words from lemmas_9_more.txt that had no example. Written for this project, CC BY-SA 4.0
+# topic: society
+Myndigheten bedriver en viktig verksamhet i hela landet. | The authority runs an important activity throughout the country. | Ведомство ведёт важную работу по всей стране.
+Kommissionen har redovisat sina resurser i en rapport. | The commission has accounted for its resources in a report. | Комиссия отчиталась о своих ресурсах.
+En majoritet av församlingen röstade ja. | A majority of the congregation voted yes. | Большинство прихода проголосовало за.
+Landet blev en republik efter många år av diktatur. | The country became a republic after many years of dictatorship. | После многих лет диктатуры страна стала республикой.
+Unionen vill främja handel och bekämpa brottslighet. | The union wants to promote trade and fight crime. | Союз хочет развивать торговлю и бороться с преступностью.
+Alla har skyldighet att följa lagens bestämmelser. | Everyone has a duty to follow the provisions of the law. | Все обязаны соблюдать положения закона.
+Domstolens uttalande väckte starka känslor. | The court's statement stirred strong feelings. | Заявление суда вызвало сильные чувства.
+Åklagaren anklagade honom för ett våldsamt angrepp. | The prosecutor accused him of a violent attack. | Прокурор обвинил его в жестоком нападении.
+Diskriminering är förbjuden, oavsett kön eller religion. | Discrimination is forbidden, regardless of sex or religion. | Дискриминация запрещена независимо от пола и религии.
+Invandrare och flyktingar har olika rättslig ställning. | Immigrants and refugees have different legal status. | Иммигранты и беженцы имеют разный правовой статус.
+Lagen är konkret och lätt att tolka. | The law is concrete and easy to interpret. | Закон конкретный, и его легко толковать.
+Tolkningen av lagen är en juridisk fråga. | The interpretation of the law is a legal question. | Толкование закона — юридический вопрос.
+Det liberala partiet vill satsa mer på landets försvar. | The liberal party wants to invest more in the country's defence. | Либеральная партия хочет больше вкладывать в оборону страны.
+Upproret mötte starkt motstånd från militären. | The uprising met strong resistance from the military. | Восстание встретило сильное сопротивление военных.
+Landet är beroende av bistånd för sin existens. | The country depends on aid for its existence. | Существование страны зависит от помощи.
+Vi måste bevara freden och undvika hat. | We must preserve peace and avoid hatred. | Мы должны сохранять мир и избегать ненависти.
+Det demokratiska systemet garanterar civila rättigheter. | The democratic system guarantees civil rights. | Демократическая система гарантирует гражданские права.
+Den statliga förvaltningen reglerar området. | The state administration regulates the area. | Эту область регулирует государственное управление.
+Den kommunistiska regimen dominerade landet i decennier. | The communist regime dominated the country for decades. | Коммунистический режим десятилетиями господствовал в стране.
+Han är radikal, men hans parti är ganska moderat. | He is radical, but his party is quite moderate. | Он радикал, но его партия довольно умеренная.
+De nordiska länderna har en likhet: de samarbetar mycket. | The Nordic countries have one similarity: they cooperate a lot. | У северных стран есть сходство: они много сотрудничают.
+Kommunens nämnd beviljade pengar till ett nytt badhus. | The municipal committee granted money for a new swimming hall. | Комитет коммуны выделил деньги на новый бассейн.
+Myndigheten har fastställt en ny norm. | The authority has established a new norm. | Ведомство установило новую норму.
+Regeringen vill vidta åtgärder mot utsläpp. | The government wants to take measures against emissions. | Правительство хочет принять меры против выбросов.
+Vi uppmanar alla att registrera sig före fredag. | We urge everyone to register before Friday. | Мы призываем всех зарегистрироваться до пятницы.
+Uttalandet gjordes av en representant för jordbruket. | The statement was made by a representative of agriculture. | Заявление сделал представитель сельского хозяйства.
+Det nya organet inrättades för att granska banker. | The new body was set up to examine banks. | Новый орган был создан для проверки банков.
+Forskarna har identifierat ett nytt fenomen. | The researchers have identified a new phenomenon. | Исследователи обнаружили новое явление.
+Förbundet har stort inflytande på arbetsmarknaden. | The union has great influence on the labour market. | Профсоюз имеет большое влияние на рынок труда.
+Partiet vill stärka och säkra välfärden. | The party wants to strengthen and secure the welfare system. | Партия хочет укрепить и обеспечить социальную систему.
+# topic: work
+Företaget lanserar ett nytt varumärke i en helt ny kategori. | The company is launching a new brand in a completely new category. | Компания выводит на рынок новую марку в совершенно новой категории.
+Kampanjen riktar sig till unga konsumenter. | The campaign is aimed at young consumers. | Кампания рассчитана на молодых потребителей.
+Efterfrågan är stor, så produktionen måste öka. | Demand is high, so production has to increase. | Спрос большой, поэтому производство должно расти.
+Tillväxten i den privata sektorn är stark. | Growth in the private sector is strong. | Рост в частном секторе сильный.
+Hon köpte aktier för hela sitt kapital. | She bought shares with all her capital. | Она купила акции на весь свой капитал.
+Fastighetens ägare vill sälja den till ett bra belopp. | The owner of the property wants to sell it for a good sum. | Владелец здания хочет продать его за хорошую сумму.
+Våra utgifter är högre än våra inkomster. | Our expenses are higher than our income. | Наши расходы выше доходов.
+Vi formulerade en långsiktig och strategisk plan. | We formulated a long-term, strategic plan. | Мы сформулировали долгосрочный стратегический план.
+Näringslivet och högskolan har etablerat ett samarbete. | The business community and the university college have established a partnership. | Бизнес и вуз наладили сотрудничество.
+Chefens bedömning motsvarar min egen. | The manager's assessment corresponds to my own. | Оценка начальника соответствует моей.
+Öppna bilagan och läs beskrivningen av jobbet. | Open the attachment and read the job description. | Откройте приложение и прочитайте описание работы.
+Alla deltagare fick fylla i en utvärdering. | All participants had to fill in an evaluation. | Всем участникам пришлось заполнить оценочную анкету.
+Kursen hade en tydlig struktur och ett bra innehåll. | The course had a clear structure and good content. | У курса была чёткая структура и хорошее содержание.
+Riktlinjerna för kommunikation är för allmänna. | The guidelines for communication are too general. | Правила коммуникации слишком общие.
+Projektet finansieras av ett kommersiellt förlag. | The project is financed by a commercial publishing house. | Проект финансирует коммерческое издательство.
+Vi behöver ett bättre underlag innan vi tar beslut. | We need better documentation before we make a decision. | Нам нужны лучшие материалы, прежде чем принять решение.
+Hon har utformat hemsidan med en enkel design. | She has designed the website with a simple design. | Она сделала сайт с простым дизайном.
+Alla användare måste upprätta ett eget konto. | All users have to set up their own account. | Все пользователи должны завести собственную учётную запись.
+Användarnas trygghet är viktig för oss. | The users' sense of safety is important to us. | Безопасность пользователей важна для нас.
+Personalen medverkade med stort engagemang. | The staff took part with great commitment. | Персонал участвовал с большой отдачей.
+Satsningen resulterade i tio nya jobb. | The investment resulted in ten new jobs. | Это вложение привело к десяти новым рабочим местам.
+Vi strävar efter att uppmuntra varje enhet. | We strive to encourage every unit. | Мы стремимся поддерживать каждое подразделение.
+Seminariet omfattar tre föreläsningar och två övningar. | The seminar includes three lectures and two exercises. | Семинар включает три лекции и два упражнения.
+Avgiften tillämpas från och med nästa månad. | The fee applies from next month. | Плата применяется со следующего месяца.
+# topic: health
+Motion är bra för både den fysiska och den psykiska hälsan. | Exercise is good for both physical and mental health. | Движение полезно и для физического, и для психического здоровья.
+Läkaren gav en medicinsk och en biologisk förklaring. | The doctor gave a medical and a biological explanation. | Врач дал медицинское и биологическое объяснение.
+Det uppstod ett hinder i behandlingen. | An obstacle arose in the treatment. | В лечении возникло препятствие.
+Sömnen kan motverka stress. | Sleep can counteract stress. | Сон может противодействовать стрессу.
+Rörelse och trygghet är viktiga aspekter av vården. | Movement and a sense of safety are important aspects of care. | Движение и чувство безопасности — важные стороны ухода.
+Personalen visade stor förståelse för min situation. | The staff showed great understanding of my situation. | Персонал с большим пониманием отнёсся к моей ситуации.
+Hon har fått en värdefull insikt om sin hälsa. | She has gained a valuable insight about her health. | Она поняла о своём здоровье нечто ценное.
+Stress har en negativ påverkan på hjärtat. | Stress has a negative effect on the heart. | Стресс плохо влияет на сердце.
+# topic: news
+Rubriken var stor, men artikeln var kort. | The headline was big, but the article was short. | Заголовок был большой, а статья короткая.
+Hela pressen citerade ministerns budskap. | The whole press quoted the minister's message. | Вся пресса процитировала слова министра.
+Presskonferensen inleds klockan nio. | The press conference begins at nine. | Пресс-конференция начинается в девять.
+Biskopen kritiserade det rika landets konsumtion. | The bishop criticised the rich country's consumption. | Епископ критиковал потребление богатой страны.
+Hon noterade ett intressant inslag i nyheterna. | She noted an interesting item in the news. | Она отметила интересный сюжет в новостях.
+Läs fler inlägg i vårt forum. | Read more posts in our forum. | Читайте другие записи на нашем форуме.
+Trenden är tydlig: färre läser papperstidningar. | The trend is clear: fewer people read printed newspapers. | Тенденция ясна: всё меньше людей читают бумажные газеты.
+Det kraftiga regnet berör hela regionen. | The heavy rain affects the whole region. | Сильный дождь затрагивает весь регион.
+I framtida planer finns också en ny cykelväg. | Future plans also include a new cycle path. | В будущих планах есть и новая велодорожка.
+Staden behöver en ny infrastruktur för el. | The city needs new infrastructure for electricity. | Городу нужна новая инфраструктура для электричества.
+Polisen jagar en tjuv i centrum. | The police are chasing a thief in the city centre. | Полиция гонится за вором в центре города.
+Vi firade en judisk högtid hos våra vänner. | We celebrated a Jewish holiday at our friends' home. | Мы отмечали у друзей еврейский праздник.
+Sikten var dålig, och olyckan var därför svår att undvika. | Visibility was poor, so the accident was hard to avoid. | Видимость была плохая, поэтому избежать аварии было трудно.
+# topic: school
+Läraren framförde ett logiskt resonemang. | The teacher presented a logical line of reasoning. | Учитель привёл логичное рассуждение.
+Hur definierar du begreppet kultur? | How do you define the concept of culture? | Как вы определяете понятие культуры?
+Jag betraktar språket som en helhet. | I regard language as a whole. | Я рассматриваю язык как единое целое.
+Hon skrev en kort recension av romanen. | She wrote a short review of the novel. | Она написала короткую рецензию на роман.
+Vi jämförde en traditionell metod med en modern. | We compared a traditional method with a modern one. | Мы сравнили традиционный метод с современным.
+En jämförelse mellan språken är alltid nyttig. | A comparison between the languages is always useful. | Сравнение языков всегда полезно.
+Ordet förekommer ofta i skriftligt språk. | The word often occurs in written language. | Это слово часто встречается в письменной речи.
+Skolan är en viktig institution i samhället. | School is an important institution in society. | Школа — важный институт общества.
+Förutsättningen är att alla kan simma. | The precondition is that everyone can swim. | Условие в том, что все умеют плавать.
+Hennes ursprungliga idé var mycket enklare. | Her original idea was much simpler. | Её первоначальная идея была гораздо проще.
+Fortsättningen på boken kommer i höst. | The continuation of the book comes out this autumn. | Продолжение книги выйдет осенью.
+Dikten är full av symboler och kulturella värderingar. | The poem is full of symbols and cultural values. | Стихотворение полно символов и культурных ценностей.
+Eleverna gjorde stora framsteg i matematik. | The pupils made great progress in mathematics. | Ученики добились больших успехов в математике.
+Citatet är från en teknisk tidskrift. | The quotation is from a technical journal. | Цитата взята из технического журнала.
+Vi ägnade hela lektionen åt en enda mening. | We devoted the whole lesson to a single sentence. | Мы посвятили весь урок одному предложению.
+Ge exempel på ett ämne, exempelvis historia. | Give an example of a subject, for instance history. | Приведите пример предмета, например историю.
+# topic: everyday
+På sommarlägret fick barnen lära sig att rida. | At summer camp the children got to learn to ride. | В летнем лагере дети учились ездить верхом.
+Tanten på bussen hade en klänning av fint tyg. | The lady on the bus had a dress of fine fabric. | На женщине в автобусе было платье из красивой ткани.
+Ta av dig de våta skorna! | Take off your wet shoes! | Сними мокрые ботинки!
+Soppan ser äcklig ut, men den smakar gott. | The soup looks disgusting, but it tastes good. | Суп выглядит отвратительно, но он вкусный.
+Etiketten på burken är på finska. | The label on the jar is in Finnish. | Этикетка на банке на финском.
+En äldre herre framstod som lite trött. | An elderly gentleman seemed a little tired. | Пожилой господин казался немного усталым.
+Han har en stark karaktär men avstår gärna från bråk. | He has a strong character but likes to avoid quarrels. | У него сильный характер, но он предпочитает избегать ссор.
+Ett lyckligt äktenskap kräver dialog. | A happy marriage requires dialogue. | Счастливый брак требует диалога.
+En hund är en social varelse. | A dog is a social creature. | Собака — социальное существо.
+Placera stolen i det inre rummet. | Place the chair in the inner room. | Поставьте стул во внутреннюю комнату.
+Den yttre dörren är låst på natten. | The outer door is locked at night. | Наружная дверь ночью заперта.
+Jag har en liten förhoppning om att hon kommer. | I have a small hope that she will come. | У меня есть небольшая надежда, что она придёт.
+Ta snabbt ett steg framåt och sedan ett bakåt. | Quickly take one step forward and then one back. | Быстро сделай шаг вперёд, а потом шаг назад.
+Hon spelar flera instrument, dels piano, dels gitarr. | She plays several instruments, partly the piano, partly the guitar. | Она играет на нескольких инструментах: и на пианино, и на гитаре.
+Såväl barn som vuxna deltog i loppet. | Both children and adults took part in the race. | В забеге участвовали как дети, так и взрослые.
+Maten är enbart till för gästerna. | The food is only for the guests. | Еда только для гостей.
+Jag kan inte komma, jag är nämligen sjuk. | I can't come, you see, I'm ill. | Я не могу прийти, дело в том, что я болею.
+Givetvis får du låna min cykel. | Of course you can borrow my bike. | Конечно, можешь взять мой велосипед.
+Han är inte lat, tvärtom jobbar han för mycket. | He isn't lazy, on the contrary, he works too much. | Он не ленивый, наоборот, он слишком много работает.
+Hon klagar ständigt på vädret. | She constantly complains about the weather. | Она постоянно жалуется на погоду.
+Vi kommer eventuellt lite senare. | We may come a little later. | Мы, возможно, придём чуть позже.
+Normalt tar resan en timme. | Normally the trip takes an hour. | Обычно поездка занимает час.
+Ska du med? Ja, såklart! | Are you coming along? Yes, of course! | Ты с нами? Да, конечно!
+Priset är således högre än förra året. | The price is thus higher than last year. | Таким образом, цена выше, чем в прошлом году.
+Ta med pass samt två foton. | Bring your passport and two photos. | Возьмите паспорт, а также две фотографии.
+Bortom skogen ligger en sjö. | Beyond the forest there is a lake. | За лесом лежит озеро.
+Pengarna får bara användas för detta ändamål. | The money may only be used for this purpose. | Деньги можно использовать только для этой цели.
+Barnen fick ett stort arv efter sin mormor. | The children received a large inheritance from their grandmother. | Дети получили от бабушки большое наследство.
+Våra vänner formar oss mer än vi tror. | Our friends shape us more than we think. | Друзья формируют нас больше, чем мы думаем.
+Brandkåren måste säkerställa att ingen är kvar i huset. | The fire brigade has to ensure that nobody is left in the house. | Пожарные должны убедиться, что в доме никого не осталось.
+Målaren framställde kungen som en vanlig man. | The painter portrayed the king as an ordinary man. | Художник изобразил короля обычным человеком.
+Man måste upprätthålla en god relation till sina grannar. | You have to maintain a good relationship with your neighbours. | Нужно поддерживать хорошие отношения с соседями.
+Filmen engagerade hela publiken. | The film engaged the whole audience. | Фильм увлёк всю публику.
+Skolan har undervisning om sexuell hälsa. | The school teaches about sexual health. | В школе рассказывают о сексуальном здоровье.
+Soldaterna intog staden utan strid. | The soldiers took the town without a fight. | Солдаты заняли город без боя.
+Utgångspunkten är att alla betalar lika mycket. | The starting point is that everyone pays the same. | Исходим из того, что все платят поровну.

@@ -1,0 +1,105 @@
+# Situations: you talk to somebody. Written for this project, CC BY-SA 4.0. After a change run tools\tts\5_new_audio.bat
+# === id | picture | level | Swedish title | English title | Russian title
+# i: where you are and what you want || the same in Russian
+# @ A = voice | who it is, sv | en | ru          (voices: F1-F5, M1-M5; you are always J, voice F2)
+# A: what the other person says || en || ru      J: what you say || en || ru
+# ? question about the line above || right || wrong || wrong
+
+=== talk-vardcentral | 🩺 | A2 | Boka tid på vårdcentralen | Book a time at the health centre | Записаться в поликлинику
+i: You have had a sore throat for a week. You call the health centre and want to see a doctor. || У вас неделю болит горло. Вы звоните в поликлинику и хотите попасть к врачу.
+@ A = F3 | sjuksköterskan | the nurse | медсестра
+A: Vårdcentralen, du talar med Lena. || Health centre, this is Lena speaking. || Поликлиника, меня зовут Лена.
+J: Hej, jag skulle vilja boka en tid hos en läkare. || Hello, I would like to book an appointment with a doctor. || Здравствуйте, я хочу записаться на приём к врачу.
+A: Vad har du för besvär? || What is the problem? || Что вас беспокоит?
+J: Jag har haft ont i halsen i en vecka. || I have had a sore throat for a week. || У меня уже неделю болит горло.
+A: Har du feber också? || Do you have a fever as well? || Температура тоже есть?
+J: Ja, jag hade feber i går kväll. || Yes, I had a fever last night. || Да, вчера вечером была температура.
+A: Då vill jag att du kommer hit och tar ett prov. || Then I want you to come here and have a test. || Тогда приходите к нам, возьмём анализ.
+? Vad ska du göra? || Ta ett prov || Stanna hemma || Åka till sjukhuset
+A: Kan du komma i morgon klockan tio? || Can you come tomorrow at ten? || Вы можете прийти завтра в десять?
+J: Tyvärr, jag jobbar då. Finns det någon tid på eftermiddagen? || Unfortunately I'm working then. Is there a time in the afternoon? || К сожалению, я в это время работаю. Есть время после обеда?
+A: Ja, det finns en tid kvart över tre. || Yes, there is a time at a quarter past three. || Да, есть время в четверть четвёртого.
+? När är den nya tiden? || Klockan 15.15 || Klockan 14.45 || Klockan 15.30
+J: Det passar bra. Vad kostar besöket? || That suits me. How much does the visit cost? || Подходит. Сколько стоит приём?
+A: Du betalar när du kommer. Glöm inte att ta med legitimation. || You pay when you arrive. Don't forget to bring your ID. || Заплатите, когда придёте. Не забудьте взять удостоверение личности.
+? Vad ska du ta med? || Legitimation || Medicin || En räkning
+J: Tack för hjälpen. Vi ses i morgon! || Thanks for your help. See you tomorrow! || Спасибо за помощь. До завтра!
+
+=== talk-1177 | 📞 | B1 | Ring 1177 | Call 1177 for medical advice | Позвонить на 1177
+i: It is Saturday evening. Your son has a high fever and has been sick. You call 1177 and ask what to do. || Субботний вечер. У сына высокая температура, и его рвало. Вы звоните на 1177 и спрашиваете, что делать.
+@ A = F1 | sjuksköterskan | the nurse | медсестра
+A: Välkommen till 1177. Vad kan jag hjälpa dig med? || Welcome to 1177. What can I help you with? || Здравствуйте, это 1177. Чем могу помочь?
+J: Hej, det gäller min son. Han har hög feber. || Hello, it's about my son. He has a high fever. || Здравствуйте, я по поводу сына. У него высокая температура.
+A: Hur gammal är han, och hur länge har han varit sjuk? || How old is he, and how long has he been ill? || Сколько ему лет и как давно он болеет?
+? Vad vill hon veta? || Åldern och hur länge han varit sjuk || Namnet och adressen || Vilken medicin han tar
+J: Han är fem år och blev sjuk i går. || He is five and fell ill yesterday. || Ему пять лет, он заболел вчера.
+A: Får han i sig vätska? Dricker han något? || Is he getting any fluids? Is he drinking anything? || Он получает жидкость? Он что-нибудь пьёт?
+J: Han dricker lite vatten, men han vill inte äta. || He drinks a little water, but he doesn't want to eat. || Он пьёт немного воды, но есть не хочет.
+A: Det är viktigare att han dricker än att han äter. || It is more important that he drinks than that he eats. || Важнее, чтобы он пил, чем чтобы ел.
+? Vad är viktigast? || Att han dricker || Att han äter || Att han sover
+J: Kan jag ge honom något mot febern? || Can I give him something for the fever? || Можно дать ему что-нибудь от температуры?
+A: Ja, men läs noga på förpackningen hur mycket han får ta. || Yes, but read carefully on the package how much he may take. || Да, но внимательно прочитайте на упаковке, сколько ему можно.
+J: När måste vi söka vård? || When do we have to see a doctor? || Когда нужно обращаться к врачу?
+A: Om han blir sämre eller inte vill dricka alls ska du ringa oss igen direkt. || If he gets worse or doesn't want to drink at all, call us again right away. || Если ему станет хуже или он совсем не захочет пить, сразу звоните нам снова.
+? När ska du ringa igen? || Om han slutar dricka || Om han inte äter middag || På måndag morgon
+A: Och om han får svårt att andas ska du ringa 112. || And if he finds it hard to breathe, call 112. || А если ему станет трудно дышать, звоните 112.
+J: Jag förstår. Tack så mycket för rådet! || I understand. Thank you very much for the advice! || Понятно. Большое спасибо за совет!
+
+=== talk-apotek | 💊 | A2 | På apoteket | At the pharmacy | В аптеке
+i: The doctor has sent a prescription. You pick up the medicine and ask how to take it. || Врач отправил рецепт. Вы получаете лекарство и спрашиваете, как его принимать.
+@ A = M2 | apotekaren | the pharmacist | аптекарь
+A: Hej! Vad kan jag hjälpa till med? || Hello! What can I help you with? || Здравствуйте! Чем могу помочь?
+J: Hej, jag ska hämta ut en medicin på recept. || Hello, I'm here to pick up a prescription medicine. || Здравствуйте, мне нужно получить лекарство по рецепту.
+A: Har du legitimation med dig? || Do you have ID with you? || У вас есть с собой удостоверение?
+J: Javisst, varsågod. || Of course, here you are. || Конечно, пожалуйста.
+A: Den här medicinen är slut, men det finns en likadan som är billigare. || This medicine is out of stock, but there is an equivalent one that is cheaper. || Это лекарство закончилось, но есть такое же, дешевле.
+? Vad säger han om medicinen? || Den är slut || Den är för gammal || Den finns bara på sjukhus
+J: Fungerar den lika bra? || Does it work just as well? || Оно действует так же хорошо?
+A: Ja, det är samma ämne i båda. || Yes, it is the same substance in both. || Да, в обоих одно и то же вещество.
+J: Bra, då tar jag den. Hur ofta ska jag ta den? || Good, then I'll take that one. How often should I take it? || Хорошо, тогда возьму его. Как часто его принимать?
+A: En tablett tre gånger om dagen, helst tillsammans med mat. || One tablet three times a day, preferably with food. || По одной таблетке три раза в день, лучше с едой.
+? Hur ska du ta medicinen? || Tre gånger om dagen med mat || En gång om dagen på kvällen || Tre tabletter varje morgon
+J: Kan man bli trött av den? || Can it make you tired? || От него может быть сонливость?
+A: Det är ovanligt, men kör inte bil om du känner dig trött. || It's unusual, but don't drive if you feel tired. || Это бывает редко, но не садитесь за руль, если чувствуете усталость.
+J: Okej. Kan jag betala med kort? || Okay. Can I pay by card? || Хорошо. Можно заплатить картой?
+A: Självklart. Krya på dig! || Of course. Get well soon! || Конечно. Выздоравливайте!
+
+=== talk-intervju | 💼 | B1 | På jobbintervju | At a job interview | На собеседовании
+i: You have applied for a job at a small company. Today you meet the manager. || Вы подали заявку на работу в небольшой компании. Сегодня встреча с начальником.
+@ A = M3 | chefen | the manager | начальник
+A: Välkommen! Var det lätt att hitta hit? || Welcome! Was it easy to find your way here? || Добро пожаловать! Легко нас нашли?
+J: Ja, det gick bra, tack. Jag tog bussen. || Yes, it went fine, thanks. I took the bus. || Да, всё хорошо, спасибо. Я на автобусе.
+A: Kan du berätta lite om dig själv? || Can you tell me a little about yourself? || Расскажите немного о себе.
+J: Jag har jobbat med kunder i flera år och trivs med att möta människor. || I have worked with customers for several years and enjoy meeting people. || Я несколько лет работаю с клиентами, и мне нравится общаться с людьми.
+A: Varför sökte du just det här jobbet? || Why did you apply for this particular job? || Почему вы выбрали именно эту работу?
+J: För att jag vill utvecklas och lära mig något nytt. || Because I want to develop and learn something new. || Потому что хочу развиваться и учиться новому.
+A: Ibland är det mycket att göra här. Hur hanterar du stress? || Sometimes there is a lot to do here. How do you handle stress? || Иногда у нас много дел. Как вы справляетесь со стрессом?
+? Vad vill chefen veta? || Vad du gör när det är stressigt || Om du ofta är sjuk || Hur mycket du vill tjäna
+J: Jag skriver en lista och börjar med det viktigaste. || I write a list and start with the most important thing. || Я составляю список и начинаю с самого важного.
+A: Det låter klokt. Har du några frågor till oss? || That sounds sensible. Do you have any questions for us? || Разумно. У вас есть к нам вопросы?
+J: Ja, hur ser en vanlig dag ut? || Yes, what does an ordinary day look like? || Да, как выглядит обычный день?
+A: Vi börjar med ett kort möte klockan åtta, och sedan jobbar man ganska självständigt. || We start with a short meeting at eight, and then you work quite independently. || Мы начинаем с короткой встречи в восемь, а потом каждый работает довольно самостоятельно.
+? Hur börjar dagen? || Med ett möte || Med fika || Med en lång resa
+J: När kan jag få besked? || When can I expect to hear from you? || Когда я узнаю ответ?
+A: Vi hör av oss senast på fredag. Har du några referenser vi kan ringa? || We'll be in touch by Friday at the latest. Do you have any references we can call? || Мы свяжемся с вами не позднее пятницы. Есть ли у вас рекомендатели, которым можно позвонить?
+? När får du svar? || Senast på fredag || Om en månad || Tidigast på måndag
+J: Ja, min förra chef. Jag kan mejla numret i dag. || Yes, my previous boss. I can email the number today. || Да, мой прежний начальник. Я могу сегодня прислать номер по почте.
+
+=== talk-forsta-dagen | ☕ | A2 | Första dagen på jobbet | First day at work | Первый день на работе
+i: It is your first day. A colleague shows you around, and soon it is time for fika. || Ваш первый день. Коллега всё вам показывает, и скоро время фики.
+@ A = F4 | kollegan | your colleague | коллега
+A: Hej och välkommen! Det är jag som heter Sara. || Hi and welcome! I'm Sara. || Привет и добро пожаловать! Я Сара.
+J: Hej, vad roligt att träffas! || Hi, nice to meet you! || Привет, приятно познакомиться!
+A: Här är din plats, och skrivaren står där borta i hörnet. || Here is your desk, and the printer is over there in the corner. || Вот твоё место, а принтер вон там в углу.
+? Var står skrivaren? || I hörnet || I köket || Bredvid din plats
+J: Tack. Vem ska jag fråga om datorn inte fungerar? || Thanks. Who should I ask if the computer doesn't work? || Спасибо. Кого спросить, если компьютер не работает?
+A: Då pratar du med Omar. Han sitter en trappa upp. || Then you talk to Omar. He sits one floor up. || Тогда поговори с Омаром. Он сидит этажом выше.
+? Var sitter Omar? || En trappa upp || En trappa ner || I rummet bredvid
+J: När brukar ni äta lunch? || When do you usually have lunch? || Когда вы обычно обедаете?
+A: Vid tolv. Många har med sig matlåda, men några går ut och äter. || At twelve. Many bring a lunch box, but some go out to eat. || В двенадцать. Многие приносят еду с собой, но некоторые ходят в кафе.
+J: Får jag följa med er i dag? || May I join you today? || Можно мне сегодня с вами?
+A: Självklart! Men först är det fika. Vill du ha kaffe eller te? || Of course! But first it's fika. Do you want coffee or tea? || Конечно! Но сначала фика. Хочешь кофе или чай?
+J: Kaffe, tack, men utan mjölk. || Coffee, please, but without milk. || Кофе, пожалуйста, но без молока.
+A: På fredagar turas vi om att baka. Nästa vecka är det din tur! || On Fridays we take turns baking. Next week it's your turn! || По пятницам мы печём по очереди. На следующей неделе твоя очередь!
+? Vad händer nästa fredag? || Du ska baka || Sara ska baka || Ingen fikar
+J: Oj! Då får jag öva i helgen. || Oh! Then I'll have to practise this weekend. || Ой! Тогда придётся потренироваться на выходных.

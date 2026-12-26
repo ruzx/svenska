@@ -153,7 +153,7 @@ utbrändhet | n | en x | burnout | выгорание |
 balans | n | en er | balance | баланс |
 vardag | n | en ar | everyday life | будни |
 lagom | adj | i | just right | в меру |
-mysa | v | 1 | have a cosy time | уютно проводить время |
+mysa | v | 2b | have a cosy time | уютно проводить время |
 glädje | n | en x | joy | радость |
 oro | n | en x | worry | тревога |
 tvekan | n | en x | hesitation | колебание |

@@ -41,6 +41,21 @@ from the learner's current estimated vocabulary. **Progress & settings** (`setti
 stage (seen → recognised → recalled → used), grammar points (*not yet / practising / solid*), minutes per day, focused practice
 of one activity type, export/import of progress.
 
+**Situations and puzzle stories** (`talk.html`): 13 conversations (health centre, 1177, pharmacy, job interview, first day at work, landlord, renting,
+preschool, school, Försäkringskassan, shop, laundry room, cancelled train). You hear the other person, answer a question about it, and say your own lines in
+three rounds: choose, build, say. 6 mysteries in parts, with a guess before each answer; the guesses are shown at the end. Sources `tools/src/talks_*.txt`,
+`mysteries_*.txt`; builder `tools/build_x_talk.py` → `data/talks.json`; page `js/talk/`. Test: `python tools/test_talk.py`.
+*Small sounds and moving words* (Settings): a signal when it is your turn, and in word-order tasks the misplaced words glow and slide to their place.
+
+**Course** (`course.html`) is a story in short daily lessons after the Assimil method (hear, read with the translation beside it, speak along,
+exercises, and days later say it yourself), plus **grammar by ear**: hear a sentence, change it, hear the answer. First set: 7 lessons (A2–B1) and
+6 drills. How it works and how to add lessons: `tools/COURSE.md`. Test: `python tools/test_course.py`.
+
+**Audiobook** (`book.html`) is for longer listening: a minute of words before the chapter, then the story without interruptions, where you only mark
+the places you did not follow ("next" on the headphones), then those places slowly with English, and questions. Good lines return on later days.
+It has chapter 1 of *Nils Holgersson* (Selma Lagerlöf, public domain) and opens **your own books** from your device: `book.mp3` + `book.srt` +
+`book.en.srt`. Those stay in the browser and are never uploaded. Guide: `tools/BOOK.md`. Test: `python tools/test_book.py`.
+
 **Listen** (`listen.html`) is the hands-free part: 5–30 minutes to play while washing dishes or walking.
 
 | Training | What you hear |
@@ -167,6 +182,10 @@ On your Windows PC (64-bit Python 3.10–3.13 from python.org; everything goes i
    (faster-whisper, Swedish) of every sentence, comparing what it heard with the text. Writes `tools/tts/report.html` with players.
 4. `tools\tts\4_redo_flagged.bat` — regenerates flagged clips with other seeds/speeds and keeps the best.
 
+**After adding or changing content** use only `tools\tts\5_new_audio.bat` (guide: `tools/ADD-CONTENT.md`). It builds the exercises, records
+what is new in Swedish and English, checks it by speech recognition with retakes, mixes the music and packs. `tools/tts/recorded.json`
+remembers the text of each clip. Steps 1–4 are for choosing a voice and redoing everything.
+
 Every clip is also cleaned when generated: silence trimmed, the leading burst cut off, loudness normalised, MP3 48 kbit/s.
 The script then writes `data/audio.json` — `{"v":2,"s":{id: hash8},…}`, the hash being the first 8 hex digits of the MP3's md5, used as `?v=` on the clip URL so a regenerated clip is downloaded again (the old list format still works) — and refreshes the offline file list and `sw.js` version.
 
@@ -216,8 +235,7 @@ compounds — *köksbordet* = kök + bord — and the *jätte-* prefix), detects
 s-passive, adjective agreement, …) and 111 chunks, and computes difficulties. **Every word in every sentence and text has a
 lemma with a gloss** (the build report shows 0 unknown words); add a lemma whenever the report lists one.
 
-To add content: write sentences/texts in `tools/src`, run `python tools/build_data.py` (needs `pip install wordfreq`), fix
-unknown words, run `python tools/list_files.py`, then generate audio for the new clips (`2_make_all_audio.bat` only adds missing ones).
+To add content: write it in `tools/src` and run `tools\tts\5_new_audio.bat`, see `tools/ADD-CONTENT.md`.
 With `tools/cache/tatoeba_extra.tsv` present, Tatoeba sentences whose every word is known to the lemma list are added automatically.
 
 ## Run locally / publish

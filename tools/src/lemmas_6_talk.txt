@@ -1,0 +1,111 @@
+# words needed by the situations and puzzle stories (lemma | pos | inflection | English | Russian | topics)
+kylskåp | n | ett 0 | fridge | холодильник |
+yoghurt | n | en x | yoghurt | йогурт |
+smutsig | adj |  | dirty | грязный |
+papperskorg | n | en ar | waste-paper bin | мусорная корзина |
+tända | v | 2a | light, turn on (a light) | зажигать, включать (свет) |
+gömma | v | 2a | hide | прятать |
+by | n | en ar | village | деревня |
+lysa | v | =lyser,lyste,lyst | shine, be lit | светить, гореть (о свете) |
+timer | n | en =timern,timrar,timrarna | timer | таймер |
+tjuv | n | en ar | thief | вор |
+spår | n | ett 0 | track, trace; platform (railway) | след; путь (ж/д) |
+taxi | n | en x | taxi | такси |
+stirra | v | 1 | stare | пристально смотреть |
+rock | n | en ar | coat | пальто |
+detalj | n | en er | detail | деталь |
+förare | n | en 0 | driver | водитель |
+nicka | v | 1 | nod | кивать |
+spegel | n | en =spegeln,speglar,speglarna | mirror | зеркало |
+jämt | adv |  | all the time, constantly | постоянно, всё время |
+tapet | n | en er | wallpaper | обои |
+årtal | n | ett 0 | year (as a number) | год (число) |
+stilla | adv |  | still, motionless | неподвижно |
+peka | v | 1 | point | показывать (пальцем) |
+nedåt | adv |  | down, downwards | вниз |
+damm | n | ett x | dust | пыль |
+fotografi | n | ett =fotografiet,fotografier,fotografierna | photograph | фотография |
+ring | n | en ar | ring | кольцо |
+kär | adj | =kärt,kära | dear; in love | дорогой; влюблённый |
+gåta | n | en or | riddle | загадка |
+bägare | n | en 0 | cup, goblet | кубок |
+museum | n | ett =museet,museer,museerna | museum | музей |
+kommissarie | n | en r | inspector (police) | комиссар (полиции) |
+vakt | n | en er | guard | охранник |
+blek | adj |  | pale | бледный |
+gräs | n | ett 0 | grass | трава |
+massa | n | en or | mass; massor av: lots of | масса; massor av: множество |
+utifrån | adv |  | from outside | снаружи |
+hamna | v | 1 | end up, land | оказаться, попасть |
+krossa | v | 1 | smash, crush | разбить, раздавить |
+inifrån | adv |  | from inside | изнутри |
+kod | n | en er | code | код |
+larm | n | ett 0 | alarm | сигнализация |
+perfekt | adj |  | perfect | отличный, идеальный |
+skåp | n | ett 0 | cupboard, locker | шкаф |
+skuld | n | en er | debt; guilt | долг; вина |
+skepp | n | ett 0 | ship | корабль |
+hamn | n | en ar | harbour, port | гавань, порт |
+värld | n | en ar | world | мир |
+mäktig | adj |  | powerful | мощный, могущественный |
+krig | n | ett 0 | war | война |
+kanon | n | en er | cannon | пушка |
+drygt | adv |  | just over, a little more than | чуть больше |
+kilometer | n | en =kilometern,kilometer,kilometerna | kilometre | километр |
+vindpust | n | en ar | gust of wind | порыв ветра |
+luta | v | 1 | lean, tilt | наклоняться |
+botten | n | en =bottnen,bottnar,bottnarna | bottom | дно |
+skjuta | v | =skjuter,sköt,skjutit | shoot | стрелять |
+upptill | adv |  | at the top | сверху, наверху |
+rinna | v | =rinner,rann,runnit | run, flow | течь |
+port | n | en ar | gate, front door | ворота, подъезд |
+däck | n | ett 0 | deck; tyre | палуба; шина |
+gunga | v | 1 | rock, swing | качаться |
+test | n | ett =testet,tester,testerna | test | тест, проверка |
+avbryta | v | =avbryter,avbröt,avbrutit | interrupt, break off | прерывать |
+segla | v | 1 | sail | плыть под парусом |
+kung | n | en ar | king | король |
+döma | v | 2a | judge, convict | судить, осуждать |
+död | adj | =dött,döda | dead | мёртвый |
+mått | n | ett 0 | measurement, size | размер, мера |
+trä | n | ett =träet,trän,träna | wood (material) | дерево (материал) |
+mussla | n | en or | mussel, clam | моллюск, мидия |
+mask | n | en ar | worm | червь |
+komplett | adj |  | complete | полный, целый |
+tal | n | ett 0 | number; speech; 1600-talet: the 17th century | число; речь; 1600-talet: семнадцатый век |
+misslyckande | n | ett n | failure | неудача |
+succé | n | en er | success, hit | успех |
+besök | n | ett 0 | visit | визит, посещение |
+vätska | n | en or | liquid, fluids | жидкость |
+förpackning | n | en ar | package, packaging | упаковка |
+andas | v | dep | breathe | дышать |
+likadan | adj |  | the same kind, identical | такой же |
+möta | v | =möter,mötte,mött | meet | встречать |
+klok | adj |  | wise, sensible | умный, разумный |
+mejla | v | 1 | email | писать по электронной почте |
+turas | v | dep | turas om: take turns | turas om: делать по очереди |
+droppa | v | 1 | drip | капать |
+kvadratmeter | n | en =kvadratmetern,kvadratmeter,kvadratmeterna | square metre | квадратный метр |
+balkong | n | en er | balcony | балкон |
+vetta | v | =vetter,vette,- | vetta mot: face, look out on | vetta mot: выходить на (об окнах) |
+skriftlig | adj |  | written, in writing | письменный |
+deposition | n | en er | deposit | залог |
+stackars | adj | i | poor (pitiful) | бедный, несчастный |
+omtänksam | adj | =omtänksamt,omtänksamma | caring, thoughtful | заботливый |
+trösta | v | 1 | comfort | утешать |
+datum | n | ett 0 | date | дата, число |
+komplettera | v | 1 | complete, add to | дополнять |
+upprepa | v | 1 | repeat | повторять |
+filter | n | ett =filtret,filter,filtren | filter | фильтр |
+signal | n | en er | signal | сигнал |
+torg | n | ett 0 | square, marketplace | площадь |
+alldeles | adv |  | far, completely (alldeles för: far too) | совсем (alldeles för: слишком) |
+hosta | v | 1 | cough | кашлять |
+städare | n | en 0 | cleaner | уборщик, уборщица |
+förhör | n | ett 0 | questioning, inquiry | допрос, следствие |
+förråd | n | ett 0 | storage room | кладовка |
+fria | v | 1 | propose (marriage) | делать предложение |
+godkänna | v | =godkänner,godkände,godkänt | approve | одобрить |
+rengöra | v | =rengör,rengjorde,rengjort | clean | чистить |
+brevlåda | n | en or | letter box | почтовый ящик |
+felanmälan | n | en x | fault report | заявка о поломке |

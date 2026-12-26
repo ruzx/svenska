@@ -1,0 +1,110 @@
+# Words of the audiobook page (tools/src/book_*.txt)
+ranglig | adj |  | lanky, gangly | долговязый |
+ljushårig | adj |  | fair-haired | светловолосый |
+bus | n | ett 0 | mischief | шалости |
+kant | n | en er | edge | край |
+bössa | n | en or | gun, shotgun | ружьё |
+tröskel | n | en =tröskeln,trösklar,trösklarna | threshold | порог |
+predikan | n | en =predikan,predikningar,predikningarna | sermon | проповедь |
+sist | adv |  | last | в последнюю очередь |
+länstol | n | en ar | armchair | кресло |
+tvärs | adv |  | straight across, right (through) | поперёк, насквозь |
+sträng | adj |  | strict, stern | строгий |
+ordentlig | adj |  | proper, tidy | как следует |
+fälla | n | en or | trap | ловушка |
+bedrövad | adj | =bedrövat,bedrövade | distressed, very sad | огорчённый |
+gris | n | en ar | pig | свинья |
+höna | n | en =hönan,höns,hönsen | hen | курица |
+flitig | adj |  | hard-working | трудолюбивый |
+ko | n | en r | cow | корова |
+gås | n | en =gåsen,gäss,gässen | goose | гусь |
+trög | adj |  | slow, sluggish | вялый |
+oduglig | adj |  | useless, good for nothing | негодный |
+vakta | v | 1 | watch over, guard | стеречь |
+vild | adj |  | wild | дикий |
+elak | adj |  | mean, nasty | злой |
+illvillig | adj |  | spiteful | злобный |
+lydig | adj |  | obedient | послушный |
+sömnig | adj |  | sleepy | сонный |
+allra | adv |  | very, most of all | самый |
+knopp | n | en ar | bud | почка (растения) |
+dike | n | ett n | ditch | канава |
+glänt | n | en x | ajar (på glänt) | приоткрытый (på glänt) |
+ända | adv |  | all the way | до самого |
+ladugård | n | en ar | barn, cowshed | коровник |
+råma | v | 1 | moo | мычать |
+fönsterbräda | n | en or | windowsill | подоконник |
+lock | n | ett 0 | lid | крышка |
+kista | n | en or | chest, large box | сундук |
+ek | n | en ar | oak | дуб |
+förvara | v | 1 | keep, store | хранить |
+ärva | v | 2a | inherit | наследовать |
+gammaldags | adj | i | old-fashioned | старомодный |
+smycke | n | ett n | piece of jewellery | украшение |
+silver | n | ett x | silver | серебро |
+smyga | v | =smyger,smög,smugit | sneak | красться |
+stilla | adj | i | still, quiet | тихий, неподвижный |
+verklig | adj |  | real | настоящий |
+rynkig | adj |  | wrinkled | морщинистый |
+klädd | adj | =klätt,klädda | dressed | одетый |
+byxor | n | en =,byxor,byxorna | trousers | брюки |
+hatt | n | en ar | hat | шляпа |
+prydlig | adj |  | neat | опрятный |
+spets | n | en ar | lace; tip | кружево; кончик |
+ur | prep |  | out of | из |
+spratt | n | ett 0 | prank, trick | проделка |
+knuffa | v | 1 | push, shove | толкать |
+spis | n | en ar | stove | плита |
+fat | n | ett 0 | dish, plate | блюдо |
+håv | n | en ar | net (with a handle) | сачок |
+förrän | sub |  | before, until | прежде чем |
+svänga | v | 2a | swing; turn | размахивать; поворачивать |
+neråt | adv |  | downwards | вниз |
+fångst | n | en er | catch (what you caught) | добыча |
+värd | adj | =värt,värda | worth | достойный, стоящий |
+mynt | n | ett 0 | coin | монета |
+främmande | adj | i | strange, foreign | чужой |
+krypa | v | =kryper,kröp,krupit | crawl | ползти |
+trolla | v | 1 | do magic | колдовать |
+skaka | v | 1 | shake | трясти |
+ramla | v | 1 | fall (over) | падать |
+örfil | n | en ar | slap in the face | пощёчина |
+ena | det |  | one (of two) | один (из двух) |
+liggande | adj | i | lying | лежащий |
+kind | n | en er | cheek | щека |
+alltsammans | pron |  | all of it | всё вместе |
+underlig | adj |  | strange, odd | странный |
+förtrolla | v | 1 | put a spell on, enchant | заколдовать |
+skinn | n | ett 0 | leather, skin | кожа |
+lille | adj | i | little (one) | маленький |
+nypa | v | =nyper,nöp,nypt | pinch | щипать |
+snurra | v | 1 | spin | кружиться |
+karl | n | en ar | man, fellow | мужчина |
+skägg | n | ett 0 | beard | борода |
+skräck | n | en x | terror | ужас |
+armstöd | n | ett 0 | armrest | подлокотник |
+förvåning | n | en x | surprise | удивление |
+duk | n | en ar | cloth, headscarf; tablecloth | платок; скатерть |
+hemland | n | ett 0 | homeland | родина |
+öken | n | en =öknen,öknar,öknarna | desert | пустыня |
+herde | n | en ar | shepherd | пастух |
+värdshus | n | ett 0 | inn | постоялый двор |
+kamel | n | en er | camel | верблюд |
+sucka | v | 1 | sigh | вздыхать |
+klia | v | 1 | scratch, itch | чесать |
+tehus | n | ett 0 | teahouse | чайхана |
+gryning | n | en ar | dawn | рассвет |
+siden | n | ett x | silk | шёлк |
+farväl | intj |  | farewell | прощай |
+pärla | n | en or | pearl | жемчужина |
+tår | n | en ar | tear | слеза |
+belöning | n | en ar | reward | награда |
+ädelsten | n | en ar | precious stone | драгоценный камень |
+snarka | v | 1 | snore | храпеть |
+svärd | n | ett 0 | sword | меч |
+osynlig | adj |  | invisible | невидимый |
+dammig | adj |  | dusty | пыльный |
+åsna | n | en or | donkey | осёл |
+ilska | n | en x | anger | злость |
+kaos | n | ett x | chaos | хаос |
+sorglig | adj |  | sad | грустный |

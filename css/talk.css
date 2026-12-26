@@ -1,0 +1,21 @@
+/* Situations and puzzle stories */
+.tk-card { padding-left: 58px; min-height: 92px; } .tk-ico { position: absolute; left: 12px; top: 14px; font-size: 1.8rem; line-height: 1; }
+.tk-dots { display: flex; gap: 4px; margin-top: 6px; } .tk-dots i { width: 18px; height: 5px; border-radius: 3px; background: var(--line); } .tk-dots i.on { background: var(--ok); }
+.tk-head { display: flex; gap: 14px; align-items: center; margin: 6px 0; } .tk-head h2, .tk-head p { margin: 0; } .tk-big { font-size: 2.4rem; line-height: 1; }
+.tk-modes { justify-content: center; margin-top: 14px; } .tk-modes .chip { min-height: 44px; } .tk-modes .on { border-color: var(--blue); background: var(--blue2); font-weight: 600; }
+.chip small { font-size: .85rem; }
+.tk-bar { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; margin: 8px 0 14px; } .tk-bar div { height: 100%; width: 0; background: var(--blue); transition: width .4s; }
+.tk-b { max-width: 88%; margin: 0 auto 12px 0; } .tk-b.me { margin: 0 0 12px auto; } .tk-b.me .tk-who { display: block; text-align: right; }
+.tk-who { color: var(--muted); padding: 0 6px; }
+.tk-in { display: flex; gap: 8px; align-items: center; } .tk-b .tk-in { background: var(--card); border: 1px solid var(--line); border-radius: 4px 16px 16px 16px; padding: 8px 10px; transition: box-shadow .25s, border-color .25s; }
+.tk-b.me .tk-in { background: var(--blue2); border-radius: 16px 4px 16px 16px; }
+.tk-in .icon, .tk-line .icon { min-width: 36px; min-height: 40px; } .tk-text { flex: 1; min-width: 0; } .tk-text .sv { font-size: 1.12rem; line-height: 1.5; margin: 0; } .tk-text .tr { margin: 2px 0 0; font-size: .95rem; }
+.tk-b.talking .tk-in, .tk-line.talking { border-color: var(--yellow); box-shadow: 0 0 0 3px color-mix(in srgb, var(--yellow) 35%, transparent); }
+.tk-card2 .opts { grid-template-columns: 1fr; } .tk-card2 .big2 { margin: .3em 0; }
+.tk-guess { border: 2px solid var(--yellow); } .opt.tk-mine { border-color: var(--yellow); background: var(--yellow2); }
+.tk-part { color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; margin: 18px 0 6px; }
+.tk-line { display: flex; gap: 10px; align-items: flex-start; padding: 6px 8px; border: 1px solid transparent; border-radius: 12px; transition: box-shadow .25s, border-color .25s; } .tk-line.voice { margin-left: 22px; }
+.tk-body { flex: 1; min-width: 0; padding-top: 6px; } .tk-line .tk-who { padding: 0; display: block; } .tk-line .link { min-height: 32px; }
+.tk-end { text-align: center; } .tk-gl { list-style: none; padding: 0; margin: 0 0 12px; text-align: left; } .tk-gl li { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--line); } .tk-gl li.ok b { color: var(--ok); }
+@media (max-width: 640px) { .page-talk .links { display: none; } .tk-now:has(.dock) { padding-bottom: 84px; } }
+@media (prefers-reduced-motion: reduce) { .tk-b .tk-in, .tk-line, .tk-bar div { transition: none; } }

@@ -1,0 +1,775 @@
+# The next common words (Kelly list), added by tools/pack_words.py: lemma | pos | inflection | English | Russian | topics
+organisation | n | en er | organisation | организация |
+rättighet | n | en er | right (to something) | право |
+etikett | n | en er | label | этикетка |
+diskussion | n | en er | discussion | дискуссия |
+form | n | en er | shape, form | форма |
+produkt | n | en er | product | продукт |
+demokrat | n | en er | democrat | демократ |
+kommission | n | en er | commission | комиссия |
+verksamhet | n | en er | activity, operations | деятельность |
+verklighet | n | en er | reality | реальность, действительность |
+frihet | n | en er | freedom | свобода |
+minoritet | n | en er | minority | меньшинство |
+enhet | n | en er | unit | единица, подразделение |
+religion | n | en er | religion | религия |
+källa | n | en or | source; spring | источник |
+miljard | n | en er | billion | миллиард |
+ungdom | n | en ar | young person; youth | подросток; молодость |
+individ | n | en er | individual | личность, индивид |
+metod | n | en er | method | метод |
+motion | n | en x | exercise | физическая нагрузка |
+resurs | n | en er | resource | ресурс |
+president | n | en er | president | президент |
+konflikt | n | en er | conflict | конфликт |
+växt | n | en er | plant | растение |
+muslim | n | en er | Muslim | мусульманин |
+säkerhet | n | en er | safety, security | безопасность |
+majoritet | n | en er | majority | большинство |
+analys | n | en er | analysis | анализ |
+teori | n | en er | theory | теория |
+modell | n | en er | model | модель |
+soldat | n | en er | soldier | солдат |
+energi | n | en er | energy | энергия |
+församling | n | en ar | congregation; assembly | приход; собрание |
+revolution | n | en er | revolution | революция |
+union | n | en er | union | союз |
+produktion | n | en er | production | производство, продукция |
+position | n | en er | position | позиция, положение |
+värdering | n | en ar | value (opinion); valuation | ценность; оценка |
+faktor | n | en er | factor | фактор |
+framgång | n | en ar | success | успех |
+student | n | en er | student (university) | студент |
+nation | n | en er | nation | нация |
+kategori | n | en er | category | категория |
+sektor | n | en er | sector | сектор |
+vinst | n | en er | profit; win | прибыль; выигрыш |
+karaktär | n | en er | character | характер |
+version | n | en er | version | версия |
+institution | n | en er | institution, department | учреждение, кафедра |
+industri | n | en er | industry | промышленность |
+kommunikation | n | en er | communication | коммуникация, связь |
+publik | n | en er | audience | публика |
+konkurrens | n | en x | competition (business) | конкуренция |
+egenskap | n | en er | quality, characteristic | свойство, качество |
+präst | n | en er | priest | священник |
+aktör | n | en er | player (in a field) | участник (рынка, процесса) |
+scen | n | en er | stage; scene | сцена |
+inflation | n | en x | inflation | инфляция |
+förlust | n | en er | loss | потеря, убыток |
+professor | n | en er | professor | профессор |
+struktur | n | en er | structure | структура |
+aspekt | n | en er | aspect | аспект |
+dialog | n | en er | dialogue | диалог |
+statistik | n | en x | statistics | статистика |
+konsument | n | en er | consumer | потребитель |
+artist | n | en er | singer, performer | артист, исполнитель |
+svårighet | n | en er | difficulty | трудность |
+representant | n | en er | representative | представитель |
+identitet | n | en er | identity | личность, идентичность |
+kampanj | n | en er | campaign | кампания |
+skyldighet | n | en er | duty, obligation | обязанность |
+konferens | n | en er | conference | конференция |
+bransch | n | en er | line of business | отрасль |
+insikt | n | en er | insight | понимание, осознание |
+likhet | n | en er | similarity | сходство |
+prestation | n | en er | achievement, performance | достижение, результат |
+pension | n | en er | pension | пенсия |
+diskriminering | n | en x | discrimination | дискриминация |
+rättvisa | n | en x | justice | справедливость |
+egendom | n | en x | property | имущество, собственность |
+karriär | n | en er | career | карьера |
+trend | n | en er | trend | тенденция |
+demonstration | n | en er | demonstration | демонстрация |
+kandidat | n | en er | candidate | кандидат |
+attityd | n | en er | attitude | отношение, установка |
+variant | n | en er | variant | вариант |
+gäst | n | en er | guest | гость |
+alkohol | n | en x | alcohol | алкоголь |
+ambition | n | en er | ambition | амбиция, стремление |
+aktie | n | en er | share, stock | акция |
+norm | n | en er | norm | норма |
+republik | n | en er | republic | республика |
+diktatur | n | en er | dictatorship | диктатура |
+katastrof | n | en er | disaster | катастрофа |
+fastighet | n | en er | property, building | недвижимость, здание |
+moral | n | en x | morals, morality | мораль |
+myt | n | en er | myth | миф |
+dikt | n | en er | poem | стихотворение |
+flygplats | n | en er | airport | аэропорт |
+närhet | n | en x | closeness, vicinity | близость |
+filosofi | n | en er | philosophy | философия |
+symbol | n | en er | symbol | символ |
+existens | n | en x | existence | существование |
+bonde | n | en =bonden,bönder,bönderna | farmer | фермер, крестьянин |
+infrastruktur | n | en x | infrastructure | инфраструктура |
+tidskrift | n | en er | magazine, journal | журнал |
+konsumtion | n | en x | consumption | потребление |
+recension | n | en er | review (of a film, book) | рецензия |
+design | n | en x | design | дизайн |
+utgift | n | en er | expense | расход |
+service | n | en x | service | обслуживание |
+varelse | n | en er | creature, being | существо |
+planet | n | en er | planet | планета |
+insats | n | en er | effort; contribution | усилие; вклад |
+händelse | n | en er | event, incident | событие, происшествие |
+reaktion | n | en er | reaction | реакция |
+generation | n | en er | generation | поколение |
+ändring | n | en ar | change | изменение |
+röst | n | en er | voice; vote | голос |
+mun | n | en =munnen,munnar,munnarna | mouth | рот |
+gräns | n | en er | border; limit | граница; предел |
+kraft | n | en er | power, force | сила |
+takt | n | en er | pace; beat | темп; такт |
+tillgång | n | en ar | access; asset | доступ; актив |
+spelare | n | en 0 | player | игрок |
+ledare | n | en 0 | leader | руководитель, лидер |
+läsare | n | en 0 | reader | читатель |
+gud | n | en ar | god | бог |
+bakgrund | n | en er | background | фон; происхождение |
+kamp | n | en er | struggle, fight | борьба |
+bestämmelse | n | en er | regulation, rule | положение, правило |
+rörelse | n | en er | movement | движение |
+kontroll | n | en er | check; control | проверка; контроль |
+ålder | n | en =åldern,åldrar,åldrarna | age | возраст |
+linje | n | en er | line | линия |
+ordning | n | en ar | order | порядок |
+bedömning | n | en ar | assessment | оценка |
+domstol | n | en ar | court | суд |
+hemsida | n | en or | website | сайт |
+tillväxt | n | en x | growth | рост |
+sort | n | en er | kind, sort | вид, сорт |
+samling | n | en ar | collection; gathering | собрание, коллекция |
+vändning | n | en ar | turn | поворот |
+sikt | n | en x | visibility; på lång sikt: in the long run | видимость; på lång sikt: в долгосрочной перспективе |
+strid | n | en er | battle, fight | бой, борьба |
+berättelse | n | en er | story | рассказ |
+färg | n | en er | colour; paint | цвет; краска |
+aning | n | en ar | idea, feeling (ingen aning: no idea) | представление (ingen aning: понятия не имею) |
+invandrare | n | en 0 | immigrant | иммигрант |
+häst | n | en ar | horse | лошадь |
+fred | n | en x | peace | мир (не война) |
+användning | n | en ar | use | использование |
+budskap | n | ett 0 | message | послание, смысл |
+fängelse | n | ett r | prison | тюрьма |
+himmel | n | en =himlen,himlar,himlarna | sky; heaven | небо |
+upplevelse | n | en er | experience | впечатление, переживание |
+riktning | n | en ar | direction | направление |
+handel | n | en =handeln | trade | торговля |
+omständighet | n | en er | circumstance | обстоятельство |
+rubrik | n | en er | headline, heading | заголовок |
+boll | n | en ar | ball | мяч |
+luft | n | en x | air | воздух |
+förhandling | n | en ar | negotiation; court hearing | переговоры; слушание |
+byggnad | n | en er | building | здание |
+hälft | n | en er | half | половина |
+tävling | n | en ar | competition, contest | соревнование, конкурс |
+väljare | n | en 0 | voter | избиратель |
+användare | n | en 0 | user | пользователь |
+fiende | n | en r | enemy | враг |
+inställning | n | en ar | attitude; setting | отношение; настройка |
+investering | n | en ar | investment | инвестиция |
+försäljning | n | en x | sales | продажа |
+klubb | n | en ar | club | клуб |
+ägare | n | en 0 | owner | владелец |
+utgångspunkt | n | en er | starting point | исходная точка |
+herre | n | en ar | gentleman; lord | господин |
+topp | n | en ar | top | верх, вершина |
+seger | n | en =segern,segrar,segrarna | victory | победа |
+själ | n | en ar | soul | душа |
+hjärna | n | en or | brain | мозг |
+förordning | n | en ar | ordinance, regulation | постановление |
+beskrivning | n | en ar | description | описание |
+make | n | en ar | husband, spouse | супруг |
+stil | n | en ar | style | стиль |
+tolkning | n | en ar | interpretation | толкование |
+motståndare | n | en 0 | opponent | противник |
+bilaga | n | en or | attachment, appendix | приложение |
+helhet | n | en er | whole, entirety | целое |
+satsning | n | en ar | investment, effort | вложение, усилие |
+förståelse | n | en x | understanding | понимание |
+rädsla | n | en or | fear | страх |
+bana | n | en or | track, course; career | дорожка, трасса; карьера |
+reklam | n | en x | advertising | реклама |
+tant | n | en er | (older) lady, auntie | тётя, тётенька |
+avsikt | n | en er | intention | намерение |
+översättning | n | en ar | translation | перевод |
+högskola | n | en or | university college | высшая школа, вуз |
+överenskommelse | n | en r | agreement | соглашение |
+press | n | en x | the press; pressure | пресса; давление |
+yta | n | en or | surface; area | поверхность; площадь |
+blick | n | en ar | look, glance | взгляд |
+kanal | n | en er | channel; canal | канал |
+varg | n | en ar | wolf | волк |
+deltagare | n | en 0 | participant | участник |
+omfattning | n | en x | extent, scope | объём, масштаб |
+riktlinje | n | en r | guideline | руководящий принцип |
+förhoppning | n | en ar | hope, expectation | надежда, ожидание |
+olja | n | en or | oil | масло; нефть |
+trygghet | n | en x | security, sense of safety | чувство безопасности |
+konstnär | n | en er | artist | художник |
+flykting | n | en ar | refugee | беженец |
+bibel | n | en =bibeln,biblar,biblarna | Bible | Библия |
+kamera | n | en or | camera | камера, фотоаппарат |
+övning | n | en ar | exercise, practice | упражнение |
+fortsättning | n | en ar | continuation | продолжение |
+färd | n | en er | journey | поездка, путь |
+efterfrågan | n | en = | demand | спрос |
+höjd | n | en er | height | высота |
+vandring | n | en ar | hike | поход |
+lögn | n | en er | lie | ложь |
+omgivning | n | en ar | surroundings | окружение, окрестности |
+jämförelse | n | en r | comparison | сравнение |
+ära | n | en or | honour | честь |
+gåva | n | en or | gift | подарок, дар |
+protest | n | en er | protest | протест |
+anda | n | en x | spirit, atmosphere | дух, атмосфера |
+mur | n | en ar | wall (outside) | стена (каменная) |
+flod | n | en er | river (big) | река (большая) |
+begränsning | n | en ar | limitation | ограничение |
+utställning | n | en ar | exhibition | выставка |
+huvudstad | n | en =huvudstaden,huvudstäder,huvudstäderna | capital city | столица |
+besökare | n | en 0 | visitor | посетитель |
+förvaltning | n | en ar | administration | управление, администрация |
+karta | n | en or | map | карта |
+kassa | n | en or | checkout; cash | касса |
+avdelning | n | en ar | department; ward | отдел; отделение |
+åklagare | n | en 0 | prosecutor | прокурор |
+fattigdom | n | en x | poverty | бедность |
+beräkning | n | en ar | calculation | расчёт |
+finger | n | ett =fingret,fingrar,fingrarna | finger | палец |
+domare | n | en 0 | judge; referee | судья |
+brottslighet | n | en x | crime (in general) | преступность |
+rättegång | n | en ar | trial | судебный процесс |
+stämning | n | en ar | atmosphere, mood | атмосфера, настроение |
+utrustning | n | en ar | equipment | оборудование, снаряжение |
+anläggning | n | en ar | facility, plant | сооружение, установка |
+förbättring | n | en ar | improvement | улучшение |
+tråd | n | en ar | thread | нить; тема (в форуме) |
+sorg | n | en er | grief, sorrow | горе, печаль |
+övervakning | n | en x | surveillance | наблюдение |
+utvärdering | n | en ar | evaluation | оценка |
+uppdatering | n | en ar | update | обновление |
+biskop | n | en ar | bishop | епископ |
+röstning | n | en ar | voting | голосование |
+nämnd | n | en er | (municipal) board, committee | комиссия, комитет |
+vinnare | n | en 0 | winner | победитель |
+kost | n | en x | diet, food | питание |
+förbindelse | n | en r | connection | связь, сообщение |
+påverkan | n | en = | influence, impact | влияние |
+kust | n | en er | coast | берег, побережье |
+skiva | n | en or | slice; record | ломтик; пластинка |
+saga | n | en or | fairy tale | сказка |
+ande | n | en ar | spirit, ghost | дух |
+matta | n | en or | rug, carpet | ковёр |
+gardin | n | en er | curtain | занавеска |
+skjorta | n | en or | shirt | рубашка |
+klänning | n | en ar | dress | платье |
+strumpa | n | en or | sock, stocking | носок, чулок |
+hud | n | en ar | skin | кожа |
+måne | n | en ar | moon | луна |
+kommentar | n | en er | comment | комментарий |
+liv | n | ett 0 | life | жизнь |
+slag | n | ett 0 | kind; blow; battle | вид; удар; битва |
+inlägg | n | ett 0 | post (online); contribution | пост; выступление |
+stöd | n | ett 0 | support | поддержка |
+faktum | n | ett =faktumet,fakta,faktan | fact | факт |
+skäl | n | ett 0 | reason | причина, основание |
+håll | n | ett 0 | direction; distance | направление; расстояние |
+jord | n | en ar | earth, soil | земля |
+samarbete | n | ett n | cooperation | сотрудничество |
+innehåll | n | ett 0 | contents | содержание |
+brott | n | ett 0 | crime | преступление |
+värde | n | ett n | value | ценность, стоимость |
+förutsättning | n | en ar | precondition | условие, предпосылка |
+förhållande | n | ett n | relationship; condition | отношение; обстоятельство |
+drag | n | ett 0 | feature; move (in a game) | черта; ход |
+steg | n | ett 0 | step | шаг |
+skott | n | ett 0 | shot | выстрел |
+försök | n | ett 0 | attempt | попытка |
+våld | n | ett x | violence | насилие |
+villkor | n | ett 0 | condition, term | условие |
+begrepp | n | ett 0 | concept, term | понятие |
+uppdrag | n | ett 0 | assignment, task | задание, поручение |
+hot | n | ett 0 | threat | угроза |
+verk | n | ett 0 | work (of art); agency | произведение; ведомство |
+hjärta | n | ett =hjärtat,hjärtan,hjärtana | heart | сердце |
+stånd | n | ett 0 | stall; vara i stånd: be able | прилавок; vara i stånd: быть в состоянии |
+band | n | ett 0 | band, ribbon; group | лента; группа (муз.) |
+perspektiv | n | ett 0 | perspective | перспектива, точка зрения |
+uttryck | n | ett 0 | expression | выражение |
+tryck | n | ett 0 | pressure; print | давление; печать |
+vapen | n | ett =vapnet,vapen,vapnen | weapon | оружие |
+grepp | n | ett 0 | grip | хватка, приём |
+tecken | n | ett =tecknet,tecken,tecknen | sign | знак |
+kapitel | n | ett =kapitlet,kapitel,kapitlen | chapter | глава |
+skydd | n | ett 0 | protection | защита |
+foto | n | ett n | photo | фото |
+försvar | n | ett 0 | defence | оборона, защита |
+ting | n | ett 0 | thing | вещь, предмет |
+minne | n | ett n | memory | память, воспоминание |
+undantag | n | ett 0 | exception | исключение |
+sinne | n | ett n | sense, mind | чувство, ум |
+bevis | n | ett 0 | proof, evidence | доказательство |
+offer | n | ett =offret,offer,offren | victim; sacrifice | жертва |
+inflytande | n | ett x | influence | влияние |
+landskap | n | ett 0 | landscape; province | пейзаж; провинция |
+djup | n | ett 0 | depth | глубина |
+parlament | n | ett 0 | parliament | парламент |
+påstående | n | ett n | claim, statement | утверждение |
+avsnitt | n | ett 0 | episode; section | серия; раздел |
+uttalande | n | ett n | statement | заявление |
+motstånd | n | ett x | resistance | сопротивление |
+lopp | n | ett 0 | race | забег, гонка |
+hopp | n | ett 0 | hope; jump | надежда; прыжок |
+citat | n | ett 0 | quotation | цитата |
+utrymme | n | ett n | space, room | пространство, место |
+kapital | n | ett x | capital (money) | капитал |
+öde | n | ett n | fate | судьба |
+mord | n | ett 0 | murder | убийство |
+dokument | n | ett 0 | document | документ |
+förbund | n | ett 0 | association, union | союз, федерация |
+beteende | n | ett n | behaviour | поведение |
+äktenskap | n | ett 0 | marriage | брак |
+inslag | n | ett 0 | element, feature | элемент, сюжет |
+resonemang | n | ett 0 | reasoning | рассуждение |
+näringsliv | n | ett x | business community | деловые круги, экономика |
+kön | n | ett 0 | sex, gender | пол |
+lån | n | ett 0 | loan | кредит, заём |
+hinder | n | ett =hindret,hinder,hindren | obstacle | препятствие |
+fartyg | n | ett 0 | ship, vessel | судно |
+intryck | n | ett 0 | impression | впечатление |
+engagemang | n | ett 0 | commitment, involvement | вовлечённость |
+föremål | n | ett 0 | object | предмет |
+blod | n | ett x | blood | кровь |
+organ | n | ett 0 | organ; body | орган |
+misstag | n | ett 0 | mistake | ошибка |
+straff | n | ett 0 | punishment | наказание |
+jakt | n | en er | hunt, hunting | охота |
+belopp | n | ett 0 | amount, sum | сумма |
+ursprung | n | ett 0 | origin | происхождение |
+forum | n | ett =forumet,forum,forumen | forum | форум |
+fenomen | n | ett 0 | phenomenon | явление |
+decennium | n | ett =decenniet,decennier,decennierna | decade | десятилетие |
+tyg | n | ett 0 | cloth, fabric | ткань |
+ögonblick | n | ett 0 | moment | мгновение |
+utsläpp | n | ett 0 | emission | выброс |
+helvete | n | ett x | hell | ад |
+jordbruk | n | ett 0 | farming, agriculture | сельское хозяйство |
+sällskap | n | ett 0 | company; society | компания, общество |
+vin | n | ett er | wine | вино |
+instrument | n | ett 0 | instrument | инструмент |
+bistånd | n | ett x | aid | помощь (странам) |
+rykte | n | ett n | rumour; reputation | слух; репутация |
+hat | n | ett x | hatred | ненависть |
+mönster | n | ett =mönstret,mönster,mönstren | pattern | узор, образец |
+varumärke | n | ett n | brand | торговая марка |
+löfte | n | ett n | promise | обещание |
+framsteg | n | ett 0 | progress | прогресс, успех |
+hål | n | ett 0 | hole | дыра |
+ändamål | n | ett 0 | purpose | цель, назначение |
+underlag | n | ett 0 | basis, documentation | основа, материалы |
+uppror | n | ett 0 | uprising | восстание |
+fält | n | ett 0 | field | поле |
+stopp | n | ett 0 | stop, blockage | остановка |
+arv | n | ett 0 | inheritance | наследство |
+seminarium | n | ett =seminariet,seminarier,seminarierna | seminar | семинар |
+läger | n | ett =lägret,läger,lägren | camp | лагерь |
+order | n | en =ordern,order,orderna | order | приказ, заказ |
+förlag | n | ett 0 | publishing house | издательство |
+angrepp | n | ett 0 | attack | нападение |
+agerande | n | ett n | actions, conduct | действия, поведение |
+moln | n | ett 0 | cloud | облако |
+lakan | n | ett 0 | sheet | простыня |
+täcke | n | ett n | duvet | одеяло |
+knä | n | ett n | knee | колено |
+plåster | n | ett =plåstret,plåster,plåstren | plaster | пластырь |
+europeisk | adj |  | European | европейский |
+gemensam | adj | =gemensamt,gemensamma | common, joint | общий |
+amerikansk | adj |  | American | американский |
+kristen | adj | =kristet,kristna | Christian | христианский |
+mänsklig | adj |  | human | человеческий |
+enskild | adj | =enskilt,enskilda | individual, private | отдельный, частный |
+övrig | adj |  | other, remaining | остальной |
+positiv | adj |  | positive | положительный |
+negativ | adj |  | negative | отрицательный |
+modern | adj |  | modern | современный |
+ond | adj |  | evil | злой |
+demokratisk | adj |  | democratic | демократический |
+statlig | adj |  | state, governmental | государственный |
+hård | adj |  | hard | твёрдый, жёсткий |
+naturlig | adj |  | natural | естественный |
+religiös | adj |  | religious | религиозный |
+historisk | adj |  | historical | исторический |
+teknisk | adj |  | technical | технический |
+fransk | adj |  | French | французский |
+tysk | adj |  | German | немецкий |
+engelsk | adj |  | English | английский |
+brittisk | adj |  | British | британский |
+dansk | adj |  | Danish | датский |
+finsk | adj |  | Finnish | финский |
+kinesisk | adj |  | Chinese | китайский |
+spansk | adj |  | Spanish | испанский |
+italiensk | adj |  | Italian | итальянский |
+arabisk | adj |  | Arabic, Arab | арабский |
+grekisk | adj |  | Greek | греческий |
+nordisk | adj |  | Nordic | северный, скандинавский |
+judisk | adj |  | Jewish | еврейский |
+muslimsk | adj |  | Muslim | мусульманский |
+katolsk | adj |  | Catholic | католический |
+moderat | adj |  | moderate | умеренный |
+total | adj |  | total | полный, общий |
+rik | adj |  | rich | богатый |
+fattig | adj |  | poor | бедный |
+bred | adj | =brett,breda | wide, broad | широкий |
+djup | adj |  | deep | глубокий |
+speciell | adj |  | special | особый |
+omöjlig | adj |  | impossible | невозможный |
+finansiell | adj |  | financial | финансовый |
+svag | adj |  | weak | слабый |
+farlig | adj |  | dangerous | опасный |
+enorm | adj |  | enormous | огромный |
+traditionell | adj |  | traditional | традиционный |
+vetenskaplig | adj |  | scientific | научный |
+framtida | adj | i | future | будущий |
+sexuell | adj |  | sexual | сексуальный |
+exakt | adj |  | exact | точный |
+civil | adj |  | civil | гражданский |
+fysisk | adj |  | physical | физический |
+psykisk | adj |  | mental | психический |
+anonym | adj |  | anonymous | анонимный |
+inre | adj | i | inner | внутренний |
+yttre | adj | i | outer | внешний |
+liberal | adj |  | liberal | либеральный |
+unik | adj |  | unique | уникальный |
+populär | adj |  | popular | популярный |
+klassisk | adj |  | classical, classic | классический |
+relevant | adj |  | relevant | актуальный, уместный |
+snygg | adj |  | good-looking | красивый, симпатичный |
+skyldig | adj |  | guilty; obliged; vara skyldig: owe | виновный; обязанный; vara skyldig: быть должным |
+konkret | adj |  | concrete | конкретный |
+kulturell | adj |  | cultural | культурный |
+grov | adj |  | rough, coarse; serious (crime) | грубый; тяжкий |
+främsta | adj | i | foremost | главный |
+korrekt | adj |  | correct | правильный |
+felaktig | adj |  | incorrect | ошибочный |
+ständig | adj |  | constant | постоянный |
+andlig | adj |  | spiritual | духовный |
+bekant | adj |  | familiar, known | знакомый |
+falsk | adj |  | false, fake | фальшивый, ложный |
+seriös | adj |  | serious, reputable | серьёзный |
+lycklig | adj |  | happy | счастливый |
+långsiktig | adj |  | long-term | долгосрочный |
+evig | adj |  | eternal | вечный |
+arbetslös | adj |  | unemployed | безработный |
+specifik | adj |  | specific | конкретный, особый |
+framgångsrik | adj |  | successful | успешный |
+logisk | adj |  | logical | логичный |
+norsk | adj |  | Norwegian | норвежский |
+äcklig | adj |  | disgusting | отвратительный |
+individuell | adj |  | individual | индивидуальный |
+moralisk | adj |  | moral | моральный |
+tuff | adj |  | tough | жёсткий, трудный |
+våt | adj | =vått,våta | wet | мокрый |
+dum | adj | =dumt,dumma | stupid | глупый |
+väsentlig | adj |  | essential | существенный |
+manlig | adj |  | male | мужской |
+konservativ | adj |  | conservative | консервативный |
+juridisk | adj |  | legal | юридический |
+olaglig | adj |  | illegal | незаконный |
+kommunistisk | adj |  | communist | коммунистический |
+ursprunglig | adj |  | original | первоначальный |
+rättslig | adj |  | legal, judicial | правовой |
+fullständig | adj |  | complete | полный |
+stabil | adj |  | stable | стабильный |
+medicinsk | adj |  | medical | медицинский |
+biologisk | adj |  | biological | биологический |
+etisk | adj |  | ethical | этический |
+intern | adj |  | internal | внутренний |
+trolig | adj |  | likely | вероятный |
+angelägen | adj | =angeläget,angelägna | urgent; keen | срочный; заинтересованный |
+vettig | adj |  | sensible | разумный |
+rejäl | adj |  | proper, substantial | основательный |
+generell | adj |  | general | общий |
+strategisk | adj |  | strategic | стратегический |
+radikal | adj |  | radical | радикальный |
+rak | adj |  | straight | прямой |
+kommersiell | adj |  | commercial | коммерческий |
+trygg | adj |  | safe, secure | безопасный, спокойный |
+daglig | adj |  | daily | ежедневный |
+onödig | adj |  | unnecessary | ненужный |
+känslig | adj |  | sensitive | чувствительный |
+oskyldig | adj |  | innocent | невинный |
+våldsam | adj | =våldsamt,våldsamma | violent | насильственный, бурный |
+värdefull | adj |  | valuable | ценный |
+frivillig | adj |  | voluntary | добровольный |
+västra | adj | i | western | западный |
+modig | adj |  | brave | смелый |
+envis | adj |  | stubborn | упрямый |
+törstig | adj |  | thirsty | испытывающий жажду |
+föra | v | 2a | lead, carry, bring | вести, нести |
+tvinga | v | 1 | force | заставлять |
+driva | v | =driver,drev,drivit | run (a business); drive | управлять (бизнесом); гнать |
+utgöra | v | =utgör,utgjorde,utgjort | constitute, make up | составлять |
+anta | v | =antar,antog,antagit | assume; adopt | предполагать; принимать |
+inse | v | =inser,insåg,insett | realise | осознавать |
+bryta | v | =bryter,bröt,brutit | break | ломать, нарушать |
+kommentera | v | 1 | comment | комментировать |
+innehålla | v | =innehåller,innehöll,innehållit | contain | содержать |
+släppa | v | 2b | let go, release | отпускать, выпускать |
+bestå | v | =består,bestod,bestått | consist; last | состоять; сохраняться |
+konstatera | v | 1 | note, establish | констатировать |
+besluta | v | 1 | decide | решать |
+avse | v | =avser,avsåg,avsett | refer to; intend | иметь в виду; намереваться |
+ange | v | =anger,angav,angett | state, give | указывать |
+uppleva | v | 2a | experience | испытывать, переживать |
+samla | v | 1 | collect, gather | собирать |
+utföra | v | 2a | carry out | выполнять |
+acceptera | v | 1 | accept | принимать, соглашаться |
+uppstå | v | =uppstår,uppstod,uppstått | arise | возникать |
+bilda | v | 1 | form | образовывать |
+önska | v | 1 | wish | желать |
+omfatta | v | 1 | include, cover | охватывать |
+befinna | v | =befinner,befann,befunnit | befinna sig: be (somewhere) | befinna sig: находиться |
+döda | v | 1 | kill | убивать |
+betrakta | v | 1 | regard; look at | рассматривать, считать |
+förekomma | v | =förekommer,förekom,förekommit | occur | встречаться, происходить |
+stoppa | v | 1 | stop | останавливать |
+rädda | v | 1 | save, rescue | спасать |
+agera | v | 1 | act | действовать |
+uppnå | v | 3 | achieve | достигать |
+vika | v | =viker,vek,vikit | fold; give way | складывать; уступать |
+besöka | v | 2b | visit | посещать |
+inleda | v | 2a | begin, open | начинать |
+rycka | v | 2b | pull, jerk | дёргать |
+trycka | v | 2b | press; print | нажимать; печатать |
+erkänna | v | =erkänner,erkände,erkänt | admit, recognise | признавать |
+utnyttja | v | 1 | make use of, exploit | использовать |
+ägna | v | 1 | devote | посвящать |
+rida | v | =rider,red,ridit | ride (a horse) | ездить верхом |
+skaffa | v | 1 | get, obtain | доставать, приобретать |
+stärka | v | 2b | strengthen | укреплять |
+kämpa | v | 1 | fight, struggle | бороться |
+utsätta | v | =utsätter,utsatte,utsatt | expose to | подвергать |
+avgöra | v | =avgör,avgjorde,avgjort | decide, settle | решать, определять |
+sända | v | 2a | send, broadcast | посылать, транслировать |
+bedriva | v | =bedriver,bedrev,bedrivit | carry on, conduct | вести, осуществлять |
+hindra | v | 1 | prevent, hinder | мешать, препятствовать |
+tillämpa | v | 1 | apply (a rule) | применять |
+kritisera | v | 1 | criticise | критиковать |
+uppfatta | v | 1 | perceive, understand | воспринимать |
+slippa | v | =slipper,slapp,sluppit | not have to, avoid | избежать, не быть обязанным |
+dyka | v | =dyker,dök,dykt | dive; dyka upp: turn up | нырять; dyka upp: появляться |
+citera | v | 1 | quote | цитировать |
+sköta | v | 2b | take care of, manage | ухаживать, управлять |
+vägra | v | 1 | refuse | отказываться |
+tolka | v | 1 | interpret | толковать, переводить устно |
+behålla | v | =behåller,behöll,behållit | keep | оставлять себе, сохранять |
+notera | v | 1 | note | отмечать |
+medföra | v | 2a | lead to, involve | влечь за собой |
+väcka | v | 2b | wake (someone) | будить |
+klicka | v | 1 | click | нажимать, щёлкать |
+fastställa | v | 2a | establish, determine | устанавливать |
+hota | v | 1 | threaten | угрожать |
+existera | v | 1 | exist | существовать |
+rikta | v | 1 | direct, aim | направлять |
+locka | v | 1 | attract, tempt | привлекать, манить |
+redovisa | v | 1 | account for, report | отчитываться |
+begära | v | 2a | request, demand | требовать, просить |
+begå | v | =begår,begick,begått | commit | совершать |
+förstöra | v | 2a | destroy, ruin | разрушать, портить |
+grunda | v | 1 | found, establish | основывать |
+uppfylla | v | 2a | fulfil | выполнять, исполнять |
+akta | v | 1 | be careful with, watch out | беречь, остерегаться |
+syfta | v | 1 | aim, refer | иметь целью, относиться |
+vidta | v | =vidtar,vidtog,vidtagit | take (measures) | принимать (меры) |
+uppmana | v | 1 | urge | призывать |
+lida | v | =lider,led,lidit | suffer | страдать |
+avslöja | v | 1 | reveal | раскрывать |
+återvända | v | 2a | return | возвращаться |
+placera | v | 1 | place | помещать |
+ana | v | 1 | suspect, sense | догадываться |
+pröva | v | 1 | try, test | пробовать |
+återkomma | v | =återkommer,återkom,återkommit | come back, get back | возвращаться |
+bevisa | v | 1 | prove | доказывать |
+uttala | v | 1 | pronounce; express | произносить; высказывать |
+påminna | v | 2a | remind | напоминать |
+beröra | v | 2a | touch, affect | затрагивать |
+begränsa | v | 1 | limit | ограничивать |
+fly | v | 3 | flee | бежать, спасаться бегством |
+ladda | v | 1 | charge, load | заряжать, загружать |
+passera | v | 1 | pass | проходить мимо |
+främja | v | 1 | promote | содействовать |
+upphöra | v | =upphör,upphörde,upphört | cease | прекращаться |
+förhindra | v | 1 | prevent | предотвращать |
+likna | v | 1 | resemble | быть похожим |
+granska | v | 1 | examine, review | проверять, изучать |
+förbli | v | =förblir,förblev,förblivit | remain | оставаться |
+träda | v | 2a | step; träda i kraft: come into force | ступать; träda i kraft: вступать в силу |
+sjunka | v | =sjunker,sjönk,sjunkit | sink, fall | тонуть, снижаться |
+representera | v | 1 | represent | представлять |
+motsvara | v | 1 | correspond to | соответствовать |
+åstadkomma | v | =åstadkommer,åstadkom,åstadkommit | achieve, bring about | достигать, вызывать |
+framstå | v | =framstår,framstod,framstått | appear, seem | представляться |
+leverera | v | 1 | deliver | поставлять, доставлять |
+njuta | v | =njuter,njöt,njutit | enjoy | наслаждаться |
+posta | v | 1 | post | отправлять по почте |
+bereda | v | 2a | prepare | подготавливать |
+garantera | v | 1 | guarantee | гарантировать |
+utse | v | =utser,utsåg,utsett | appoint | назначать |
+framföra | v | 2a | convey; perform | передавать; исполнять |
+skrika | v | =skriker,skrek,skrikit | scream, shout | кричать |
+definiera | v | 1 | define | определять |
+beställa | v | 2a | order | заказывать |
+bevara | v | 1 | preserve | сохранять |
+väga | v | 2a | weigh | весить, взвешивать |
+misslyckas | v | dep | fail | терпеть неудачу |
+finansiera | v | 1 | finance | финансировать |
+skatta | v | 1 | pay tax; estimate | платить налог; оценивать |
+upprätta | v | 1 | set up, draw up | учреждать, составлять |
+lätta | v | 1 | ease, lighten | облегчать |
+ropa | v | 1 | call out | звать, кричать |
+bekämpa | v | 1 | fight against | бороться с |
+koppla | v | 1 | connect | соединять, подключать |
+forma | v | 1 | shape | формировать |
+neka | v | 1 | deny, refuse | отрицать, отказывать |
+framställa | v | 2a | produce; portray | изготавливать; изображать |
+misstänka | v | 2b | suspect | подозревать |
+sticka | v | =sticker,stack,stuckit | prick, sting; leave | колоть; смываться |
+mäta | v | =mäter,mätte,mätt | measure | измерять |
+medverka | v | 1 | take part | участвовать |
+fånga | v | 1 | catch | ловить |
+prägla | v | 1 | characterise | накладывать отпечаток |
+identifiera | v | 1 | identify | определять, опознавать |
+resultera | v | 1 | result | приводить к |
+jaga | v | 1 | hunt, chase | охотиться, гнаться |
+stöta | v | 2b | bump; stöta på: come across | толкать; stöta på: наткнуться |
+förneka | v | 1 | deny | отрицать |
+upprätthålla | v | =upprätthåller,upprätthöll,upprätthållit | maintain | поддерживать |
+uppmuntra | v | 1 | encourage | поощрять |
+lyda | v | 2a | obey | слушаться, подчиняться |
+kontakta | v | 1 | contact | связываться |
+medge | v | =medger,medgav,medgett | admit; allow | признавать; допускать |
+gränsa | v | 1 | border | граничить |
+ansluta | v | =ansluter,anslöt,anslutit | connect, join | подключать, присоединяться |
+föredra | v | =föredrar,föredrog,föredragit | prefer | предпочитать |
+välkomna | v | 1 | welcome | приветствовать |
+tillverka | v | 1 | manufacture | изготавливать |
+anklaga | v | 1 | accuse | обвинять |
+förtjäna | v | 1 | deserve | заслуживать |
+avstå | v | =avstår,avstod,avstått | refrain, give up | воздерживаться |
+dominera | v | 1 | dominate | преобладать |
+utreda | v | 2a | investigate | расследовать |
+förvandla | v | 1 | transform | превращать |
+påbörja | v | 1 | begin | начинать |
+hata | v | 1 | hate | ненавидеть |
+beakta | v | 1 | take into account | учитывать |
+reglera | v | 1 | regulate | регулировать |
+etablera | v | 1 | establish | устанавливать, создавать |
+rulla | v | 1 | roll | катить |
+snacka | v | 1 | chat | болтать |
+förmedla | v | 1 | convey, arrange | передавать, посредничать |
+utforma | v | 1 | design | разрабатывать |
+mörda | v | 1 | murder | убивать |
+sträcka | v | 2b | stretch | тянуть, растягивать |
+säkerställa | v | 2a | ensure | обеспечивать, гарантировать |
+synas | v | =syns,syntes,synts | be visible | быть видным |
+inrätta | v | 1 | set up | учреждать |
+strida | v | =strider,stred,stridit | fight | сражаться, спорить |
+engagera | v | 1 | engage, involve | вовлекать |
+dölja | v | =döljer,dolde,dolt | hide | скрывать |
+sträva | v | 1 | strive | стремиться |
+registrera | v | 1 | register | регистрировать |
+argumentera | v | 1 | argue (a case) | аргументировать |
+bevilja | v | 1 | grant | предоставлять, одобрять |
+formulera | v | 1 | formulate | формулировать |
+bränna | v | 2a | burn | жечь |
+landa | v | 1 | land | приземляться |
+syssla | v | 1 | be occupied with | заниматься |
+lura | v | 1 | trick, fool | обманывать |
+besvara | v | 1 | answer | отвечать на |
+ljuga | v | =ljuger,ljög,ljugit | lie | лгать |
+inkludera | v | 1 | include | включать |
+förena | v | 1 | unite, combine | объединять |
+tillägga | v | =tillägger,tillade,tillagt | add (say) | добавлять (сказать) |
+överlämna | v | 1 | hand over | передавать, вручать |
+motverka | v | 1 | counteract | противодействовать |
+bota | v | 1 | cure | вылечивать |
+lansera | v | 1 | launch | запускать, выводить на рынок |
+basera | v | 1 | base | основывать |
+inta | v | =intar,intog,intagit | take, occupy | занимать, принимать |
+skära | v | =skär,skar,skurit | cut | резать |
+klättra | v | 1 | climb | лазать |
+sy | v | 3 | sew | шить |
+viska | v | 1 | whisper | шептать |
+krama | v | 1 | hug | обнимать |
+kyssa | v | 2b | kiss | целовать |
+naturligtvis | adv |  | of course | конечно |
+liksom | adv |  | like, as well as | как, а также |
+cirka | adv |  | about, approximately | примерно |
+endast | adv |  | only | только |
+såväl | adv |  | såväl ... som: both ... and | såväl ... som: как ... так и |
+exempelvis | adv |  | for example | например |
+dels | adv |  | dels ... dels: partly ... partly | dels ... dels: отчасти ... отчасти |
+ytterligare | adv |  | further, additional | ещё, дополнительно |
+enbart | adv |  | only, solely | исключительно |
+emellertid | adv |  | however | однако |
+nämligen | adv |  | namely; you see | а именно; дело в том, что |
+givetvis | adv |  | of course | разумеется |
+knappast | adv |  | hardly | вряд ли |
+någonsin | adv |  | ever | когда-либо |
+numera | adv |  | nowadays | в настоящее время |
+tydligen | adv |  | apparently | по-видимому |
+således | adv |  | thus | таким образом |
+oavsett | adv |  | regardless | независимо от |
+alltför | adv |  | far too | чересчур |
+hittills | adv |  | so far | до сих пор |
+oerhört | adv |  | enormously, extremely | чрезвычайно |
+självklart | adv |  | of course, obviously | конечно, само собой |
+visserligen | adv |  | admittedly, it is true | правда, конечно |
+relativt | adv |  | relatively | относительно |
+tvärtom | adv |  | on the contrary | наоборот |
+nyligen | adv |  | recently | недавно |
+delvis | adv |  | partly | частично |
+framåt | adv |  | forward | вперёд |
+bakåt | adv |  | backwards | назад |
+eventuellt | adv |  | possibly | возможно |
+otroligt | adv |  | incredibly | невероятно |
+undan | adv |  | out of the way | прочь, в сторону |
+antagligen | adv |  | probably | вероятно |
+uppenbarligen | adv |  | obviously, evidently | очевидно |
+möjligen | adv |  | possibly | возможно |
+personligen | adv |  | personally | лично |
+ytterst | adv |  | extremely; ultimately | крайне; в конечном счёте |
+omedelbart | adv |  | immediately | немедленно |
+definitivt | adv |  | definitely | определённо |
+förhoppningsvis | adv |  | hopefully | надеюсь |
+överhuvudtaget | adv |  | at all | вообще |
+förresten | adv |  | by the way | кстати |
+därifrån | adv |  | from there | оттуда |
+ordentligt | adv |  | properly | как следует |
+utomlands | adv |  | abroad | за границей |
+såklart | adv |  | of course | конечно |
+efterhand | adv |  | gradually; afterwards | постепенно; впоследствии |
+illa | adv |  | badly | плохо |
+inför | prep |  | before, facing | перед (событием) |
+samt | prep |  | as well as | а также |
+förutom | prep |  | besides, except | кроме |
+ovan | prep |  | above | выше |
+nedan | prep |  | below | ниже |
+angående | prep |  | concerning | относительно, насчёт |
+gentemot | prep |  | towards, in relation to | по отношению к |
+inklusive | prep |  | including | включая |
+längs | prep |  | along | вдоль |
+bortom | prep |  | beyond | за, по ту сторону |
+regim | n | en er | regime | режим (власть) |
+militär | n | en er | the military; soldier | военные; военный |
+konto | n | ett n | account | счёт; учётная запись |
+nyttig | adj |  | useful; healthy | полезный |
+matematik | n | en x | mathematics | математика |
+burk | n | en ar | jar, tin | банка |
+bråk | n | ett 0 | quarrel, trouble | ссора, скандал |
+gitarr | n | en er | guitar | гитара |
+lat | adj |  | lazy | ленивый |
+brandkår | n | en er | fire brigade | пожарная служба |
+råtta | n | en or | rat | крыса |

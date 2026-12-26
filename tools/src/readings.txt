@@ -1,0 +1,5 @@
+# How the Swedish voice should say something: written = spoken. For numbers, abbreviations and names it gets wrong.
+# The first line that fits is used, so longer ones come first.
+# After a change run tools\tts\5_new_audio.bat; the sentences with that word are recorded again.
+1177.se = elva sjuttiosju punkt se
+1177 = elva sjuttiosju

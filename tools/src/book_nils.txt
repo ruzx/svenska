@@ -1,0 +1,146 @@
+# Audiobook page (book.html). Guide: tools/BOOK.md
+# Text: Selma Lagerlöf, Nils Holgerssons underbara resa genom Sverige (1906), chapter I, "Tomten". Lagerlöf died in 1940: public domain.
+# Source: https://runeberg.org/nilsholg/k1a.html . Changed here: old verb forms and spellings (gingo, sade, himmelen) are modern, a few very long
+# sentences are split, a few very old words are replaced. The English was written for this page.
+book: nils | Nils Holgerssons underbara resa | The Wonderful Adventures of Nils | Чудесное путешествие Нильса | Selma Lagerlöf, 1906
+fix: redan = redan_adv base
+fix: fars = far_n gen
+fix: steg = steg_n sg
+fix: dukar = duk_n pl
+
+=== 1 | B1 | Tomten | The tomte | Гном
+## Pojken ska läsa | A lazy boy is home alone on a Sunday. His parents go to church, and he has to read the sermon while they are away.
+*Det var en gång en pojke. || Once upon a time there was a boy.
+Han var ungefär fjorton år gammal, lång och ranglig och ljushårig. || He was about fourteen years old, tall and gangly and fair-haired.
+Inte dög han till så mycket: mest av allt ville han sova och äta, och sedan tyckte han om att ställa till med bus. || He was not good for much: most of all he wanted to sleep and eat, and after that he liked to make mischief.
+Nu var det en söndagsmorgon, och pojkens föräldrar höll på att göra sig i ordning för att gå i kyrkan. || Now it was a Sunday morning, and the boy's parents were getting ready to go to church.
+Pojken själv satt på bordskanten och tänkte på hur lyckligt det var att både far och mor gick sin väg, så att han fick bestämma själv under ett par timmar. || The boy himself sat on the edge of the table and thought how lucky it was that both father and mother were leaving, so that he could decide for himself for a couple of hours.
+"Nu kan jag ta ner fars bössa och skjuta ett skott, utan att någon behöver lägga sig i det", sa han för sig själv. || "Now I can take down father's gun and fire a shot without anyone having to interfere," he said to himself.
+Men det var nästan som om far hade gissat pojkens tankar. || But it was almost as if father had guessed the boy's thoughts.
+Just när han stod på tröskeln och var färdig att gå, stannade han och vände sig mot honom. || Just as he stood on the threshold, ready to go, he stopped and turned towards him.
+"Eftersom du inte vill gå i kyrkan med mor och mig", sa han, "så tycker jag att du åtminstone kan läsa predikan hemma." || "Since you don't want to go to church with mother and me," he said, "I think you can at least read the sermon at home."
+*"Vill du lova att du gör det?" || "Will you promise to do it?"
+"Ja", sa pojken, "det kan jag väl göra." || "Yes," said the boy, "I suppose I can do that."
+*Och han tänkte förstås att han inte skulle läsa mer än han hade lust till. || And he thought, of course, that he would not read more than he felt like.
+Pojken tyckte att han aldrig hade sett sin mor så snabb. || The boy thought he had never seen his mother so quick.
+På ett ögonblick var hon borta vid vägghyllan, tog ner den stora boken och la den på bordet vid fönstret med dagens predikan uppslagen. || In a moment she was over at the wall shelf, took down the big book and put it on the table by the window, open at the sermon of the day.
+Sist drog hon fram den stora länstolen till bordet, där ingen annan än far brukade få sitta. || Last of all she pulled the big armchair up to the table, where no one but father was usually allowed to sit.
+Pojken satt och tänkte att mor gjorde sig alldeles för mycket besvär, för han tänkte inte läsa mer än en eller annan sida. || The boy sat and thought that mother was going to far too much trouble, because he did not intend to read more than a page or so.
+Men nu var det för andra gången som om far kunde se tvärs igenom honom. || But now, for the second time, it was as if father could see right through him.
+Han gick fram till pojken och sa med sträng röst: "Kom nu ihåg att du läser ordentligt!" || He went up to the boy and said in a stern voice: "Now remember to read properly!"
+"Om du hoppar över något, så går det inte bra för dig." || "If you skip anything, it won't go well for you."
+"Predikan är fjorton och en halv sida", sa mor. || "The sermon is fourteen and a half pages," said mother.
+*"Du får nog sätta dig och läsa genast, om du ska hinna igenom den." || "You had better sit down and read at once if you are going to get through it."
+Så gick de äntligen, och när pojken stod i dörren och såg efter dem, tyckte han att han hade blivit fångad i en fälla. || So at last they left, and when the boy stood in the doorway and watched them go, he felt that he had been caught in a trap.
+"Nu är de nog nöjda med att jag måste sitta här med predikan hela tiden som de är borta", tänkte han. || "Now they are probably pleased that I have to sit here with the sermon the whole time they are away," he thought.
+
+## Far och mor | The parents are poor, hard-working people. They are not pleased at all. They worry about their son, who is lazy and unkind.
+Men far och mor var visst inte nöjda, utan i stället var de ganska bedrövade. || But father and mother were certainly not pleased; instead they were quite distressed.
+De var fattiga, och deras ställe var inte mycket större än en trädgård. || They were poor, and their place was not much bigger than a garden.
+När de först flyttade dit, hade de bara plats för en gris och ett par höns. || When they first moved there, they only had room for a pig and a couple of hens.
+Men de var ovanligt flitiga och duktiga människor, och nu hade de både kor och gäss. || But they were unusually hard-working and capable people, and now they had both cows and geese.
+Det hade gått mycket bra för dem, och de skulle ha gått nöjda och glada till kyrkan den vackra morgonen, om de inte hade haft sonen att tänka på. || Things had gone very well for them, and they would have walked to church content and happy that beautiful morning if they had not had their son to think about.
+Far klagade över att han var trög och lat. || Father complained that he was slow and lazy.
+Ingenting hade han velat lära sig i skolan, och han var så oduglig att man knappt kunde låta honom vakta gäss. || He had not wanted to learn anything at school, and he was so useless that you could hardly let him watch over geese.
+Och mor höll med om att det var sant, men hon var mest bedrövad över att han var vild och elak, hård mot djur och illvillig mot människor. || And mother agreed that it was true, but what distressed her most was that he was wild and unkind, hard on animals and spiteful towards people.
+"Om han bara kunde bli snäll!" sa mor. || "If only he could become kind!" said mother.
+*"Annars blir han till en olycka både för sig själv och för oss." || "Otherwise he will bring misfortune both on himself and on us."
+
+## Pojken somnar | The boy decides to read after all. It is a beautiful spring day outside, and he falls asleep over the book. Then a small noise wakes him.
+*Pojken stod en lång stund och funderade på om han skulle läsa predikan eller inte. || The boy stood for a long while wondering whether he should read the sermon or not.
+Men så kom han överens med sig själv om att det var bäst att vara lydig den här gången. || But then he agreed with himself that it was best to be obedient this time.
+Han satte sig i länstolen och började läsa. || He sat down in the armchair and began to read.
+Men när han hade hållit på en stund och läst halvhögt, var det som om hans egen röst gjorde honom sömnig, och han märkte att han nickade till. || But when he had kept on for a while, reading half aloud, it was as if his own voice made him sleepy, and he noticed that he was nodding off.
+*Ute var det allra vackraste vårväder. || Outside it was the most beautiful spring weather.
+Det var bara den tjugonde mars, men pojken bodde långt nere i södra Skåne, och där var våren redan i full gång. || It was only the twentieth of March, but the boy lived far down in southern Skåne, and there spring was already in full swing.
+Det var inte grönt än, men det var friskt, och knopparna hade kommit. || It was not green yet, but it was fresh, and the buds had come.
+Det fanns vatten i alla diken, och de första gula blommorna stod på dikeskanten. || There was water in all the ditches, and the first yellow flowers stood on the edge of the ditch.
+Himlen var hög och alldeles blå. || The sky was high and perfectly blue.
+Dörren stod på glänt, så att man kunde höra i rummet hur fåglarna sjöng. || The door stood ajar, so that you could hear in the room how the birds were singing.
+Hönsen och gässen gick på gården, och korna, som kände vårluften ända in i ladugården, råmade ibland. || The hens and the geese walked about in the yard, and the cows, who could smell the spring air all the way into the barn, mooed now and then.
+Pojken läste och nickade och kämpade mot sömnen. || The boy read and nodded and fought against sleep.
+*"Nej, jag vill inte somna", tänkte han, "för då hinner jag inte igenom det här på hela förmiddagen." || "No, I don't want to fall asleep," he thought, "because then I won't get through this all morning."
+Men hur det var, så somnade han. || But somehow or other, he fell asleep.
+*Han visste inte om han hade sovit länge eller bara en liten stund, men han vaknade av att han hörde ett svagt ljud bakom sig. || He did not know if he had slept for long or just a little while, but he woke up because he heard a faint sound behind him.
+På fönsterbrädan precis framför pojken stod en liten spegel, och i den syntes nästan hela rummet. || On the windowsill right in front of the boy stood a small mirror, and in it you could see almost the whole room.
+När pojken nu lyfte på huvudet, råkade han titta i spegeln, och då såg han att locket till mors kista hade blivit öppnat. || When the boy now lifted his head, he happened to look in the mirror, and then he saw that the lid of mother's chest had been opened.
+Mor ägde en stor, tung kista av ek, som ingen annan än hon själv fick öppna. || Mother owned a large, heavy oak chest, which no one but herself was allowed to open.
+Där förvarade hon allt det som hon hade ärvt efter sin mor, och som hon var särskilt rädd om. || There she kept everything that she had inherited from her mother and that she was especially careful with.
+Där låg gammaldags klänningar av rött tyg, vita dukar och tunga smycken av silver. || In it lay old-fashioned dresses of red cloth, white scarves and heavy silver jewellery.
+Mor hade flera gånger tänkt göra sig av med de gamla sakerna, men hon hade inte haft hjärta till det. || Several times mother had thought of getting rid of the old things, but she had not had the heart to do it.
+Nu såg pojken i spegeln alldeles tydligt att locket till kistan stod öppet. || Now the boy saw quite clearly in the mirror that the lid of the chest was open.
+*Han kunde inte förstå hur det hade gått till, för mor hade stängt kistan innan hon gick. || He could not understand how it had happened, because mother had closed the chest before she left.
+Han blev riktigt rädd. || He became really frightened.
+Tänk om en tjuv hade smugit sig in i stugan! || What if a thief had sneaked into the cottage!
+*Han vågade inte röra sig, utan satt stilla och stirrade i spegeln. || He did not dare to move, but sat still and stared into the mirror.
+
+## Tomten i kistan | It is not a thief. On the edge of the chest sits a tomte, a tiny old man from the folk tales. The boy wants to play a trick on him.
+Medan han satt så och väntade på att tjuven skulle visa sig, började han undra vad det var för en svart skugga som föll över kistans kant. || While he sat like that, waiting for the thief to show himself, he began to wonder what kind of black shadow it was that fell over the edge of the chest.
+*Han såg och såg och ville inte tro sina ögon. || He looked and looked and did not want to believe his eyes.
+Men det som först hade liknat en skugga blev allt tydligare, och snart märkte han att det var något verkligt. || But what had at first looked like a shadow became clearer and clearer, and soon he noticed that it was something real.
+*Det var ingenting mindre än en tomte som satt på kistans kant! || It was nothing less than a tomte sitting on the edge of the chest!
+Pojken hade nog hört talas om tomtar, men han hade aldrig tänkt sig att de kunde vara så små. || The boy had certainly heard about tomtar, but he had never imagined that they could be so small.
+Han som satt på kistans kant var inte högre än en hand är bred. || The one sitting on the edge of the chest was no taller than a hand is wide.
+Han hade ett gammalt, rynkigt ansikte utan skägg och var klädd i en lång svart rock, korta byxor och en svart hatt. || He had an old, wrinkled face without a beard and was dressed in a long black coat, short trousers and a black hat.
+Han var mycket prydlig och fin, med vita spetsar kring halsen och händerna. || He was very neat and fine, with white lace around his neck and hands.
+Han hade tagit upp en gammal klänning ur kistan och satt och såg så noga på den att han inte märkte att pojken hade vaknat. || He had taken an old dress out of the chest and sat looking at it so closely that he did not notice that the boy had woken up.
+Pojken blev mycket förvånad över att få se tomten, men särskilt rädd blev han inte. || The boy was very surprised to see the tomte, but he was not particularly frightened.
+*Det var omöjligt att bli rädd för någon som var så liten. || It was impossible to be afraid of someone who was so small.
+Och eftersom tomten varken såg eller hörde något, tänkte pojken att det skulle vara roligt att spela honom ett spratt. || And since the tomte neither saw nor heard anything, the boy thought it would be fun to play a trick on him.
+Han kunde knuffa ner honom i kistan och slå igen locket över honom, eller något i den vägen. || He could push him down into the chest and slam the lid shut over him, or something like that.
+Men pojken var ändå inte så modig att han vågade röra vid tomten med händerna. || But all the same the boy was not so brave that he dared to touch the tomte with his hands.
+Därför såg han sig om i stugan efter något som han kunde knuffa honom med. || So he looked around the cottage for something that he could push him with.
+Han lät blicken vandra från soffan till bordet och från bordet till spisen. || He let his gaze wander from the sofa to the table and from the table to the stove.
+Han såg på knivar och gafflar och fat och tallrikar, som syntes genom den halvöppna dörren till skåpet. || He looked at knives and forks and dishes and plates, which could be seen through the half-open cupboard door.
+Han såg upp till fars bössa, som hängde på väggen, och på blommorna i fönstret. || He looked up at father's gun, which hung on the wall, and at the flowers in the window.
+Allra sist föll hans blick på en gammal håv, som hängde vid fönstret. || Last of all his gaze fell on an old net that hung by the window.
+Han hade knappt fått syn på håven, förrän han ryckte den till sig, sprang upp och svängde den längs kistans kant. || He had hardly caught sight of the net before he snatched it, jumped up and swung it along the edge of the chest.
+Och han blev själv förvånad över vilken tur han hade. || And he was surprised himself at how lucky he was.
+*Han förstod nästan inte hur han hade gjort, men han hade verkligen fångat tomten. || He hardly understood how he had done it, but he had really caught the tomte.
+Den stackaren låg på bottnen av den långa håven med huvudet neråt och kunde inte komma upp. || The poor thing lay at the bottom of the long net with his head down and could not get up.
+I första ögonblicket visste pojken inte alls vad han skulle göra med sin fångst. || At first the boy did not know at all what to do with his catch.
+Han svängde bara håven fram och tillbaka, för att tomten inte skulle få tid att klättra upp. || He just swung the net back and forth, so that the tomte would not have time to climb up.
+
+## En örfil | The tomte offers silver and gold for his freedom. The boy says yes, but then he gets greedy, and that is a mistake.
+*Tomten började tala och bad så vackert om att bli fri. || The tomte began to speak and begged so nicely to be set free.
+Han hade gjort dem gott under många år, sa han, och var värd att behandlas bättre. || He had done them good for many years, he said, and deserved to be treated better.
+Om pojken släppte honom, så skulle han ge honom ett gammalt silvermynt, en silversked och ett stort guldmynt. || If the boy let him go, he would give him an old silver coin, a silver spoon and a big gold coin.
+Pojken tyckte inte att det var särskilt mycket, men sedan han hade fångat tomten, hade han blivit rädd för honom. || The boy did not think it was very much, but since he had caught the tomte, he had become afraid of him.
+Han märkte att han hade gett sig in på något som var främmande och hemskt och inte hörde till hans värld. || He noticed that he had got himself into something that was strange and terrible and did not belong to his world.
+Därför sa han genast ja och höll håven stilla, för att tomten skulle kunna krypa ut. || So he said yes at once and held the net still, so that the tomte could crawl out.
+Men när tomten nästan var ute ur håven, kom pojken att tänka på att han borde ha bett om mycket mer. || But when the tomte was almost out of the net, it occurred to the boy that he ought to have asked for much more.
+Åtminstone borde tomten ha trollat in predikan i huvudet på honom. || At the very least the tomte should have put the sermon into his head by magic.
+*"Så dum jag var som släppte honom!" tänkte han och började skaka håven, för att tomten skulle ramla ner igen. || "How stupid I was to let him go!" he thought and began to shake the net, so that the tomte would fall down again.
+Men i samma stund fick han en så hård örfil att han trodde att huvudet skulle gå i bitar. || But at that very moment he got such a hard slap in the face that he thought his head would break into pieces.
+Han flög först mot den ena väggen, sedan mot den andra, och till sist sjönk han ner på golvet, och där blev han liggande. || He flew first against one wall, then against the other, and finally he sank down on the floor, and there he remained lying.
+
+## Vem är det i spegeln? | When the boy wakes up, the tomte is gone. But the table and the chair have become so big. Or is it something else that has changed?
+*När han vaknade igen, var han ensam i stugan. || When he woke up again, he was alone in the cottage.
+Han såg inte ett spår av tomten. || He did not see a trace of the tomte.
+Locket till kistan var stängt, och håven hängde på sin vanliga plats vid fönstret. || The lid of the chest was closed, and the net hung in its usual place by the window.
+Om han inte hade känt hur kinden brände efter örfilen, skulle han ha trott att alltsammans hade varit en dröm. || If he had not felt how his cheek burned after the slap, he would have believed that it had all been a dream.
+"Far och mor kommer säkert att säga att det inte var något annat", tänkte han. || "Father and mother will surely say that it was nothing else," he thought.
+*"Det är bäst att jag sätter mig och läser igen." || "I had better sit down and read again."
+Men när han nu gick fram mot bordet, la han märke till något underligt. || But when he now walked towards the table, he noticed something strange.
+*Stugan kunde ju inte ha blivit större. || The cottage could not have become bigger, after all.
+Men varför måste han då gå så många fler steg än han brukade, för att komma fram till bordet? || But why, then, did he have to take so many more steps than usual to get to the table?
+Och vad var det med stolen? || And what was the matter with the chair?
+Den såg inte ut att vara större än förut, men han måste klättra för att komma upp på den. || It did not look bigger than before, but he had to climb to get up on it.
+Och på samma sätt var det med bordet: han kunde inte se över det utan att ställa sig på stolens armstöd. || And it was the same with the table: he could not see over it without standing on the arm of the chair.
+*"Vad i all världen är detta?" sa pojken. || "What in the world is this?" said the boy.
+"Jag tror att tomten har förtrollat både stolen och bordet och hela stugan." || "I think the tomte has put a spell on the chair and the table and the whole cottage."
+Boken låg på bordet och såg ut som vanligt, men något var galet med den också. || The book lay on the table and looked the same as usual, but something was wrong with that too.
+Han kunde inte läsa ett ord i den utan att ställa sig på själva boken. || He could not read a word in it without standing on the book itself.
+Han läste ett par rader, men så råkade han titta upp. || He read a couple of lines, but then he happened to look up.
+Då föll hans blick på spegeln, och han ropade högt: "Titta, där är ju en till!" || Then his gaze fell on the mirror, and he cried out loud: "Look, there's another one!"
+För i spegeln såg han tydligt en liten, liten pojke, som var klädd i mössa och skinnbyxor. || For in the mirror he clearly saw a tiny, tiny boy, dressed in a cap and leather trousers.
+*"Den där är ju klädd precis som jag!" sa pojken och slog ihop händerna av förvåning. || "That one is dressed exactly like me!" said the boy, and clapped his hands together in surprise.
+Men då såg han att den lille i spegeln gjorde samma sak. || But then he saw that the little one in the mirror did the same thing.
+Då började han dra sig i håret och nypa sig i armen och snurra runt, och genast gjorde den lille i spegeln likadant. || Then he began to pull his hair and pinch his arm and spin around, and at once the little one in the mirror did the same.
+Pojken sprang runt spegeln ett par gånger, för att se om det stod någon liten karl gömd bakom den. || The boy ran around the mirror a couple of times, to see if some little man was hidden behind it.
+Men han hittade ingen där, och då började han skaka av skräck. || But he found no one there, and then he began to shake with terror.
+*För nu förstod han att tomten hade förtrollat honom, och att den lille pojken i spegeln var han själv. || For now he understood that the tomte had put a spell on him, and that the little boy in the mirror was himself.
+
+? Varför ville far att pojken skulle läsa hemma? || Därför att pojken inte ville gå i kyrkan. || Därför att pojken var sjuk. || Därför att boken var ny. || Why did father want the boy to read at home? || Because the boy did not want to go to church.
+? Vad gjorde pojken med håven? || Han fångade tomten med den. || Han fångade en fågel med den. || Han gav den till sin mor. || What did the boy do with the net? || He caught the tomte with it.
+? Vem var den lilla pojken i spegeln? || Det var han själv. || Det var tomten. || Det var en tjuv. || Who was the little boy in the mirror? || It was himself.

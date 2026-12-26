@@ -2,6 +2,7 @@
 import { h, testAnswer, sentenceEl, choices, markChoices, feedback, nextBtn, textInput, swedishKeys, speakBtn, shuffle, L1 } from '../core/ui.js';
 import { checkSentence, words } from '../core/check.js';
 import { say, sfx } from '../core/audio.js';
+import { getSettings } from '../core/storage.js';
 import { t } from '../i18n.js';
 import { head, wordTok, surf, skey, capFirst } from './common.js';
 
@@ -65,6 +66,23 @@ export function groups(D, s) {
   if (out.length < 3) return W.map((tk) => surf(s, tk));
   return out.map((g) => g.map((i) => surf(s, W[i])).join(' '));
 }
+/** The fewest words that have to move to get the right order (the others already stand in a rising row). */
+export function misplaced(order) {
+  const best = order.map(() => 1), prev = order.map(() => -1);
+  for (let i = 0; i < order.length; i++) for (let j = 0; j < i; j++) if (order[j] < order[i] && best[j] + 1 > best[i]) { best[i] = best[j] + 1; prev[i] = j; }
+  const keep = new Set(); for (let i = best.indexOf(Math.max(...best)); i >= 0; i = prev[i]) keep.add(order[i]);
+  return order.filter((x) => !keep.has(x));
+}
+/** Shows a wrong answer turning into the right one: the misplaced words glow and slide to their place. */
+async function moveHome(line, picked) {
+  const tiles = [...line.querySelectorAll('.tile')]; const wrong = new Set(misplaced(picked)); const pause = (ms) => new Promise((ok) => setTimeout(ok, ms));
+  tiles.forEach((b, k) => b.classList.toggle('moves', wrong.has(picked[k]))); await pause(450);
+  const from = tiles.map((b) => b.getBoundingClientRect()); const end = line.querySelector('.end');
+  tiles.map((b, k) => [picked[k], b]).sort((a, b) => a[0] - b[0]).forEach(([, b]) => line.insertBefore(b, end)); sfx.move();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !tiles[0]?.animate) return;
+  tiles.forEach((b, k) => { const to = b.getBoundingClientRect(); b.animate([{ transform: `translate(${from[k].left - to.left}px,${from[k].top - to.top}px)` }, { transform: 'none' }], { duration: 650, easing: 'cubic-bezier(.3,.8,.3,1)' }); });
+  await pause(700);
+}
 export async function reorder(ctx, task) {
   const { D, root } = ctx; const s = task.sentence;
   head(root, 'tReorder', t('reorderQ'));
@@ -107,6 +125,7 @@ export async function reorder(ctx, task) {
   const r = checkSentence(D, ans, s.sv);
   [...line.children].forEach((b) => { b.disabled = true; });
   r.ok ? sfx.correct() : sfx.soft();
+  if (!r.ok && getSettings().fx) await moveHome(line, picked);
   say(s.sv, skey(s));
   const gid = task.grammar || (s.g.includes('subclause') ? 'subclause' : s.g.includes('inversion') ? 'inversion' : s.g.includes('question') ? 'question' : 'v2');
   feedback(root, { ok: r.ok, answer: s.sv, notes: r.ok ? [] : r.notes, extra: r.ok ? null : grammarNote(D, gid) });

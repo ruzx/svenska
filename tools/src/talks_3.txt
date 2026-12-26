@@ -1,0 +1,76 @@
+# Situations, part 3. The format is explained at the top of talks_1.txt.
+
+=== talk-forsakringskassan | 🏛️ | B1 | Ring Försäkringskassan | Call the Social Insurance Agency | Позвонить в Försäkringskassan
+i: You applied for parental benefit three weeks ago, but no money has come. You call and ask why. || Три недели назад вы подали заявление на родительское пособие, но деньги не пришли. Вы звоните и спрашиваете почему.
+@ A = F3 | handläggaren | the case officer | сотрудница
+A: Försäkringskassan, vad gäller ditt ärende? || Social Insurance Agency, what is your matter about? || Försäkringskassan, по какому вы вопросу?
+J: Jag har ansökt om föräldrapenning, men jag har inte fått några pengar. || I have applied for parental benefit, but I haven't received any money. || Моё заявление на родительское пособие отправлено, но деньги не пришли.
+A: Jag ska titta. När skickade du in ansökan? || Let me look. When did you send in the application? || Сейчас посмотрю. Когда вы отправили заявление?
+J: För tre veckor sedan. || Three weeks ago. || Три недели назад.
+A: Jag ser att det saknas en uppgift. Vi behöver veta från vilket datum du är ledig. || I see that a piece of information is missing. We need to know from which date you are off work. || Вижу, что не хватает одного сведения. Нам нужно знать, с какого числа вы в отпуске.
+? Varför har pengarna inte kommit? || Ett datum saknas || Du har ansökt för sent || Du har fel konto
+J: Oj, det visste jag inte. Kan jag lämna uppgiften nu? || Oh, I didn't know that. Can I give the information now? || Ой, для меня это новость. Могу я сообщить это сейчас?
+A: Nej, du måste logga in på Mina sidor och komplettera ansökan där. || No, you have to log in to My Pages and complete the application there. || Нет, нужно войти в «Мои страницы» и дополнить заявление там.
+? Var ska du lämna uppgiften? || På Mina sidor || I telefonen || I ett brev
+J: Kan du upprepa det lite långsammare, tack? || Could you repeat that a little more slowly, please? || Повторите, пожалуйста, чуть медленнее.
+A: Javisst. Logga in på Mina sidor och fyll i datumet där. || Of course. Log in to My Pages and fill in the date there. || Конечно. Войдите в «Мои страницы» и укажите там дату.
+J: Tack, nu förstår jag. Hur lång tid tar det sedan? || Thanks, now I understand. How long does it take after that? || Спасибо, теперь понятно. Сколько времени это займёт потом?
+A: Om du gör det i dag kommer pengarna i slutet av månaden. || If you do it today, the money will come at the end of the month. || Если сделаете это сегодня, деньги придут в конце месяца.
+? När kommer pengarna? || I slutet av månaden || I morgon || Om tre veckor
+J: Då gör jag det på en gång. Tack för hjälpen! || Then I'll do it at once. Thanks for your help! || Тогда сделаю это сразу. Спасибо за помощь!
+
+=== talk-reklamation | 🛍️ | A2 | Lämna tillbaka en vara | Return something to the shop | Вернуть покупку в магазин
+i: You bought a pair of shoes two weeks ago. Now one of them is broken. || Две недели назад вы купили ботинки. Теперь один из них порвался.
+@ A = M5 | expediten | the shop assistant | продавец
+A: Hej! Behöver du hjälp? || Hello! Do you need help? || Здравствуйте! Вам помочь?
+J: Ja, jag köpte de här skorna här, men de har gått sönder. || Yes, I bought these shoes here, but they have fallen apart. || Да, эти ботинки куплены здесь, но они порвались.
+A: Oj då. När köpte du dem? || Oh dear. When did you buy them? || Ого. Когда вы их купили?
+J: För två veckor sedan. Jag har bara använt dem några gånger. || Two weeks ago. I have only used them a few times. || Две недели назад. Они надеты всего несколько раз.
+A: Har du kvar kvittot? || Do you still have the receipt? || Чек сохранился?
+? Vad frågar han efter? || Kvittot || Kortet || Påsen
+J: Ja, jag har det i mobilen. || Yes, I have it on my phone. || Да, он у меня в телефоне.
+A: Vill du ha ett par nya, eller vill du ha pengarna tillbaka? || Do you want a new pair, or do you want your money back? || Вы хотите новую пару или вернуть деньги?
+J: Jag vill helst ha ett par nya i samma storlek. || I'd rather have a new pair in the same size. || Лучше новую пару того же размера.
+A: Tyvärr är den storleken slut här, men de har den i vår andra butik. || Unfortunately that size is sold out here, but they have it in our other shop. || К сожалению, этого размера здесь нет, но он есть в другом нашем магазине.
+? Var finns rätt storlek? || I en annan butik || På lagret || Ingenstans
+J: Kan ni skicka dem hem till mig? || Can you send them to my home? || Вы можете прислать их мне домой?
+A: Ja, det kostar ingenting. De kommer om två eller tre dagar. || Yes, it's free of charge. They'll arrive in two or three days. || Да, это бесплатно. Они придут через два-три дня.
+? Vad kostar det att skicka skorna? || Ingenting || Tre kronor || Lika mycket som skorna
+J: Perfekt, då gör vi så. || Perfect, let's do that. || Отлично, так и сделаем.
+
+=== talk-tvattstugan | 🧺 | A2 | Bråk om tvättstugan | Trouble in the laundry room | Спор о прачечной
+i: You have booked the laundry room, but your neighbour's clothes are in the machine. Be polite but clear. || Вы записались в прачечную, но в машине лежит бельё соседа. Говорите вежливо, но твёрдо.
+@ A = M2 | grannen | your neighbour | сосед
+J: Hej! Ursäkta, är det dina kläder i maskinen? || Hi! Excuse me, are those your clothes in the machine? || Здравствуйте! Извините, это ваша одежда в машине?
+A: Ja, det är mina. Är det något problem? || Yes, they're mine. Is there a problem? || Да, моя. А что, есть проблема?
+J: Jag har bokat tvättstugan från klockan fem. || I have booked the laundry room from five o'clock. || У меня прачечная забронирована с пяти.
+A: Jaså? Jag trodde att min tid var till sex. || Really? I thought my time was until six. || Правда? А я думал, что моё время до шести.
+? Vad trodde grannen? || Att han hade en timme till || Att ingen tvättade i dag || Att maskinen var trasig
+J: Nej, titta på listan. Där står mitt namn. || No, look at the list. My name is there. || Нет, посмотрите на список. Там моё имя.
+A: Det har du rätt i. Förlåt, jag läste fel. || You're right about that. Sorry, I read it wrong. || Вы правы. Простите, я неправильно прочитал.
+J: Det är ingen fara. När är maskinen klar? || No worries. When will the machine be finished? || Ничего страшного. Когда машина закончит?
+A: Det är tio minuter kvar. Du kan ta den andra maskinen så länge. || There are ten minutes left. You can use the other machine in the meantime. || Осталось десять минут. Пока можете занять другую машину.
+? Vad föreslår grannen? || Att du tar den andra maskinen || Att du kommer i morgon || Att du tar ut hans kläder
+J: Okej, det gör jag. Kan jag använda torktumlaren också? || Okay, I will. Can I use the tumble dryer as well? || Хорошо, так и сделаю. А сушилкой тоже можно пользоваться?
+A: Ja, den är ledig. Men glöm inte att rengöra filtret efteråt! || Yes, it's free. But don't forget to clean the filter afterwards! || Да, она свободна. Только не забудьте потом почистить фильтр!
+? Vad ska du göra efteråt? || Rengöra filtret || Stänga fönstret || Skriva ditt namn
+J: Självklart. Ha en bra kväll! || Of course. Have a good evening! || Конечно. Хорошего вечера!
+
+=== talk-boka-om | 🚆 | B1 | Tåget är inställt | The train is cancelled | Поезд отменён
+i: Your train to Uppsala is cancelled, and you have an important meeting at eleven. You ask at the information desk. || Ваш поезд в Уппсалу отменён, а в одиннадцать у вас важная встреча. Вы спрашиваете в справочной.
+@ A = F4 | hon i informationen | the woman at the desk | сотрудница справочной
+J: Ursäkta, mitt tåg till Uppsala är inställt. Vad ska jag göra? || Excuse me, my train to Uppsala is cancelled. What should I do? || Извините, мой поезд в Уппсалу отменён. Что мне делать?
+A: Det har varit ett signalfel hela morgonen. Du kan ta nästa tåg med samma biljett. || There has been a signal failure all morning. You can take the next train with the same ticket. || Всё утро неполадки с сигнализацией. Вы можете поехать следующим поездом по тому же билету.
+? Behöver du köpa en ny biljett? || Nej, den gamla gäller || Ja, en ny || Ja, men bara för bussen
+J: När går det? Jag har ett möte klockan elva. || When does it leave? I have a meeting at eleven. || Когда он отправляется? У меня встреча в одиннадцать.
+A: Det går tio över tio, men jag kan inte lova att det är i tid. || It leaves at ten past ten, but I can't promise that it will be on time. || В десять минут одиннадцатого, но не могу обещать, что он не опоздает.
+? Vad är hon osäker på? || Om tåget går i tid || Om det finns platser || Om biljetten gäller
+J: Finns det någon ersättningsbuss? || Is there a replacement bus? || Есть ли автобус на замену?
+A: Ja, den går om fem minuter från torget utanför stationen. || Yes, it leaves in five minutes from the square outside the station. || Да, он отходит через пять минут с площади перед вокзалом.
+? Varifrån går bussen? || Från torget || Från spår fem || Från parkeringen
+J: Hur lång tid tar bussen? || How long does the bus take? || Сколько ехать на автобусе?
+A: Ungefär en timme, om det inte är för mycket trafik. || About an hour, if there isn't too much traffic. || Около часа, если нет пробок.
+J: Då tar jag bussen. Kan jag få pengar tillbaka för förseningen? || Then I'll take the bus. Can I get money back for the delay? || Тогда поеду на автобусе. Можно вернуть деньги за опоздание?
+A: Ja, du kan ansöka om ersättning på nätet. Spara biljetten! || Yes, you can apply for compensation online. Keep your ticket! || Да, можно подать заявление на компенсацию в интернете. Сохраните билет!
+? Vad ska du spara? || Biljetten || Tidtabellen || Kaffekvittot
+J: Tack så mycket. Nu måste jag springa! || Thank you very much. Now I have to run! || Большое спасибо. А теперь мне надо бежать!

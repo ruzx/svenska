@@ -1,0 +1,102 @@
+# Grammar by ear: change the sentence, say it, then hear the answer.   Guide: tools/COURSE.md
+# === grammar id | title en | ru
+# T: tip en || ru         I: what to do en || ru
+# D: what you hear || the answer || en || ru
+# L: what you hear || question en | right | wrong || question ru | right | wrong
+voices: cue=M1, answer=F2
+
+=== inversion | Verb second | Глагол на втором месте
+T: Hear a new first word, and move the subject behind the verb: Jag jobbar. Idag → <b>Idag jobbar jag</b>. || Услышав новое первое слово, поставьте подлежащее после глагола: Jag jobbar. Idag → <b>Idag jobbar jag</b>.
+I: Say the sentence again. Start with the last word you hear. || Скажите предложение ещё раз. Начните с последнего слова.
+D: Jag jobbar hemma. Idag. || Idag jobbar jag hemma. || Today I'm working from home. || Сегодня я работаю дома.
+D: Hon dricker te. På morgonen. || På morgonen dricker hon te. || In the morning she drinks tea. || Утром она пьёт чай.
+D: Vi såg en film. Igår. || Igår såg vi en film. || Yesterday we saw a film. || Вчера мы смотрели фильм.
+D: De ska flytta. I sommar. || I sommar ska de flytta. || This summer they are going to move. || Летом они переезжают.
+D: Du måste ringa läkaren. Nu. || Nu måste du ringa läkaren. || Now you have to call the doctor. || Теперь тебе нужно позвонить врачу.
+D: Jag vet inte. Det. || Det vet jag inte. || I don't know that. || Этого я не знаю.
+D: Han kommer inte. Därför. || Därför kommer han inte. || That's why he isn't coming. || Поэтому он не придёт.
+D: Vi går hem. När det regnar. || När det regnar går vi hem. || When it rains we go home. || Когда идёт дождь, мы идём домой.
+L: Nu bor hon i Lund. || A question or a statement? | a statement | a question || Вопрос или утверждение? | утверждение | вопрос
+L: Bor hon i Lund nu? || A question or a statement? | a question | a statement || Вопрос или утверждение? | вопрос | утверждение
+L: Imorgon kan du vila. || A question or a statement? | a statement | a question || Вопрос или утверждение? | утверждение | вопрос
+L: Kan du komma imorgon? || A question or a statement? | a question | a statement || Вопрос или утверждение? | вопрос | утверждение
+
+=== perfect | Past or perfect | Претерит или перфект
+T: A finished time (igår, 2019, när…?) → past: <b>åt</b>. No time, or still going on → perfect: <b>har ätit</b>. || Законченное время (igår, 2019, när…?) → претерит: <b>åt</b>. Время не названо или ещё продолжается → перфект: <b>har ätit</b>.
+I: You hear a sentence about yesterday. Now say it about today, with har. || Вы слышите предложение о вчерашнем дне. Скажите его о сегодняшнем, с har.
+D: Jag åt fisk igår. || Jag har ätit fisk idag. || I have eaten fish today. || Сегодня я ел рыбу.
+D: Hon skrev ett mejl igår. || Hon har skrivit ett mejl idag. || She has written an email today. || Сегодня она написала письмо.
+D: Vi såg katten igår. || Vi har sett katten idag. || We have seen the cat today. || Сегодня мы видели кота.
+D: De var hemma igår. || De har varit hemma idag. || They have been at home today. || Сегодня они были дома.
+D: Jag gick till jobbet igår. || Jag har gått till jobbet idag. || I have walked to work today. || Сегодня я ходил на работу пешком.
+D: Han köpte bröd igår. || Han har köpt bröd idag. || He has bought bread today. || Сегодня он купил хлеб.
+D: Hon tog bussen igår. || Hon har tagit bussen idag. || She has taken the bus today. || Сегодня она ехала на автобусе.
+D: Vi pratade med chefen igår. || Vi har pratat med chefen idag. || We have talked to the boss today. || Сегодня мы говорили с начальником.
+L: Hon har bott i Lund i tre år. || Does she live in Lund now? | yes | no, not any more || Она сейчас живёт в Лунде? | да | уже нет
+L: Hon bodde i Lund i tre år. || Does she live in Lund now? | no, not any more | yes || Она сейчас живёт в Лунде? | уже нет | да
+L: Han jobbade här i tio år. || Does he work here now? | no, not any more | yes || Он сейчас здесь работает? | уже нет | да
+L: Han har jobbat här i tio år. || Does he work here now? | yes | no, not any more || Он сейчас здесь работает? | да | уже нет
+
+=== subclause | Inte before the verb | Inte перед глаголом
+T: After <i>att, om, när, eftersom</i> the word <b>inte</b> stands before the verb: Han kommer inte → Hon säger att han <b>inte kommer</b>. || После <i>att, om, när, eftersom</i> слово <b>inte</b> стоит перед глаголом: Han kommer inte → Hon säger att han <b>inte kommer</b>.
+I: Begin with: hon säger att. || Начните со слов: hon säger att.
+D: Han kommer inte. || Hon säger att han inte kommer. || She says that he isn't coming. || Она говорит, что он не придёт.
+D: Jag förstår inte. || Hon säger att jag inte förstår. || She says that I don't understand. || Она говорит, что я не понимаю.
+D: Bussen har inte kommit. || Hon säger att bussen inte har kommit. || She says that the bus hasn't come. || Она говорит, что автобус не пришёл.
+D: Man får inte röka här. || Hon säger att man inte får röka här. || She says that you may not smoke here. || Она говорит, что здесь нельзя курить.
+D: De äter aldrig kött. || Hon säger att de aldrig äter kött. || She says that they never eat meat. || Она говорит, что они никогда не едят мяса.
+D: Det är inte mitt fel. || Hon säger att det inte är mitt fel. || She says that it isn't my fault. || Она говорит, что это не моя вина.
+D: Vi kan inte hjälpa honom. || Hon säger att vi inte kan hjälpa honom. || She says that we can't help him. || Она говорит, что мы не можем ему помочь.
+D: Han är alltid trött. || Hon säger att han alltid är trött. || She says that he is always tired. || Она говорит, что он всегда уставший.
+L: Hon sa inte att han var sjuk. || What do we know? | she didn't mention it | she said: he is not ill || Что мы знаем? | она об этом не сказала | она сказала: он не болен
+L: Hon sa att han inte var sjuk. || What do we know? | she said: he is not ill | she didn't mention it || Что мы знаем? | она сказала: он не болен | она об этом не сказала
+L: Jag lovade att inte ringa. || What did I promise? | not to call | I made no promise || Что я обещал? | не звонить | я ничего не обещал
+L: Jag lovade inte att ringa. || What did I promise? | I made no promise to call | not to call || Что я обещал? | я не обещал звонить | не звонить
+
+=== indirect_q | A question inside a sentence | Вопрос внутри предложения
+T: Var <b>bor hon</b>? → Jag undrar var <b>hon bor</b>. Yes/no question → <b>om</b>. If the question word is the subject → add <b>som</b>. || Var <b>bor hon</b>? → Jag undrar var <b>hon bor</b>. Общий вопрос → <b>om</b>. Если вопросительное слово — подлежащее → добавьте <b>som</b>.
+I: Begin with: jag undrar. || Начните со слов: jag undrar.
+D: Var bor hon? || Jag undrar var hon bor. || I wonder where she lives. || Интересно, где она живёт.
+D: Vad heter han? || Jag undrar vad han heter. || I wonder what his name is. || Интересно, как его зовут.
+D: Är han hemma? || Jag undrar om han är hemma. || I wonder if he is at home. || Интересно, дома ли он.
+D: När kommer tåget? || Jag undrar när tåget kommer. || I wonder when the train is coming. || Интересно, когда придёт поезд.
+D: Vem har ringt? || Jag undrar vem som har ringt. || I wonder who has called. || Интересно, кто звонил.
+D: Har de ätit? || Jag undrar om de har ätit. || I wonder if they have eaten. || Интересно, поели ли они.
+D: Vad har hänt? || Jag undrar vad som har hänt. || I wonder what has happened. || Интересно, что случилось.
+D: Varför kommer hon inte? || Jag undrar varför hon inte kommer. || I wonder why she isn't coming. || Интересно, почему она не придёт.
+L: Jag vet vem som ringde honom. || Who made the call? | someone called him | he called someone || Кто звонил? | кто-то звонил ему | он кому-то звонил
+L: Jag vet vem han ringde. || Who made the call? | he called someone | someone called him || Кто звонил? | он кому-то звонил | кто-то звонил ему
+L: Hon frågade vem som hjälpte Erik. || Who got help? | Erik | someone else, from Erik || Кому помогли? | Эрику | кому-то другому, помог Эрик
+L: Hon frågade vem Erik hjälpte. || Who got help? | someone else, from Erik | Erik || Кому помогли? | кому-то другому, помог Эрик | Эрику
+
+=== possessive | Sin or hans | Sin или hans
+T: Does it belong to the subject of the same clause? → <b>sin, sitt, sina</b>. To someone else? → <b>hans, hennes, deras</b>. || Принадлежит подлежащему той же части? → <b>sin, sitt, sina</b>. Кому-то другому? → <b>hans, hennes, deras</b>.
+I: Now it is his own, or her own. Use sin, sitt or sina. || Теперь это его или её собственное. Скажите с sin, sitt или sina.
+D: Erik letar efter min katt. || Erik letar efter sin katt. || Erik is looking for his cat. || Эрик ищет своего кота.
+D: Hon älskar mitt hus. || Hon älskar sitt hus. || She loves her house. || Она любит свой дом.
+D: Han ringer mina föräldrar. || Han ringer sina föräldrar. || He calls his parents. || Он звонит своим родителям.
+D: Lena bor med min syster. || Lena bor med sin syster. || Lena lives with her sister. || Лена живёт со своей сестрой.
+D: De säljer min bil. || De säljer sin bil. || They are selling their car. || Они продают свою машину.
+D: Hon glömde mitt namn. || Hon glömde sitt namn. || She forgot her name. || Она забыла своё имя.
+D: Han hittar inte mina glasögon. || Han hittar inte sina glasögon. || He can't find his glasses. || Он не может найти свои очки.
+D: Omar äter upp min lunch. || Omar äter upp sin lunch. || Omar eats up his lunch. || Омар съедает свой обед.
+L: Erik matar sin katt. || Whose cat? | Erik's own | another man's || Чей кот? | самого Эрика | другого мужчины
+L: Erik matar hans katt. || Whose cat? | another man's | Erik's own || Чей кот? | другого мужчины | самого Эрика
+L: Lena har tagit hennes nycklar. || Whose keys? | another woman's | Lena's own || Чьи ключи? | другой женщины | самой Лены
+L: Lena har tagit sina nycklar. || Whose keys? | Lena's own | another woman's || Чьи ключи? | самой Лены | другой женщины
+
+=== adj_def | The big cat | Определённое прилагательное
+T: a → the: en stor katt → <b>den</b> stor<b>a</b> katt<b>en</b>, ett rött hus → <b>det</b> röd<b>a</b> hus<b>et</b>. Three changes at once. || Неопределённое → определённое: en stor katt → <b>den</b> stor<b>a</b> katt<b>en</b>, ett rött hus → <b>det</b> röd<b>a</b> hus<b>et</b>. Три изменения сразу.
+I: Say the same with den, det or de. || Скажите то же самое с den, det или de.
+D: En stor katt. || Den stora katten. || The big cat. || Большой кот (тот самый).
+D: Ett rött hus. || Det röda huset. || The red house. || Красный дом (тот самый).
+D: En ny granne. || Den nya grannen. || The new neighbour. || Новый сосед (тот самый).
+D: Ett litet kök. || Det lilla köket. || The little kitchen. || Маленькая кухня (та самая).
+D: Gamla böcker. || De gamla böckerna. || The old books. || Старые книги (те самые).
+D: Ett svårt problem. || Det svåra problemet. || The difficult problem. || Трудная проблема (та самая).
+D: En trevlig kväll. || Den trevliga kvällen. || The pleasant evening. || Приятный вечер (тот самый).
+D: Nya regler. || De nya reglerna. || The new rules. || Новые правила (те самые).
+L: Hon köpte ett grönt hus. || Do we already know which house? | no, a green house | yes, the green house || Мы уже знаем, какой дом? | нет, какой-то зелёный | да, тот зелёный
+L: Hon köpte det gröna huset. || Do we already know which house? | yes, the green house | no, a green house || Мы уже знаем, какой дом? | да, тот зелёный | нет, какой-то зелёный
+L: Har du läst de nya böckerna? || Which books? | the new ones we know about | any new books || Какие книги? | те новые, о которых мы знаем | любые новые
+L: Har du läst några nya böcker? || Which books? | any new books | the new ones we know about || Какие книги? | любые новые | те новые, о которых мы знаем

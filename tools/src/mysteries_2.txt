@@ -1,0 +1,109 @@
+# Puzzle stories, part 2. The format is explained at the top of mysteries_1.txt.
+
+=== mys-klockan | 🗝️ | B1 | Lappen bakom tapeten | The note behind the wallpaper | Записка за обоями
+i: While renovating an old flat, Johan finds a note with a riddle from 1962. || Во время ремонта в старой квартире Юхан находит записку с загадкой 1962 года.
+@ A = M5 | Johan | Johan | Юхан
+@ B = F3 | Elsa | Elsa | Эльза
+Johan har köpt en gammal lägenhet i Göteborg. || Johan has bought an old flat in Gothenburg. || Юхан купил старую квартиру в Гётеборге.
+När han tar bort tapeten i hallen hittar han en gul lapp och en liten nyckel. || When he removes the wallpaper in the hall, he finds a yellow note and a small key. || Снимая обои в прихожей, он находит жёлтую записку и маленький ключ.
+A: Här står det: "Fråga den som aldrig går men har rätt två gånger om dagen." || It says here: "Ask the one who never goes but is right twice a day." || Здесь написано: «Спроси того, кто никогда не идёт, но прав два раза в день».
+Under texten står ett årtal, 1962. || Below the text there is a year, 1962. || Под текстом стоит год, 1962.
+? Vad hittade Johan? || En lapp och en nyckel || En klocka och ett brev || Pengar från 1962
+?? Vem eller vad går aldrig men har rätt två gånger om dagen? || En klocka som har stannat || En granne som är gammal || En tidning från 1962
+---
+Johan visar lappen för sin granne Elsa, som är åttio år. || Johan shows the note to his neighbour Elsa, who is eighty. || Юхан показывает записку соседке Эльзе, которой восемьдесят лет.
+B: Det är en klocka, förstås! En klocka som står stilla visar rätt tid två gånger om dagen. || It's a clock, of course! A clock that has stopped shows the right time twice a day. || Это часы, конечно! Стоящие часы показывают верное время два раза в день.
+B: Och i trapphuset hänger en som har stått stilla så länge jag har bott här. || And in the stairwell there is one that has stood still for as long as I have lived here. || А на лестнице висят часы, которые стоят всё время, что я здесь живу.
+De går ut och tittar. Klockan visar tio över tre. || They go out and look. The clock shows ten past three. || Они выходят посмотреть. Часы показывают десять минут четвёртого.
+? Vad visar klockan i trapphuset? || 3.10 || 2.50 || 10.03
+A: Tio över tre. Vad ska jag göra med det? || Ten past three. What am I supposed to do with that? || Десять минут четвёртого. И что мне с этим делать?
+?? Vad kan "tio över tre" betyda? || Numret 310 || Ett datum || En busstid
+---
+Elsa tänker en stund och pekar sedan nedåt. || Elsa thinks for a while and then points downwards. || Эльза немного думает, а потом показывает вниз.
+B: I källaren finns det gamla förråd, och alla har ett nummer. || In the basement there are old storage rooms, and they all have a number. || В подвале есть старые кладовки, и у каждой есть номер.
+De går ner med en ficklampa och hittar en dörr med numret 310. || They go down with a torch and find a door with the number 310. || Они спускаются с фонариком и находят дверь с номером 310.
+Den lilla nyckeln passar. || The small key fits. || Маленький ключ подходит.
+? Var ligger förrådet? || I källaren || På vinden || Bakom tapeten
+Där inne står en enda låda, och på den ligger ett tjockt lager damm. || Inside there is a single box, and on it lies a thick layer of dust. || Внутри стоит одна-единственная коробка, покрытая толстым слоем пыли.
+?? Vad finns i lådan? || Minnen från en kärlekshistoria || Stulna pengar || Ingenting
+---
+I lådan ligger ett fotografi av ett ungt par, två ringar och ett brev. || In the box there are a photograph of a young couple, two rings and a letter. || В коробке лежат фотография молодой пары, два кольца и письмо.
+A: "Kära Elsa! Om du löser min gåta vill jag gifta mig med dig. Din Gunnar." || "Dear Elsa! If you solve my riddle, I want to marry you. Yours, Gunnar." || «Дорогая Эльза! Если ты разгадаешь мою загадку, я хочу жениться на тебе. Твой Гуннар».
+Elsa sätter sig på golvet och skrattar och gråter på samma gång. || Elsa sits down on the floor and laughs and cries at the same time. || Эльза садится на пол и смеётся и плачет одновременно.
+B: Han frågade mig varje vecka om jag hade hittat lappen! Jag förstod aldrig vad han menade. || He asked me every week whether I had found the note! I never understood what he meant. || Он каждую неделю спрашивал, нашла ли я записку! Я так и не понимала, о чём он.
+? Vad förstod Elsa aldrig? || Vilken lapp Gunnar pratade om || Varför klockan stod stilla || Vem som ägde lägenheten
+A: Så ni gifte er aldrig? || So you never got married? || Так вы и не поженились?
+B: Jo då. Till slut friade jag själv. Han sitter där uppe och väntar på sitt kaffe. || Oh yes, we did. In the end I had to propose myself. He's sitting upstairs waiting for his coffee. || Поженились. В конце концов мне пришлось самой сделать предложение. Он сидит наверху и ждёт свой кофе.
+? Hur slutade det? || Elsa friade till Gunnar || Gunnar flyttade utomlands || De träffades aldrig igen
+W: Förklara gåtan med egna ord. || Klockan stod stilla på tio över tre. Det betydde att man skulle leta i förråd 310.
+
+=== mys-museet | 🔍 | B1 | Stölden på museet | The theft at the museum | Кража в музее
+i: A gold cup is stolen at night. The police look at the broken window and know who is lying. || Ночью украден золотой кубок. Полиция смотрит на разбитое окно и понимает, кто лжёт.
+@ A = F5 | kommissarien | the inspector | комиссар
+@ B = M1 | vakten | the guard | охранник
+@ C = F4 | städaren | the cleaner | уборщица
+I natt försvann en guldbägare från ett litet museum i Uppsala. || Last night a gold cup disappeared from a small museum in Uppsala. || Этой ночью из маленького музея в Уппсале пропал золотой кубок.
+Kommissarie Nilsson kommer dit klockan sju på morgonen. || Inspector Nilsson arrives at seven in the morning. || Комиссар Нильссон приезжает туда в семь утра.
+Vakten är blek och nervös. || The guard is pale and nervous. || Охранник бледен и нервничает.
+B: Jag hörde ett ljud klockan två. Tjuven slog sönder fönstret och tog sig in. || I heard a noise at two o'clock. The thief broke the window and got in. || В два часа я услышал шум. Вор разбил окно и залез внутрь.
+? Hur kom tjuven in, enligt vakten? || Genom fönstret || Genom dörren || Med en nyckel
+Kommissarien går ut i trädgården. I gräset under fönstret ligger massor av glas. || The inspector goes out into the garden. In the grass under the window lies a lot of glass. || Комиссар выходит в сад. В траве под окном лежит много осколков.
+?? Vad är det som inte stämmer? || Glaset ligger på fel sida || Det finns för lite glas || Fönstret är för litet
+---
+Kommissarien går in igen och tittar på golvet. Där finns nästan inget glas. || The inspector goes back in and looks at the floor. There is almost no glass there. || Комиссар возвращается внутрь и смотрит на пол. Там почти нет стекла.
+A: Om någon slår sönder ett fönster utifrån hamnar glaset inne i rummet. || If somebody breaks a window from the outside, the glass ends up inside the room. || Если разбить окно снаружи, осколки окажутся в комнате.
+A: Men här ligger glaset ute. || But here the glass is outside. || А здесь стекло лежит снаружи.
+? Var hamnar glaset om man slår utifrån? || Inne i rummet || Ute i gräset || På taket
+?? Vad betyder det? || Fönstret krossades inifrån || Tjuven hade en stege || Fönstret var redan trasigt
+---
+A: Fönstret krossades alltså inifrån, av någon som redan var här. || So the window was broken from the inside, by somebody who was already here. || Значит, окно разбили изнутри. Это сделал тот, кто уже был здесь.
+Två personer var i huset i natt: vakten och städaren. || Two people were in the building last night: the guard and the cleaner. || Ночью в здании были двое: охранник и уборщица.
+C: Jag slutade klockan ett. Larmet var på när jag gick, och koden har bara vakten. || I finished at one. The alarm was on when I left, and only the guard has the code. || Я закончила в час. Когда я уходила, сигнализация была включена, а код есть только у охранника.
+B: Larmet? Det gick aldrig i natt. Det måste vara trasigt. || The alarm? It never went off last night. It must be broken. || Сигнализация? Ночью она не сработала. Наверное, сломана.
+Kommissarien testar larmet. Det fungerar perfekt. || The inspector tests the alarm. It works perfectly. || Комиссар проверяет сигнализацию. Она прекрасно работает.
+? Vad visar testet? || Larmet är helt || Larmet är trasigt || Städaren har koden
+?? Vem tog bägaren? || Vakten || Städaren || En okänd tjuv
+---
+A: Bara en person kunde stänga av larmet. Var har du bägaren? || Only one person could turn off the alarm. Where is the cup? || Только один человек мог отключить сигнализацию. Где кубок?
+Vakten sätter sig och är tyst en lång stund. || The guard sits down and is silent for a long time. || Охранник садится и долго молчит.
+B: I mitt skåp. Jag har stora skulder, och jag trodde att ingen skulle märka något. || In my locker. I have big debts, and I thought nobody would notice anything. || В моём шкафчике. У меня большие долги, и я думал, что никто ничего не заметит.
+? Varför stal han bägaren? || Han hade skulder || Han var arg på chefen || Han samlade på guld
+B: Hur kunde du förstå det så snabbt? || How could you figure it out so quickly? || Как вы так быстро это поняли?
+A: Du berättade en bra historia. Men glaset berättade en annan. || You told a good story. But the glass told a different one. || Вы рассказали хорошую историю. Но стекло рассказало другую.
+W: Hur visste kommissarien att vakten ljög? || Glaset låg utanför fönstret. Därför måste någon ha slagit sönder det inifrån.
+
+=== mys-vasa | ⛵ | B2 | Varför sjönk Vasa? | Why did the Vasa sink? | Почему затонула «Васа»?
+i: A true story from Stockholm, 1628. || Правдивая история из Стокгольма, 1628 год.
+Den 10 augusti 1628 lämnade skeppet Vasa hamnen i Stockholm. || On 10 August 1628 the ship Vasa left the harbour in Stockholm. || 10 августа 1628 года корабль «Васа» вышел из гавани Стокгольма.
+Det var ett av världens mäktigaste krigsskepp, med 64 kanoner. || It was one of the world's most powerful warships, with 64 cannons. || Это был один из самых мощных военных кораблей мира, с шестьюдесятью четырьмя пушками.
+Vädret var fint, och massor av människor stod och tittade på. || The weather was fine, and lots of people stood watching. || Погода была хорошая, и на берегу стояло множество зрителей.
+Efter drygt en kilometer kom en vindpust, och skeppet lutade. || After just over a kilometre a gust of wind came, and the ship heeled over. || Примерно через километр налетел порыв ветра, и корабль накренился.
+Några minuter senare låg Vasa på havets botten. || A few minutes later the Vasa lay at the bottom of the sea. || Через несколько минут «Васа» лежала на дне моря.
+? Hur långt hann skeppet? || Lite mer än en kilometer || Till Tyskland || Hundra kilometer
+?? Varför sjönk skeppet? || Det var för tungt upptill || En fiende sköt på det || Det körde på en sten
+---
+Vinden var inte stark, och ingen hade skjutit. || The wind was not strong, and nobody had fired. || Ветер был несильный, и никто не стрелял.
+Felet fanns i själva skeppet: det var alldeles för tungt upptill. || The fault was in the ship itself: it was far too heavy at the top. || Ошибка была в самом корабле: он был слишком тяжёлым сверху.
+När det lutade rann vatten in genom de öppna kanonportarna. || When it heeled over, water poured in through the open gun ports. || Когда он накренился, вода хлынула в открытые пушечные порты.
+? Hur kom vattnet in? || Genom kanonportarna || Genom ett hål i botten || Från regnet
+?? Visste någon om problemet före resan? || Ja, man hade gjort ett test || Nej, ingen anade något || Ja, men bara fienden
+---
+Före resan hade man låtit trettio män springa fram och tillbaka över däcket. || Before the voyage, thirty men had been made to run back and forth across the deck. || Перед плаванием тридцать человек заставили бегать по палубе от борта к борту.
+Skeppet gungade så mycket att testet avbröts. || The ship rocked so much that the test was stopped. || Корабль так раскачался, что проверку прервали.
+Ändå fick Vasa segla, för kungen ville ha skeppet så snart som möjligt. || Even so, the Vasa was allowed to sail, because the king wanted the ship as soon as possible. || И всё же «Васе» разрешили плыть, потому что король хотел получить корабль как можно скорее.
+? Varför avbröts testet? || Skeppet gungade för mycket || Männen blev trötta || Kungen kom på besök
+?? Vem fick straffet efter olyckan? || Ingen || Kungen || Kaptenen
+---
+Det blev ett förhör, men ingen dömdes. || There was an inquiry, but nobody was convicted. || Было следствие, но никого не осудили.
+Mannen som hade byggt skeppet var redan död, och kungen hade själv godkänt måtten. || The man who had built the ship was already dead, and the king himself had approved the dimensions. || Мастер, построивший корабль, уже умер, а размеры одобрил сам король.
+I 333 år låg Vasa kvar i det kalla vattnet, och 1961 lyftes skeppet upp. || For 333 years the Vasa remained in the cold water, and in 1961 the ship was raised. || Триста тридцать три года «Васа» пролежала в холодной воде, а в 1961 году корабль подняли.
+Träet var nästan helt. || The wood was almost intact. || Дерево почти не пострадало.
+? Vad hände 1961? || Skeppet lyftes upp || Skeppet sjönk igen || Någon dömdes
+?? Varför hade träet inte försvunnit? || Skeppsmasken trivs inte i Östersjön || Träet var målat med guld || Fiskarna skyddade det
+---
+I de flesta hav äter en liten mussla, skeppsmasken, upp allt trä. || In most seas a small clam, the shipworm, eats up all the wood. || В большинстве морей всё дерево съедает маленький моллюск — корабельный червь.
+Men i Östersjön är vattnet för lite salt för den. || But in the Baltic Sea the water is not salty enough for it. || Но в Балтийском море вода для него недостаточно солёная.
+Därför kan man i dag gå runt ett nästan komplett skepp från 1600-talet. || That is why you can walk around an almost complete ship from the 17th century today. || Поэтому сегодня можно обойти вокруг почти целого корабля семнадцатого века.
+Vasa blev alltså ett misslyckande som krigsskepp men en succé som museum. || So the Vasa was a failure as a warship but a success as a museum. || Итак, как военный корабль «Васа» стала неудачей, зато как музей — успехом.
+? Varför finns skeppet kvar? || Vattnet är inte tillräckligt salt för skeppsmasken || Det låg bara några år i vattnet || Det byggdes av sten
+W: Varför sjönk Vasa, och varför finns skeppet kvar? Skriv två eller tre meningar. || Vasa sjönk eftersom det var för tungt upptill. Skeppet finns kvar eftersom skeppsmasken inte trivs i Östersjön.

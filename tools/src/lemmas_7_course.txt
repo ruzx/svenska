@@ -1,0 +1,18 @@
+# Words of the course page (tools/src/course_*.txt)
+kartong | n | en er | cardboard box | картонная коробка |
+tavla | n | en or | board; picture | доска; картина |
+stycken | n | ett =,, | pieces, items (when counting) | штук |
+torktumlare | n | en 0 | tumble dryer | сушильная машина |
+värme | n | en x | warmth, heat | тепло |
+stackare | n | en 0 | poor thing | бедняжка |
+räka | n | en or | prawn, shrimp | креветка |
+citron | n | en er | lemon | лимон |
+vikt | n | en er | weight | вес |
+styrelse | n | en r | board (of an association) | правление |
+tjock | adj |  | fat, thick | толстый |
+halsband | n | ett 0 | collar; necklace | ошейник; ожерелье |
+veterinär | n | en er | vet | ветеринар |
+kattunge | n | en ar | kitten | котёнок |
+skål | n | en ar | bowl; cheers! | миска; за здоровье! |
+jaså | intj |  | oh, is that so | вот как |
+tjugotre | num |  | twenty-three | двадцать три |

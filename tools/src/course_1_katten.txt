@@ -1,0 +1,220 @@
+# Course "Katten i trappan" (The cat on the stairs). Assimil-style lessons; all texts are original.  Guide: tools/COURSE.md
+# === number | level | grammar id | title sv | en | ru
+# Name: line || en || ru         N: line number | words | note en | note ru
+# X: sentence || en || ru        (exercise 1: understand)       F: sentence with [the word] || en || ru   (exercise 2: fill in)
+voices: Nadia=F1, Erik=M1, Lena=F5, Omar=M3, Gunilla=F3
+names: Professorn, Sigge, Gunilla
+fix: fråga = fraaga_v inf
+
+=== 1 | A2 | inversion | En ny granne | A new neighbour | Новая соседка
+Nadia: Hej! Är det du som bor här bredvid? || Hi! Are you the one who lives next door? || Привет! Это вы живёте рядом?
+Erik: Ja, det är jag. Jag heter Erik. || Yes, that's me. My name is Erik. || Да, это я. Меня зовут Эрик.
+Nadia: Nadia. Jag flyttade in igår. || Nadia. I moved in yesterday. || Надя. Я въехала вчера.
+Erik: Jaså, igår! Då har du säkert många kartonger kvar. || Oh, yesterday! Then you must have a lot of boxes left. || Вот как, вчера! Тогда у вас наверняка ещё много коробок.
+Nadia: Tjugotre. Just nu letar jag efter en kaffekopp. || Twenty-three. Right now I'm looking for a coffee cup. || Двадцать три. Прямо сейчас я ищу кофейную чашку.
+Erik: Den ligger alltid i den sista kartongen. || It's always in the last box. || Она всегда в последней коробке.
+Nadia: Får jag fråga en sak? Vems är katten? || May I ask you something? Whose cat is it? || Можно спросить? Чей это кот?
+Erik: Vilken katt? || What cat? || Какой кот?
+Nadia: Den stora röda katten som sitter i min soffa. || The big ginger cat that is sitting on my sofa. || Большой рыжий кот, который сидит на моём диване.
+Erik: I din soffa? Det är ju min katt! || On your sofa? But that's my cat! || На вашем диване? Так это же мой кот!
+Nadia: Hur kom han in i min lägenhet? || How did he get into my flat? || Как он попал в мою квартиру?
+Erik: Det vet jag inte. En dörr är inget problem för honom. || I don't know. A door is no problem for him. || Не знаю. Дверь для него не проблема.
+Nadia: Vad heter han? || What's his name? || Как его зовут?
+Erik: Professorn. Han tittar på folk som om de hade glömt sina läxor. || The Professor. He looks at people as if they had forgotten their homework. || Профессор. Он смотрит на людей так, будто они забыли сделать уроки.
+N: 1 | det är du som… | Swedish likes to put the important person first: <b>det är du som</b> bor här = you are the one who lives here. | Шведы любят выделять главное: <b>det är du som</b> bor här = «это ты здесь живёшь».
+N: 4 | Då har du… | Something else than the subject comes first (då), so the verb jumps in front of the subject: <b>då har du</b>. Line 5 does the same: <b>just nu letar jag</b>. | На первом месте не подлежащее (då), поэтому глагол стоит перед подлежащим: <b>då har du</b>. То же в строке 5: <b>just nu letar jag</b>.
+N: 5 | leta efter | Look <i>for</i> something: <b>leta efter</b>. Look <i>at</i> something: <b>titta på</b> (line 14). | Искать что-то: <b>leta efter</b>. Смотреть на что-то: <b>titta på</b> (строка 14).
+N: 9 | den stora röda katten | "The" is said twice when there is an adjective: <b>den</b> stora katt<b>en</b>. A ginger cat is simply <i>röd</i> in Swedish. | С прилагательным определённость выражена дважды: <b>den</b> stora katt<b>en</b>. Рыжий кот по-шведски просто <i>röd</i>.
+N: 10 | ju | <b>Ju</b> = "as you and I both know", or a small protest: but that's <i>my</i> cat! | <b>Ju</b> ≈ «ведь, же»: это же мой кот!
+X: Vems är den stora kartongen? || Whose is the big box? || Чья это большая коробка?
+X: Just nu bor jag hos en granne. || Right now I'm staying with a neighbour. || Сейчас я живу у соседа.
+X: Katten sitter alltid i den sista kartongen. || The cat always sits in the last box. || Кот всегда сидит в последней коробке.
+X: Det är Erik som letar efter sin katt. || It is Erik who is looking for his cat. || Это Эрик ищет своего кота.
+X: Igår flyttade vi in, och nu är koppen borta. || Yesterday we moved in, and now the cup is gone. || Вчера мы въехали, а теперь чашка пропала.
+F: Då [har] du säkert många kartonger kvar. || Then you must have a lot of boxes left. || Тогда у тебя наверняка ещё много коробок.
+F: Just nu letar jag [efter] en kopp. || Right now I'm looking for a cup. || Сейчас я ищу чашку.
+F: Den [stora] röda katten sitter i min soffa. || The big ginger cat is sitting on my sofa. || Большой рыжий кот сидит на моём диване.
+F: Jag [flyttade] in igår. || I moved in yesterday. || Я въехала вчера.
+F: En dörr är inget problem för [honom]. || A door is no problem for him. || Дверь для него не проблема.
+
+=== 2 | A2 | modal | Tvättstugan | The laundry room | Прачечная
+Lena: Ursäkta, har du bokat tvättstugan klockan åtta? || Excuse me, have you booked the laundry room for eight o'clock? || Извините, вы записались в прачечную на восемь?
+Nadia: Ja, det tror jag. Jag skrev mitt namn på listan. || Yes, I think so. I wrote my name on the list. || Думаю, да. Я написала своё имя в списке.
+Lena: Det räcker inte. Man måste också sätta sitt lås på tavlan. || That's not enough. You also have to put your lock on the board. || Этого мало. Нужно ещё повесить свой замок на доску.
+Nadia: Det visste jag inte. Får jag tvätta ändå? || I didn't know that. May I do my laundry anyway? || Я этого не знала. Можно мне всё-таки постирать?
+Lena: Idag får du det. Jag kan tvätta imorgon. || Today you may. I can do mine tomorrow. || Сегодня можно. Я могу постирать завтра.
+Nadia: Vad snällt av dig! Finns det fler regler? || How kind of you! Are there more rules? || Как мило с вашей стороны! А есть ещё правила?
+Lena: Elva stycken. De hänger på väggen. || Eleven of them. They are on the wall. || Одиннадцать штук. Они висят на стене.
+Nadia: Man får inte tvätta efter klockan tio. Man ska städa efter sig. || You may not do laundry after ten. You should clean up after yourself. || Нельзя стирать после десяти. Нужно убирать за собой.
+Lena: Den sista regeln har jag skrivit själv. || The last rule I wrote myself. || Последнее правило я написала сама.
+Nadia: Katter får inte sova i torktumlaren. || Cats must not sleep in the dryer. || Котам нельзя спать в сушилке.
+Lena: Han gillar värmen, stackaren. || He likes the warmth, poor thing. || Он любит тепло, бедняжка.
+Nadia: Vem då? Professorn? || Who? The Professor? || Кто? Профессор?
+Lena: Professorn? Nej, min katt. Han heter Sigge. || The Professor? No, my cat. His name is Sigge. || Профессор? Нет, мой кот. Его зовут Сигге.
+N: 3 | måste | <b>Måste</b> = have to, and the next verb has no <i>att</i>: man måste <b>sätta</b>. It is the same with <i>får, kan, ska, vill</i>. | <b>Måste</b> = нужно, должен; следующий глагол без <i>att</i>: man måste <b>sätta</b>. Так же после <i>får, kan, ska, vill</i>.
+N: 4 | får jag…? | <b>Får</b> = am allowed to. <b>Får inte</b> = must not. Be careful: <b>måste inte</b> is not a good way to forbid something. | <b>Får</b> = можно. <b>Får inte</b> = нельзя. Осторожно: для запрета <b>måste inte</b> не подходит.
+N: 6 | Vad snällt av dig! | <b>Vad</b> + adjective in the <i>ett</i>-form is a thank-you or a surprise: Vad snällt! Vad konstigt! | <b>Vad</b> + прилагательное в форме <i>ett</i>: благодарность или удивление: Vad snällt! Vad konstigt!
+N: 7 | elva stycken | Counting things without naming them: <b>elva stycken</b> = eleven of them. | Счёт без названия предмета: <b>elva stycken</b> = одиннадцать штук.
+N: 11 | stackaren | <b>Stackaren!</b> = poor thing! It works for people and for cats. | <b>Stackaren!</b> = бедняжка! Годится и для людей, и для котов.
+X: Får jag boka tvättstugan imorgon? || May I book the laundry room tomorrow? || Можно записаться в прачечную на завтра?
+X: Man får inte sova här. || You are not allowed to sleep here. || Здесь нельзя спать.
+X: Den här regeln visste jag inte om. || I didn't know about this rule. || Об этом правиле я не знала.
+X: Vad snällt av dig att städa! || How kind of you to clean! || Как мило, что ты убираешь!
+X: Listan hänger på väggen, och låset sitter på tavlan. || The list hangs on the wall, and the lock is on the board. || Список висит на стене, а замок — на доске.
+F: Man [måste] också sätta sitt lås på tavlan. || You also have to put your lock on the board. || Нужно ещё повесить свой замок на доску.
+F: Katter [får] inte sova i torktumlaren. || Cats must not sleep in the dryer. || Котам нельзя спать в сушилке.
+F: Vad [snällt] av dig! || How kind of you! || Как мило с твоей стороны!
+F: Jag kan [tvätta] imorgon. || I can do my laundry tomorrow. || Я могу постирать завтра.
+F: Reglerna [hänger] på väggen. || The rules are on the wall. || Правила висят на стене.
+
+=== 3 | A2 | perfect | Var är katten? | Where is the cat? | Где кот?
+Erik: Har du sett Professorn? || Have you seen the Professor? || Ты не видела Профессора?
+Nadia: Nej, inte idag. När såg du honom senast? || No, not today. When did you last see him? || Нет, сегодня нет. Когда ты видел его в последний раз?
+Erik: Igår kväll. Han åt sin middag och gick ut klockan sju. || Yesterday evening. He ate his dinner and went out at seven. || Вчера вечером. Он поужинал и ушёл в семь.
+Nadia: Har han varit borta så länge förut? || Has he been away this long before? || Он раньше пропадал так надолго?
+Erik: Aldrig. Han har alltid kommit hem till frukosten. || Never. He has always come home for breakfast. || Никогда. К завтраку он всегда возвращался.
+Nadia: Har du letat i källaren? || Have you looked in the basement? || Ты искал в подвале?
+Erik: Jag har letat överallt. Jag har till och med tittat i torktumlaren. || I've looked everywhere. I have even looked in the dryer. || Я искал везде. Я даже в сушилку заглянул.
+Nadia: Jag hörde något i natt. Det var någon i mitt kök. || I heard something last night. There was someone in my kitchen. || Ночью я что-то слышала. Кто-то был у меня на кухне.
+Erik: I ditt kök? Vad gjorde han där? || In your kitchen? What was he doing there? || У тебя на кухне? Что он там делал?
+Nadia: Jag hade glömt en räksmörgås på bordet. I morse låg bara citronen kvar. || I had forgotten a prawn sandwich on the table. This morning only the lemon was left. || Я забыла на столе бутерброд с креветками. Утром остался только лимон.
+Erik: Vilken tur! Då lever han. || What luck! Then he is alive. || Какое счастье! Значит, он жив.
+Nadia: Ja, och han har ätit bättre än jag. || Yes, and he has eaten better than I have. || Да, и поел он лучше, чем я.
+N: 1 | Har du sett…? | No time is mentioned, only the result matters, so perfect: <b>har sett</b>. | Время не названо, важен результат, поэтому перфект: <b>har sett</b>.
+N: 2 | När såg du…? | <i>När</i> asks for a time in the past, so the past tense: <b>såg</b>. <i>Igår</i> works the same way (line 3: <b>åt, gick</b>). | <i>När</i> спрашивает о моменте в прошлом, поэтому претерит: <b>såg</b>. Так же с <i>igår</i> (строка 3: <b>åt, gick</b>).
+N: 7 | till och med | <b>Till och med</b> = even. In writing often <i>t.o.m.</i> | <b>Till och med</b> = даже. На письме часто <i>t.o.m.</i>
+N: 8 | i natt | <b>I natt</b> is last night or tonight; the verb tells you which: jag <b>hörde</b> i natt / jag <b>ska sova</b> i natt. | <b>I natt</b> — прошлой или этой ночью; подсказывает глагол: jag <b>hörde</b> i natt / jag <b>ska sova</b> i natt.
+N: 10 | hade glömt | One step further back: first I forgot it (<b>hade glömt</b>), then the cat came. | Шаг ещё дальше в прошлое: сначала забыла (<b>hade glömt</b>), потом пришёл кот.
+X: Har du varit i källaren idag? || Have you been in the basement today? || Ты был сегодня в подвале?
+X: Igår kväll gick hon ut klockan åtta. || Yesterday evening she went out at eight. || Вчера вечером она ушла в восемь.
+X: Jag har aldrig sett en katt i en torktumlare. || I have never seen a cat in a dryer. || Я никогда не видел кота в сушилке.
+X: Någon har ätit min smörgås. || Someone has eaten my sandwich. || Кто-то съел мой бутерброд.
+X: När hörde du honom senast? || When did you last hear him? || Когда ты слышала его в последний раз?
+F: Har du [sett] Professorn? || Have you seen the Professor? || Ты не видел Профессора?
+F: Igår kväll [gick] han ut klockan sju. || Yesterday evening he went out at seven. || Вчера вечером он ушёл в семь.
+F: Han har alltid [kommit] hem till frukosten. || He has always come home for breakfast. || К завтраку он всегда возвращался.
+F: Jag [hade] glömt en smörgås på bordet. || I had forgotten a sandwich on the table. || Я забыла на столе бутерброд.
+F: Jag har till och [med] tittat i källaren. || I have even looked in the basement. || Я даже в подвал заглянул.
+
+=== 4 | B1 | subclause | Lappen på dörren | The note on the door | Записка на двери
+Nadia: Omar, titta! Det sitter en lapp på dörren. || Omar, look! There's a note on the door. || Омар, смотри! На двери записка.
+Omar: Läs högt, är du snäll. Jag har inte mina glasögon. || Read it aloud, please. I don't have my glasses. || Прочитай вслух, пожалуйста. Я без очков.
+Nadia: Jag vill bara säga att min katt inte får äta fisk. || I just want to say that my cat is not allowed to eat fish. || Хочу только сказать, что моему коту нельзя есть рыбу.
+Omar: Jaha. Vem har skrivit det? || I see. Who wrote that? || Так. Кто это написал?
+Nadia: Det står inget namn. Om han inte går ner i vikt måste jag prata med styrelsen. || There's no name. If he doesn't lose weight, I'll have to talk to the board. || Имени нет. Если он не похудеет, мне придётся поговорить с правлением.
+Omar: Med styrelsen! För att en katt är tjock? || With the board! Because a cat is fat? || С правлением! Из-за того, что кот толстый?
+Nadia: Jag förstår inte varför han aldrig är hungrig hemma. || I don't understand why he is never hungry at home. || Не понимаю, почему он дома никогда не голодный.
+Omar: Det gör jag. || I do. || А я понимаю.
+Nadia: Vad menar du? || What do you mean? || Что ты имеешь в виду?
+Omar: Jag menar att det kanske inte bara är kattens fel. || I mean that maybe it's not only the cat's fault. || Я имею в виду, что, может быть, виноват не только кот.
+Nadia: Omar! Har du gett honom fisk? || Omar! Have you given him fish? || Омар! Ты давал ему рыбу?
+Omar: Bara på fredagar. Han ser så ledsen ut när han inte får något. || Only on Fridays. He looks so sad when he doesn't get anything. || Только по пятницам. Он так грустно смотрит, когда ему ничего не дают.
+N: 1 | det sitter en lapp | Swedish things sit, stand and lie: a note on a door <b>sitter</b>, a text on paper <b>står</b> (line 5), a cup in a box <b>ligger</b>. | Вещи по-шведски сидят, стоят и лежат: записка на двери <b>sitter</b>, текст на бумаге <b>står</b> (строка 5), чашка в коробке <b>ligger</b>.
+N: 2 | är du snäll | <b>Är du snäll</b> after a request = please. | <b>Är du snäll</b> после просьбы = пожалуйста.
+N: 3 | att min katt inte får | In a subordinate clause (after <i>att, om, när, varför…</i>) <b>inte</b> stands before the verb: …att min katt <b>inte får</b>. Main clause: min katt <b>får inte</b>. | В придаточном (после <i>att, om, när, varför…</i>) <b>inte</b> стоит перед глаголом: …att min katt <b>inte får</b>. В главном: min katt <b>får inte</b>.
+N: 5 | måste jag | The whole if-clause is in first place, so the verb comes next: Om han inte går ner i vikt <b>måste jag</b>… | Всё придаточное занимает первое место, дальше сразу глагол: Om han inte går ner i vikt <b>måste jag</b>…
+N: 12 | ser … ut | <b>Se ut</b> = look, seem. The describing word stands in the middle: han <b>ser</b> ledsen <b>ut</b>. | <b>Se ut</b> = выглядеть. Прилагательное стоит в середине: han <b>ser</b> ledsen <b>ut</b>.
+X: Hon säger att hon inte har skrivit lappen. || She says that she hasn't written the note. || Она говорит, что не писала записку.
+X: Jag förstår inte varför du är ledsen. || I don't understand why you are sad. || Я не понимаю, почему ты грустишь.
+X: När han inte är hungrig ligger han i soffan. || When he isn't hungry, he lies on the sofa. || Когда он не голодный, он лежит на диване.
+X: Det är inte kattens fel att fisken är borta. || It's not the cat's fault that the fish is gone. || Кот не виноват, что рыба пропала.
+X: Du ser trött ut. Har du inte sovit? || You look tired. Haven't you slept? || Ты выглядишь уставшим. Ты не спал?
+F: Jag vill bara säga att min katt [inte] får äta fisk. || I just want to say that my cat is not allowed to eat fish. || Хочу только сказать, что моему коту нельзя есть рыбу.
+F: Jag förstår inte varför han [aldrig] är hungrig. || I don't understand why he is never hungry. || Не понимаю, почему он никогда не голодный.
+F: Det [står] inget namn på lappen. || There's no name on the note. || На записке нет имени.
+F: Han ser så ledsen [ut]. || He looks so sad. || Он так грустно выглядит.
+F: Om han inte äter måste [jag] ringa. || If he doesn't eat, I have to call. || Если он не будет есть, мне придётся позвонить.
+
+=== 5 | B1 | possessive | Två namn | Two names | Два имени
+Erik: Där är han! Kom, Professorn! || There he is! Come, Professor! || Вот он! Профессор, иди сюда!
+Lena: Förlåt, men det där är Sigge. Han är min. || Sorry, but that is Sigge. He's mine. || Простите, но это Сигге. Он мой.
+Erik: Din? Han har bott hos mig i fyra år! || Yours? He has lived with me for four years! || Ваш? Он живёт у меня четыре года!
+Lena: Hos mig har han bott i fem. || With me he has lived for five. || А у меня — пять.
+Erik: Han har sin egen stol i mitt kök. || He has his own chair in my kitchen. || У него есть собственный стул на моей кухне.
+Lena: Hos mig har han sin egen säng. || At my place he has his own bed. || А у меня — собственная кровать.
+Erik: Han äter sin frukost klockan sju, varje morgon. || He eats his breakfast at seven, every morning. || Он завтракает в семь, каждое утро.
+Lena: Och klockan åtta äter han sin frukost hos mig. || And at eight he eats his breakfast at my place. || А в восемь он завтракает у меня.
+Erik: Så det är du som tar av hans röda halsband! || So you're the one who takes off his red collar! || Так это вы снимаете с него красный ошейник!
+Lena: Det röda halsbandet är fult. Det blå passar honom bättre. || The red collar is ugly. The blue one suits him better. || Красный ошейник некрасивый. Синий ему больше идёт.
+Nadia: Får jag fråga var han sover? || May I ask where he sleeps? || Можно спросить, где он спит?
+Erik: Hos mig, så klart. || At my place, of course. || У меня, конечно.
+Lena: Nej, hos mig! || No, at mine! || Нет, у меня!
+Nadia: Vad konstigt. I natt sov han på min nya kudde. || How strange. Last night he slept on my new pillow. || Как странно. Этой ночью он спал на моей новой подушке.
+N: 3 | hos mig | <b>Hos</b> = at someone's home: hos mig, hos Lena, hos läkaren. | <b>Hos</b> = у кого-то: hos mig, hos Lena, hos läkaren.
+N: 3 | har bott i fyra år | He still lives there, so perfect: <b>har bott</b> i fyra år. With <i>bodde</i> it would be over. | Он всё ещё там живёт, поэтому перфект: <b>har bott</b> i fyra år. С <i>bodde</i> это было бы уже в прошлом.
+N: 5 | sin egen stol | <b>Sin</b> points back to the subject: <b>han</b> har <b>sin</b> stol = his own. | <b>Sin</b> (свой) указывает на подлежащее: <b>han</b> har <b>sin</b> stol = свой собственный.
+N: 9 | hans röda halsband | Here the subject is <i>du</i>, so the cat's collar is <b>hans</b>, not <i>sitt</i>. After <i>hans</i> the adjective ends in <b>-a</b> and the noun has no ending. | Здесь подлежащее — <i>du</i>, поэтому ошейник кота — <b>hans</b>, а не <i>sitt</i>. После <i>hans</i> прилагательное на <b>-a</b>, а существительное без артикля.
+N: 10 | det blå | The noun may be left out: <b>det blå</b> = the blue one. | Существительное можно опустить: <b>det blå</b> = синий (ошейник).
+X: Lena letar efter sin katt i mitt kök. || Lena is looking for her cat in my kitchen. || Лена ищет своего кота на моей кухне.
+X: Erik tar hans stol och sitter där hela kvällen. || Erik takes his chair (someone else's) and sits there all evening. || Эрик берёт его стул (чужой) и сидит там весь вечер.
+X: Den nya kudden passar bättre i soffan. || The new cushion looks better on the sofa. || Новая подушка лучше подходит к дивану.
+X: Jag har bott hos min syster i ett år. || I have lived with my sister for a year. || Я живу у сестры уже год.
+X: Vad konstigt! Hennes halsband är borta. || How strange! Her necklace is gone. || Как странно! Её ожерелье пропало.
+F: Han har [sin] egen stol i mitt kök. || He has his own chair in my kitchen. || У него есть собственный стул на моей кухне.
+F: Så det är du som tar av [hans] röda halsband! || So you're the one who takes off his red collar! || Так это ты снимаешь с него красный ошейник!
+F: Det [röda] halsbandet är fult. || The red collar is ugly. || Красный ошейник некрасивый.
+F: Han har [bott] hos mig i fyra år. || He has lived with me for four years. || Он живёт у меня четыре года.
+F: I natt sov han [på] min nya kudde. || Last night he slept on my new pillow. || Этой ночью он спал на моей новой подушке.
+
+=== 6 | B1 | indirect_q | Årsmötet | The annual meeting | Годовое собрание
+Lena: Då börjar vi årsmötet. Punkt ett är katten. || Let's start the annual meeting. Item one is the cat. || Начинаем годовое собрание. Пункт первый — кот.
+Omar: Jag undrar om vi verkligen måste börja med katten. || I wonder if we really have to begin with the cat. || Интересно, обязательно ли начинать с кота.
+Lena: Vi måste ta reda på vem som äger honom. || We have to find out who owns him. || Нам нужно выяснить, кто его хозяин.
+Erik: Jag kan berätta hur det började. Han satt utanför min dörr en kväll i november. || I can tell you how it began. He was sitting outside my door one evening in November. || Я могу рассказать, как это началось. Он сидел у моей двери ноябрьским вечером.
+Lena: Utanför min dörr satt han också. || He sat outside my door too. || У моей двери он тоже сидел.
+Nadia: Vet ni var han bodde före det? || Do you know where he lived before that? || А вы знаете, где он жил до этого?
+Omar: Nej, men veterinären kan se vem som har köpt honom. || No, but the vet can see who bought him. || Нет, но ветеринар может узнать, кто его купил.
+Nadia: Jag vet. Vi var där igår, katten och jag. || I know. We were there yesterday, the cat and I. || Я знаю. Мы были там вчера, кот и я.
+Erik: Och? Vad sa hon? || And? What did she say? || И? Что она сказала?
+Nadia: Hon sa att katten heter Gunilla. || She said that the cat's name is Gunilla. || Она сказала, что кота зовут Гунилла.
+Lena: Gunilla? || Gunilla? || Гунилла?
+Nadia: Och hon förklarade varför han är så tjock. Eller hon, menar jag. || And she explained why he is so fat. Or she, I mean. || И объяснила, почему он такой толстый. То есть она.
+Omar: Det är alltså inte mitt fel? || So it's not my fault? || Значит, это не моя вина?
+Nadia: Nej, Omar. Om tre veckor får vi kattungar. || No, Omar. In three weeks we'll have kittens. || Нет, Омар. Через три недели у нас будут котята.
+N: 2 | Jag undrar om… | A yes/no question inside another sentence begins with <b>om</b> (whether): Måste vi…? → Jag undrar <b>om vi måste</b>… | Общий вопрос внутри предложения начинается с <b>om</b> (ли): Måste vi…? → Jag undrar <b>om vi måste</b>…
+N: 3 | vem som äger | When the question word is itself the subject, Swedish adds <b>som</b>: Vem äger honom? → …vem <b>som</b> äger honom. | Если вопросительное слово само — подлежащее, добавляется <b>som</b>: Vem äger honom? → …vem <b>som</b> äger honom.
+N: 3 | ta reda på | <b>Ta reda på</b> = find out, on purpose. The stress is on <i>reda</i>. | <b>Ta reda på</b> = выяснить. Ударение на <i>reda</i>.
+N: 6 | var han bodde | No inversion inside: Var <b>bodde han</b>? → Vet ni var <b>han bodde</b>? | Внутри нет инверсии: Var <b>bodde han</b>? → Vet ni var <b>han bodde</b>?
+N: 14 | om tre veckor | <b>Om</b> tre veckor = in three weeks. The same little <i>om</i> as "if" and "whether", but with time it points to the future. | <b>Om</b> tre veckor = через три недели. То же слово <i>om</i>, но со временем оно указывает в будущее.
+X: Jag undrar vem som har skrivit lappen. || I wonder who wrote the note. || Интересно, кто написал записку.
+X: Vet du om hon kommer till mötet? || Do you know if she's coming to the meeting? || Ты не знаешь, придёт ли она на собрание?
+X: Vi måste ta reda på vad som har hänt. || We have to find out what has happened. || Нам нужно выяснить, что случилось.
+X: Hon förklarade hur man bokar tvättstugan. || She explained how to book the laundry room. || Она объяснила, как записаться в прачечную.
+X: Om två veckor flyttar min granne. || In two weeks my neighbour is moving. || Через две недели мой сосед переезжает.
+F: Jag undrar [om] vi verkligen måste börja med katten. || I wonder if we really have to begin with the cat. || Интересно, обязательно ли начинать с кота.
+F: Vi måste ta reda på vem [som] äger honom. || We have to find out who owns him. || Нам нужно выяснить, кто его хозяин.
+F: Vet ni var han [bodde] före det? || Do you know where he lived before that? || А вы знаете, где он жил до этого?
+F: Hon förklarade [varför] han är så tjock. || She explained why he is so fat. || Она объяснила, почему он такой толстый.
+F: [Om] tre veckor får vi kattungar. || In three weeks we'll have kittens. || Через три недели у нас будут котята.
+
+=== 7 | B1 | - | Repetition: Gunilla berättar | Review: Gunilla's story | Повторение: рассказывает Гунилла
+Gunilla: Jag heter Gunilla. Det är i alla fall mitt första namn. || My name is Gunilla. At least, that is my first name. || Меня зовут Гунилла. По крайней мере, это моё первое имя.
+Gunilla: Hos Erik heter jag Professorn, och hos Lena heter jag Sigge. || At Erik's my name is the Professor, and at Lena's my name is Sigge. || У Эрика меня зовут Профессор, а у Лены — Сигге.
+Gunilla: Varje morgon äter jag frukost klockan sju, och en gång till klockan åtta. || Every morning I eat breakfast at seven, and once more at eight. || Каждое утро я завтракаю в семь и ещё раз в восемь.
+Gunilla: På fredagar äter jag fisk hos Omar, som inte kan säga nej. || On Fridays I eat fish at Omar's, who can't say no. || По пятницам я ем рыбу у Омара, который не умеет отказывать.
+Gunilla: Människor är snälla, men de ser inte så mycket. || People are kind, but they don't see very much. || Люди добрые, но мало что замечают.
+Gunilla: Erik har aldrig frågat varför jag inte är hungrig. || Erik has never asked why I'm not hungry. || Эрик никогда не спрашивал, почему я не голодная.
+Gunilla: Lena skrev en lapp, men hon visste inte vem som skulle läsa den. || Lena wrote a note, but she didn't know who was going to read it. || Лена написала записку, но не знала, кто её прочитает.
+Gunilla: Nadia flyttade in för en månad sedan och har fortfarande tjugo kartonger kvar. || Nadia moved in a month ago and still has twenty boxes left. || Надя въехала месяц назад, и у неё до сих пор осталось двадцать коробок.
+Gunilla: I dem ska mina barn bo. || That is where my children will live. || В них будут жить мои дети.
+Gunilla: Om du undrar vem som äger mig är svaret enkelt. || If you wonder who owns me, the answer is simple. || Если тебе интересно, кто мой хозяин, ответ простой.
+Gunilla: Det är jag som äger dem. || I am the one who owns them. || Это я — их хозяйка.
+Gunilla: Tre trappor, tre skålar, tre namn har jag fått. || Three stairs, three bowls, three names have I got. || Три лестницы, три миски, три имени мне дали.
+Gunilla: Jag undrar om någon vet vart jag har gått. || I wonder if anyone knows where I've gone. || Интересно, знает ли кто, куда я ушла.
+Gunilla: På natten, när ingen kan se mig gå ut, || At night, when no one can see me go out, || Ночью, когда никто не видит, как я ухожу,
+Gunilla: då äter jag fisken tills fisken tar slut. || then I eat the fish till the fish has run out. || я ем рыбу, пока рыба не кончится.
+N: 3 | Varje morgon äter jag | <b>Verb second</b> (lesson 1): whatever comes first, the verb is next: Varje morgon <b>äter</b> jag. På fredagar <b>äter</b> jag. | <b>Глагол второй</b> (урок 1): что бы ни стояло первым, дальше глагол: Varje morgon <b>äter</b> jag. På fredagar <b>äter</b> jag.
+N: 6 | varför jag inte är | <b>Inte before the verb</b> in a subordinate clause (lesson 4). In line 5, a main clause, it comes after: de ser <b>inte</b>. | <b>Inte перед глаголом</b> в придаточном (урок 4). В строке 5, в главном предложении, после: de ser <b>inte</b>.
+N: 6 | har frågat / skrev | <b>Perfect or past</b> (lesson 3): never in her whole life: <b>har</b> aldrig <b>frågat</b>. Once, at one moment: <b>skrev</b> en lapp. | <b>Перфект или претерит</b> (урок 3): ни разу до сих пор: <b>har</b> aldrig <b>frågat</b>. Один раз, в один момент: <b>skrev</b> en lapp.
+N: 7 | vem som skulle läsa | <b>Som</b> when the question word is the subject (lesson 6). Look for it again in line 10. | <b>Som</b>, когда вопросительное слово — подлежащее (урок 6). Найдите его ещё раз в строке 10.
+N: 12 | fått / gått, ut / slut | The last four lines are a rhyme. Say it until you can do it without looking: it carries lessons 1, 4 and 6. | Последние четыре строки — стишок. Повторяйте, пока не получится наизусть: в нём уроки 1, 4 и 6.
+X: Hos Lena har jag min egen säng. || At Lena's I have my own bed. || У Лены у меня есть собственная кровать.
+X: Ingen vet varför katten inte är hungrig. || Nobody knows why the cat isn't hungry. || Никто не знает, почему кот не голодный.
+X: För en månad sedan flyttade jag hit. || A month ago I moved here. || Месяц назад я переехала сюда.
+X: Det är inte Erik som äger henne. || It isn't Erik who owns her. || Её хозяин — не Эрик.
+X: Man måste fråga om man inte förstår. || You have to ask if you don't understand. || Нужно спрашивать, если не понимаешь.
+F: Varje morgon [äter] jag frukost klockan sju. || Every morning I eat breakfast at seven. || Каждое утро я завтракаю в семь.
+F: Erik har aldrig frågat varför jag [inte] är hungrig. || Erik has never asked why I'm not hungry. || Эрик никогда не спрашивал, почему я не голодная.
+F: Hon visste inte vem [som] skulle läsa den. || She didn't know who was going to read it. || Она не знала, кто её прочитает.
+F: Nadia flyttade in för en månad [sedan]. || Nadia moved in a month ago. || Надя въехала месяц назад.
+F: Man [får] inte sova i torktumlaren. || You must not sleep in the dryer. || В сушилке спать нельзя.

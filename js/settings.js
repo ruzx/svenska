@@ -2,7 +2,7 @@
 import { loadData } from './core/data.js';
 import { model, pKnown, knownCount, resetModel, importModel, save } from './core/model.js';
 import { getSettings, saveSettings, store, today } from './core/storage.js';
-import { svVoices, say, unlock, setManifest } from './core/audio.js';
+import { svVoices, say, unlock, setManifest, sfx } from './core/audio.js';
 import { h } from './core/ui.js';
 import { t, applyI18n } from './i18n.js';
 import { registerSW } from './pwa.js';
@@ -69,6 +69,7 @@ function render(D) {
         : h('p', { class: 'muted small' }, t('noSvVoice')),
       h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.autoplay, onchange: (e) => saveSettings({ autoplay: e.target.checked }) }), h('span', {}, t('autoplay'))),
       h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.autoNext, onchange: (e) => saveSettings({ autoNext: e.target.checked }) }), h('span', {}, t('autoNext'))),
+      h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.fx, onchange: (e) => { saveSettings({ fx: e.target.checked }); sfx.ask(); } }), h('span', {}, t('fxSetting'))),
       h('p', { class: 'muted small' }, `Audio clips: ${D.has.s.size + D.has.t.size} sentences, ${D.has.w.size} words.`)),
     offline,
     h('section', { class: 'panel' },

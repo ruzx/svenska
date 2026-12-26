@@ -23,11 +23,12 @@ export function heard(state, id, rating) {
 }
 
 // ---------- which sentences
-const usable = (D) => (s) => hasEn(s.id) && D.has.s.has(s.id);
+const usable = (D) => (s) => hasEn(s.id) && (s.clip ? hasEn(s.clip.id) : D.has.s.has(s.id));
+const keyOf = (s) => s.clip || skey(s);              // sentences from the audiobook (js/book/shared.js) bring their own clip
 function dueSentences(D, state) {
   const now = Date.now(); const ok = usable(D);
   return Object.entries(state.sent).filter(([, x]) => x.due <= now).sort((a, b) => a[1].due - b[1].due)
-    .map(([id]) => D.S.get(id)).filter((s) => s && ok(s));
+    .map(([id]) => D.S.get(id) || D.book?.get(id)).filter((s) => s && ok(s));
 }
 /** Sentences for the learner's weak words and grammar (same choice as the phrase drills), each with its target. */
 function levelSentences(D, state, count, maxW = 13) {
@@ -61,7 +62,7 @@ export function storyList(D) {
 }
 
 // ---------- steps: {k: clip key} plays a clip, {gap: s} is a pause, {echo: x} a pause of x times the last Swedish clip
-const sv = (s, phase, extra) => ({ k: skey(s), phase, ...extra });
+const sv = (s, phase, extra) => ({ k: keyOf(s), phase, ...extra });
 const en = (s) => ({ k: { f: 'en', id: s.id }, phase: 'en' });
 const FIRST = {
   sentences: (s) => [en(s), { gap: 0.5 }, sv(s, 'listen'), { echo: 1, phase: 'repeat' }, sv(s, 'listen'), { echo: 1, phase: 'repeat' }],
@@ -198,7 +199,7 @@ export async function build(D, kind, { minutes, pause = 1, text, onProgress }) {
   }
   async function sentences(kind, limit, own) {
     const start = t; const cand = candidates(D, kind, (limit - start) / 60, own).filter((c) => !played.has(c.s.id));
-    const load = (c) => Promise.all([clip(skey(c.s)), clip({ f: 'en', id: c.s.id })]).then(() => true, () => false);
+    const load = (c) => Promise.all([clip(keyOf(c.s)), clip({ f: 'en', id: c.s.id })]).then(() => true, () => false);
     cand.forEach((c, i) => { c.ready = i < 12 ? load(c) : null; });
     const queue = [...cand]; let next = 12;
     while (queue.length && t < limit) {

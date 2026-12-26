@@ -56,7 +56,7 @@ tid | n | en er | appointment | запись (к врачу) |
 recept | n | ett 0 | prescription; recipe | рецепт |
 medicin | n | en er | medicine | лекарство |
 tablett | n | en er | tablet | таблетка |
-feber | n | en x | fever | температура, жар |
+feber | n | en =febern,febrar,febrarna | fever | температура, жар |
 förkylning | n | en ar | cold | простуда |
 ont | n | ett x | pain | боль |
 hälsa | n | en x | health | здоровье |
