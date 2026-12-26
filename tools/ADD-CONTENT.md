@@ -63,8 +63,8 @@ Tatoeba sentences per word are used, so that the recording does not take days.
 
 - `5_new_audio.bat --dry` only shows what would be recorded.
 - `5_new_audio.bat --more-english 500` also records English for 500 more Tatoeba sentences, so Listen can use them.
-- The recording works quietly, with half of the processor. `speed_full.bat` makes it faster and louder, for example at night; `speed_quiet.bat` makes it quiet again.
-  Both work while it is recording.
+- The recording works quietly, with half of the processor. `speed_full.bat` makes it faster and louder, for example at night; `speed_medium.bat`
+  is in between, `speed_quiet.bat` makes it quiet again. They work while it is recording.
 
 ## What is where
 
