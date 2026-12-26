@@ -31,7 +31,9 @@ if len(sys.argv) > 1:
     for p in load('sounds.json')['pairs']:
         en += [[f"p_{p['id']}_{k}", stop(gloss(p['en'][k]).rstrip('!').capitalize())] for k in (0, 1)]
     en += [['say_which', 'Which word do you hear?'], ['say_pairs', 'Listen to two similar words.'],
-           ['say_q', 'Now a few questions about the story.'], ['say_build', 'Say each sentence in Swedish.']]
+           ['mix_sentences', 'First, some sentences. Listen, and say them in Swedish.'], ['mix_mistakes', 'Now, a few things you got wrong lately.'],
+           ['mix_build', "Now, let's build longer sentences."], ['mix_story', 'Now, a short story.'], ['mix_shadow', 'Now, speak along with the voice.'],
+           ['mix_beat', 'And now, phrases with music.'], ['say_q', 'Now a few questions about the story.'], ['say_build', 'Say each sentence in Swedish.']]
     en += [[s['id'], s['en']] for s in load('sentences.json')]
     os.makedirs(sys.argv[1], exist_ok=True)
     for n, x in (('en', en), ('sv', sv), ('svm', svm)):

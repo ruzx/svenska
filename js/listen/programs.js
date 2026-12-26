@@ -114,14 +114,14 @@ function beatBlocks(D, state) {
 }
 const BLOCKS = { build: builderBlocks, sounds: soundBlocks, beat: beatBlocks };
 /** Which trainings have their recordings? */
-export const available = (D, kind) => (BLOCKS[kind] ? BLOCKS[kind](D, loadState()).length > 0 : true);
+export const available = (D, kind) => (BLOCKS[kind] ? BLOCKS[kind](D, loadState()).length > 0 : kind !== 'mix' || hasEn('mix_sentences'));
 
-/** Sentences of a session, most useful first. */
-export function candidates(D, kind, minutes) {
+/** Sentences of a session, most useful first. own: only real mistakes, nothing added when there are few. */
+export function candidates(D, kind, minutes, own = false) {
   const state = loadState(); const n = Math.ceil(minutes * (kind === 'shadow' ? 4 : 1.8)) + 4;
   if (kind === 'mistakes') {
-    const own = mistakes(D).slice(0, n); const ids = new Set(own.map((x) => x.s.id));
-    return own.length >= n ? own : [...own, ...levelSentences(D, state, n - own.length).filter((x) => !ids.has(x.s.id))];
+    const list = mistakes(D).slice(0, n); const ids = new Set(list.map((x) => x.s.id));
+    return own || list.length >= n ? list : [...list, ...levelSentences(D, state, n - list.length).filter((x) => !ids.has(x.s.id))];
   }
   if (kind === 'shadow') return levelSentences(D, state, n, 10);
   const due = dueSentences(D, state).slice(0, Math.round(n / 2)).map((s) => ({ s, target: null, review: true })); const ids = new Set(due.map((x) => x.s.id));
@@ -131,67 +131,99 @@ export function candidates(D, kind, minutes) {
   return out;
 }
 
-/** Loads clips and joins them. Returns {blob, segs: [{t, end, item, phase, slow, first}], items, dur}. */
+/** "Everything mixed": [training, share of the time, spoken link]. The phrases with music fill the rest and end the session. */
+function mixPlan(D, minutes) {
+  const long = minutes >= 10; const story = long && shortStory(D, minutes * 60 * 0.4);
+  const list = [['sentences', long ? 0.18 : 0.26, 'mix_sentences'], ['mistakes', long ? 0.09 : 0.17, 'mix_mistakes'],
+    ...(long ? [['build', minutes >= 20 ? 0.15 : 0.1, 'mix_build']] : []), ['sounds', minutes >= 20 ? 0.08 : 0.03, 'say_pairs'],
+    ...(story ? [['story', 0, 'mix_story', story]] : []), ['shadow', long ? 0.08 : 0.14, 'mix_shadow'], ['beat', 1, 'mix_beat']];
+  return list.filter(([k]) => available(D, k) && (k !== 'mistakes' || mistakes(D).length));
+}
+/** The best-fitting story that takes at most `max` seconds when played three times (the length is a guess from the text). */
+function shortStory(D, max) {
+  const guess = (x) => x.s.reduce((a, s) => a + s.sv.length * 0.068 * 4.3 + s.en.length * 0.055 + 3, 0) + 25;
+  const list = storyList(D).map((o) => ({ ...o, len: guess(o.x) })); const least = Math.min(...list.map((o) => o.heard));
+  return (list.find((o) => o.heard === least && o.len <= max) || list.find((o) => o.len <= max))?.x.id;
+}
+
+/** Loads clips and joins them. Returns {blob, segs: [{t, end, item, phase, slow, first, quiet}], items: [{s, kind, …}], dur}. */
 export async function build(D, kind, { minutes, pause = 1, text, onProgress }) {
-  const parts = []; const segs = []; const items = []; let t = 0; let lastSv = 2;
+  const parts = []; const segs = []; const items = []; let t = 0; let lastSv = 2; const total = minutes * 60; const played = new Set();
   const put = (frames, seg) => { parts.push(frames); const d = seconds(frames); segs.push({ t, end: t + d, ...seg }); t += d; };
+  const rest = (s, seg) => put(silence(s), { quiet: true, ...seg });
+  const progress = () => onProgress?.(Math.min(1, t / total));
   const run = async (steps, item, first, base = 0) => {
     for (const st of steps) {
       if (st.at !== undefined) { item = base + st.at; first = true; }
-      if (st.wait) { put(silence((seconds(await clip({ f: 'en', id: st.wait })) * 1.4 + 1.2) * pause), { item, phase: st.phase, first }); continue; }
+      if (st.wait) { rest((seconds(await clip({ f: 'en', id: st.wait })) * 1.4 + 1.2) * pause, { item, phase: st.phase, first }); continue; }
       if (st.k) { const f = await clip(st.k); if (st.k.f !== 'en' || st.k.id.startsWith('sv@')) lastSv = seconds(f); put(f, { item, phase: st.phase, slow: st.slow, first }); }
-      else put(silence((st.gap ?? st.echo * lastSv + (st.plus || 0.3)) * (st.phase ? pause : 1)), { item, phase: st.phase || segs[segs.length - 1]?.phase, first });
+      else rest((st.gap ?? st.echo * lastSv + (st.plus || 0.3)) * (st.phase ? pause : 1), { item, phase: st.phase || segs[segs.length - 1]?.phase, first });
       first = false;
     }
   };
-  put(silence(0.4), { item: -1, phase: 'listen' });
-  if (BLOCKS[kind]) {
-    const limit = minutes * 60;
+  // One training from now until about `limit` (seconds of the whole track).
+  async function blocks(kind, limit) {
+    const start = t; let n = 0;
     for (const b of BLOCKS[kind](D, loadState())) {
-      if (t > limit * 0.92) break;
+      if (n && t > start + (limit - start) * 0.92) break;
       try { await Promise.all(b.steps.filter((x) => x.k).map((x) => clip(x.k))); } catch (e) { console.warn('skipped', b.id, e); continue; }
-      const base = items.length; items.push(...b.items.map((x) => ({ ...x, id: b.id })));
-      await run(b.steps, base, true, base); put(silence(kind === 'beat' ? 0.024 : 1.2), { item: items.length - 1, phase: segs[segs.length - 1].phase });
-      onProgress?.(Math.min(1, t / limit));
+      const base = items.length; items.push(...b.items.map((x) => ({ ...x, id: b.id, kind }))); n++;
+      await run(b.steps, base, true, base); rest(kind === 'beat' ? 0.024 : 1.2, { item: items.length - 1, phase: segs[segs.length - 1].phase });
+      progress();
     }
-  } else if (kind === 'story') {
-    const limit = minutes * 60; const list = text ? [D.T.get(text)] : storyList(D).map((o) => o.x);
+  }
+  async function stories(limit, only) {
+    const start = t; const list = only ? [D.T.get(only)] : storyList(D).map((o) => o.x);
     for (const [k, x] of list.entries()) {
-      if (k && t > limit * 0.75) break;
-      const ss = textSentences(x); const at = items.length; items.push(...ss.map((s) => ({ s, text: x })));
+      if (k && t > start + (limit - start) * 0.75) break;
+      const ss = textSentences(x); const at = items.length; items.push(...ss.map((s) => ({ s, text: x, kind: 'story' })));
       try { await Promise.all(ss.flatMap((s) => [clip(skey(s)), clip({ f: 'en', id: s.id })])); } catch (e) { console.warn('story skipped', x.id, e); items.length = at; continue; }
       for (const [i, s] of ss.entries()) await run([sv(s, 'whole'), { gap: 0.45 }], at + i, true);
-      put(silence(1.2), { item: at, phase: 'whole' });
+      rest(1.2, { item: at, phase: 'whole' });
       for (const [i, s] of ss.entries()) await run([sv(s, 'listen'), { gap: 0.5 }, en(s), { gap: 0.5 }, sv(s, 'listen'), { echo: 1, phase: 'repeat' }], at + i, true);
-      put(silence(1), { item: at, phase: 'whole' });
+      rest(1, { item: at, phase: 'whole' });
       for (const [i, s] of ss.entries()) await run([sv(s, 'whole'), { gap: 0.45 }], at + i, true);
-      put(silence(1.5), { item: at + ss.length - 1, phase: 'whole' });
+      rest(1.5, { item: at + ss.length - 1, phase: 'whole' });
       const qs = x.q.map((q, i) => ({ q, id: `${x.id}_${i}` })).filter((o) => hasEn('sv@q_' + o.id) && hasEn('sv@a_' + o.id));
       if (qs.length && hasEn('say_q')) try {
         const base = items.length; const steps = [{ ...said('say_q'), at: 0 }, { gap: 0.8 }];
         qs.forEach((o, i) => steps.push({ ...extra('q_' + o.id, 'question'), at: 2 * i }, { gap: 3.5, phase: 'question' }, { ...extra('a_' + o.id, 'answer'), at: 2 * i + 1 }, { echo: 1, phase: 'repeat' }));
         await Promise.all(steps.filter((s) => s.k).map((s) => clip(s.k)));
-        items.push(...qs.flatMap((o) => [{ s: { sv: o.q.q }, text: x }, { s: { sv: o.q.a[0].toUpperCase() + o.q.a.slice(1), en: o.q.q }, text: x }]));
+        items.push(...qs.flatMap((o) => [{ s: { sv: o.q.q }, text: x, kind: 'story' }, { s: { sv: o.q.a[0].toUpperCase() + o.q.a.slice(1), en: o.q.q }, text: x, kind: 'story' }]));
         await run(steps, base, true, base);
       } catch (e) { console.warn('questions skipped', x.id, e); }
-      put(silence(1.5), { item: items.length - 1, phase: 'whole' });
-      onProgress?.(Math.min(1, t / limit));
+      rest(1.5, { item: items.length - 1, phase: 'whole' });
+      progress();
     }
-  } else {
-    const limit = minutes * 60; const cand = candidates(D, kind, minutes);
+  }
+  async function sentences(kind, limit, own) {
+    const start = t; const cand = candidates(D, kind, (limit - start) / 60, own).filter((c) => !played.has(c.s.id));
     const load = (c) => Promise.all([clip(skey(c.s)), clip({ f: 'en', id: c.s.id })]).then(() => true, () => false);
     cand.forEach((c, i) => { c.ready = i < 12 ? load(c) : null; });
     const queue = [...cand]; let next = 12;
     while (queue.length && t < limit) {
       if (next < cand.length) { cand[next].ready ??= load(cand[next]); next++; }
       let e = queue.shift();
-      if (!e.n && t > limit * 0.8) { const k = queue.findIndex((q) => q.n); if (k < 0) { if (items.length) break; } else e = queue.splice(k, 1)[0]; }   // no new sentences near the end
-      if (!e.n) { if (!(await (e.ready ??= load(e)))) continue; e.n = 0; e.item = items.length; items.push({ s: e.s, target: e.target, review: e.review }); }
+      if (!e.n && t > start + (limit - start) * 0.8) { const k = queue.findIndex((q) => q.n); if (k < 0) { if (items.length) break; } else e = queue.splice(k, 1)[0]; }   // no new sentences near the end
+      if (!e.n) { if (!(await (e.ready ??= load(e)))) continue; e.n = 0; e.item = items.length; items.push({ s: e.s, target: e.target, review: e.review, kind }); played.add(e.s.id); }
       await run(e.n || e.review ? AGAIN[kind](e.s, D, e.target) : FIRST[kind](e.s, D, e.target), e.item, true);
       if (e.n < GAPS.length - (kind === 'shadow' ? 2 : 0)) queue.splice(Math.min(GAPS[e.n] - 1, queue.length), 0, e);
-      e.n++; onProgress?.(Math.min(1, t / limit));
+      e.n++; progress();
     }
   }
-  put(silence(0.6), { item: Math.max(0, items.length - 1), phase: 'listen' });
+  const part = (k, limit, opt) => (BLOCKS[k] ? blocks(k, limit) : k === 'story' ? stories(limit, opt) : sentences(k, limit, opt));
+
+  rest(0.8, { item: -1, phase: 'listen' });
+  if (kind === 'mix') {
+    for (const [k, share, link, opt] of mixPlan(D, minutes)) {
+      const mark = [parts.length, segs.length, items.length, t];
+      if (hasEn(link)) try { items.push({ kind: k, s: { sv: '' }, link: k }); await run([{ ...said(link), phase: 'link', at: 0 }, { gap: 0.8 }], 0, true, items.length - 1); } catch (e) { console.warn('link', e); items.length = mark[2]; }
+      const n = items.length;
+      await part(k, share === 1 ? Math.max(total, t + 30) : t + share * total, k === 'mistakes' ? true : opt);
+      if (items.length === n) { [parts.length, segs.length, items.length, t] = mark; }        // nothing to play: without its announcement
+      else rest(0.8, { item: items.length - 1, phase: segs[segs.length - 1].phase });
+    }
+  } else await part(kind, total, kind === 'story' ? text : undefined);
+  rest(0.6, { item: Math.max(0, items.length - 1), phase: 'listen' });
   return { blob: toBlob(parts), segs, items, dur: t };
 }

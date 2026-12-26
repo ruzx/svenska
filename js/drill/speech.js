@@ -1,6 +1,7 @@
 // Speech helpers for the drill: L1 prompts via speechSynthesis, Swedish recognition via Web Speech API.
 // Everything has timeouts: a missing voice or recognizer must never hang a session.
 import { getSettings } from '../core/storage.js';
+import { micUsed } from '../core/audio.js';
 
 export const withTimeout = (p, ms) => Promise.race([Promise.resolve(p).catch(() => {}), new Promise((r) => setTimeout(r, ms))]);
 
@@ -34,7 +35,7 @@ export function listenSv(maxMs) {
   const result = new Promise((res) => {
     if (!SR) return res({ error: 'unsupported' });
     let done = false; let r;
-    const fin = (v) => { if (done) return; done = true; try { r.abort(); } catch { /* */ } res(v); };
+    const fin = (v) => { if (done) return; done = true; try { r.abort(); } catch { /* */ } micUsed(); res(v); };
     try {
       r = new SR(); r.lang = 'sv-SE'; r.interimResults = false; r.continuous = false; r.maxAlternatives = 4;
       r.onresult = (e) => fin({ alts: [...e.results[0]].map((a) => a.transcript) });

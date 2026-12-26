@@ -3,6 +3,7 @@ import { getSettings } from '../core/storage.js';
 const S = {
   en: {
     title: 'Listen', intro: 'For washing dishes, walking or commuting. Each session is one audio track, so it keeps playing when the screen is off.',
+    mix: 'Everything mixed', mixD: 'A bit of every training in one go, with a short announcement before each: sentences, mistakes, builder, sounds, a story, shadowing and music. In 5 minutes there is no room for the builder and the story.',
     sentences: 'Sentences', sentencesD: 'English, then Swedish twice. Later the English comes back and you say the Swedish first. Chosen from what is hard at your level.',
     mistakes: 'Your mistakes', mistakesD: 'The words and grammar you got wrong lately, in the same sentence or a new one.',
     mistakesN: '{n} to practise', mistakes0: 'None noted yet, so it uses your weakest words',
@@ -23,6 +24,7 @@ const S = {
   },
   ru: {
     title: 'Слушать', intro: 'Для мытья посуды, прогулки или дороги. Каждое занятие — одна звуковая дорожка, поэтому она играет и с выключенным экраном.',
+    mix: 'Всё вместе', mixD: 'Понемногу из каждой тренировки подряд, с коротким объявлением перед каждой: предложения, ошибки, конструктор, звуки, история, шэдоуинг и музыка. В 5 минут конструктор и история не помещаются.',
     sentences: 'Предложения', sentencesD: 'По-английски, затем дважды по-шведски. Позже звучит английский, и вы первым говорите по-шведски. Подобрано из того, что трудно на вашем уровне.',
     mistakes: 'Ваши ошибки', mistakesD: 'Слова и грамматика, где вы недавно ошиблись, в том же предложении или в новом.',
     mistakesN: 'К тренировке: {n}', mistakes0: 'Ошибок пока нет, поэтому берутся самые слабые слова',

@@ -15,11 +15,11 @@ import { silence, toBlob } from './mp3.js';
 registerSW(); applyI18n();
 const app = document.getElementById('app'); const bar = document.getElementById('bar');
 const Q = new URLSearchParams(location.search);
-const KINDS = [['sentences', '🔁'], ['mistakes', '🩹'], ['build', '🧱'], ['shadow', '👥'], ['story', '📖'], ['beat', '🎵'], ['sounds', '👂']];
+const KINDS = [['mix', '🔀'], ['sentences', '🔁'], ['mistakes', '🩹'], ['build', '🧱'], ['shadow', '👥'], ['story', '📖'], ['beat', '🎵'], ['sounds', '👂']];
 const RATED = new Set(['sentences', 'mistakes', 'shadow']);          // single sentences with their own schedule
 const HIDE = new Set(['en', 'sayIt', 'which', 'tip']);                 // the Swedish is hidden while you think
 const PAUSE = { short: 0.7, normal: 1, long: 1.5 };
-const audio = new Audio(); audio.preload = 'auto';
+const audio = new Audio(); audio.preload = 'auto'; audio.preservesPitch = true;
 let D; let run = null;
 
 // ---------- start screen
@@ -69,27 +69,31 @@ function player(P, track) {
   const hard = h('button', { class: 'btn', onclick: () => rate('hard') }, '👎 ' + T('hard')); const easy = h('button', { class: 'btn', onclick: () => rate('easy') }, '👍 ' + T('easy'));
   const speed = h('select', { 'aria-label': T('speed'), onchange: (e) => { P.speed = +e.target.value; const st = loadState(); st.prefs.speed = P.speed; saveState(st); applyRate(); } },
     [0.75, 0.9, 1, 1.15].map((v) => h('option', { value: v, selected: v === P.speed }, `${v}×`)));
-  const story = P.kind === 'story'; const plain = !RATED.has(P.kind);
+  const rated = (i) => i >= 0 && !items[i].link && RATED.has(items[i].kind);
+  const rateRow = h('div', { class: 'l-rate', hidden: !items.some((x, i) => rated(i)) }, hard, easy);
   app.replaceChildren(h('section', { class: 'card l-card' }, phase, en, sv),
     h('div', { class: 'l-ctl' }, h('button', { class: 'btn', title: T('back'), 'aria-label': T('back'), onclick: back }, '⏮'), playB, h('button', { class: 'btn', title: T('forward'), 'aria-label': T('forward'), onclick: forward }, '⏭')),
     h('div', { class: 'row center l-time' }, time, h('label', { class: 'l-speed' }, h('span', { class: 'muted small' }, T('speed')), speed)),
-    h('div', { class: 'l-rate', hidden: plain }, hard, easy),
+    rateRow,
     h('p', { class: 'muted small center' }, T('lock')),
     h('div', { class: 'l-save' }, h('a', { class: 'btn', id: 'save', download: `svenska-${P.kind}-${today()}.mp3`, href: url }, '⬇ ' + T('save', { mb: (track.blob.size / 1e6).toFixed(1) })), h('small', { class: 'muted' }, T('saveNote'))),
     h('p', { class: 'muted small center l-keys' }, T('keys')));
   Object.assign(r, { toggle, back, forward, rate, note });
   const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
-  function applyRate() { const want = P.speed * (segs[r.i].slow ? 0.8 : 1); if (Math.abs(audio.playbackRate - want) > 0.01) audio.playbackRate = want; }
+  // A change of speed is audible, so it happens in the pause before a slow sentence and not in its first word.
+  function applyRate() { const g = segs[r.i]; const want = P.speed * ((g.quiet && segs[r.i + 1] || g).slow ? 0.8 : 1); if (Math.abs(audio.playbackRate - want) > 0.01) audio.playbackRate = want; }
   function find(t) { let i = r.i; if (t < segs[i].t) i = 0; while (i < segs.length - 1 && t >= segs[i].end - 0.002) i++; return i; }
   const seekSeg = (i) => { audio.currentTime = segs[i].t + 0.003; update(); };
   /** first segment of the sentence that is playing now / of the next one */
   function from(i) { while (i > 0 && !segs[i].first) i--; return i; }
   function back() { const a = from(r.i); seekSeg(audio.currentTime - segs[a].t < 1.5 && a > 1 ? from(a - 1) : a); }
   function forward() { let i = r.i + 1; while (i < segs.length && !segs[i].first) i++; i < segs.length ? seekSeg(i) : finish(); }
-  function toggle() { audio.paused ? audio.play().catch(() => {}) : audio.pause(); }
+  function toggle() { audio.paused ? resume() : audio.pause(); }
+  /** After a longer pause Bluetooth headphones need a moment to wake up: go back a little, so that no word is lost. */
+  function resume() { if (r.pausedAt && Date.now() - r.pausedAt > 3000) audio.currentTime = Math.max(0, audio.currentTime - 0.8); audio.play().catch(() => {}); }
   function rate(v) {
-    const it = segs[r.i].item; if (plain || it < 0) return;
+    const it = segs[r.i].item; if (!rated(it)) return;
     r.rated.set(it, v); r.heard.add(it); (v === 'hard' ? hard : easy).textContent = '✓ ' + T('noted'); note();
     if (v === 'easy') forward();
   }
@@ -98,16 +102,16 @@ function player(P, track) {
     if (g.first && r.rated.get(g.item) === 'easy' && t - g.t < 1) { forward(); return; }      // marked easy: its later repeats are skipped
     applyRate();
     if (g.item !== r.item && g.item >= 0) {
-      r.item = g.item; const it = items[g.item]; closePopup();
+      r.item = g.item; const it = items[g.item]; closePopup(); hard.disabled = easy.disabled = !rated(g.item);
       en.textContent = (it.s.en && L1(it.s)) || '';
       sv.replaceChildren(it.s.tk ? sentenceEl(D, it.s, { sid: it.s.id }) : h('p', { class: 'sv', lang: 'sv' }, it.s.sv));
       if (it.more) sv.append(h('p', { class: 'l-more', lang: 'sv' }, it.more.sv), h('p', { class: 'l-en' }, L1(it.more)));
-      if (!plain) { hard.textContent = '👎 ' + T('hard'); easy.textContent = '👍 ' + T('easy'); }
-      if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: it.s.sv, artist: it.s.en || '', album: 'Svenska · ' + T(P.kind), artwork: [{ src: new URL('../../icons/icon-512.png', import.meta.url).href, sizes: '512x512', type: 'image/png' }] });
+      if (rated(g.item)) { hard.textContent = '👎 ' + T('hard'); easy.textContent = '👍 ' + T('easy'); }
+      if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: it.s.sv || T(it.kind), artist: it.s.en || '', album: 'Svenska · ' + T(P.kind), artwork: [{ src: new URL('../../icons/icon-512.png', import.meta.url).href, sizes: '512x512', type: 'image/png' }] });
     }
     const hide = HIDE.has(g.phase);
-    if (g.item >= 0 && !hide) r.heard.add(g.item);
-    phase.textContent = g.phase === 'tip' ? items[g.item].tip : T(g.phase); en.classList.toggle('wait', g.phase === 'which' || g.phase === 'tip'); phase.className = 'l-phase ' + g.phase;
+    if (g.item >= 0 && !hide && !items[g.item].link) r.heard.add(g.item);
+    phase.textContent = g.phase === 'tip' ? items[g.item].tip : T(g.phase === 'link' ? items[g.item].link : g.phase); en.classList.toggle('wait', g.phase === 'which' || g.phase === 'tip'); phase.className = 'l-phase ' + (g.phase === 'link' ? '' : g.phase);
     sv.classList.toggle('wait', hide);   // the Swedish appears when it is spoken
     time.textContent = `${mmss(t)} / ${mmss(track.dur)}`; bar.style.width = (100 * t) / track.dur + '%';
     if ('mediaSession' in navigator) try { navigator.mediaSession.setPositionState({ duration: track.dur, playbackRate: audio.playbackRate, position: Math.min(t, track.dur) }); } catch { /* */ }
@@ -116,16 +120,20 @@ function player(P, track) {
   function note() {
     if (r.t0) { r.played += (Date.now() - r.t0) / 1000; r.t0 = audio.paused ? 0 : Date.now(); }
     if (r.played - (r.counted || 0) >= 1) { addTime(r.played - (r.counted || 0)); r.counted = r.played; }
-    if (plain) { if (!story && r.heard.size) { const st = loadState(); for (const i of r.heard) st.last[items[i].id] = Date.now(); saveState(st); } return; }
     const st = loadState(); r.saved ??= new Map();
-    for (const i of r.heard) { const v = r.rated.get(i) || 'ok'; const id = items[i].s.id; if (r.saved.get(i) === v) continue;
+    for (const i of r.heard) {
+      if (!rated(i)) { if (items[i].id) st.last[items[i].id] = Date.now(); continue; }
+      const v = r.rated.get(i) || 'ok'; const id = items[i].s.id; if (r.saved.get(i) === v) continue;
       if (r.saved.has(i) && r.before.get(i)) st.sent[id] = r.before.get(i); else (r.before ??= new Map()).set(i, st.sent[id] || { n: 0 });
       heard(st, id, v === 'ok' ? null : v); r.saved.set(i, v); }
     saveState(st);
   }
   function finish() {
     if (r.over) return; r.over = true; audio.pause(); clearInterval(r.tick); note(); closePopup();
-    if (story) { const st = loadState(); const at = segs[r.i].item; const done = new Set(items.slice(0, audio.ended || at === items.length - 1 ? items.length : at).map((x) => x.text.id)); if (!audio.ended && at < items.length - 1) done.delete(items[at]?.text.id); for (const id of done) st.texts[id] = (st.texts[id] || 0) + 1; saveState(st); }
+    // a story counts as heard when the session went past its last line
+    const st = loadState(); const now = audio.ended ? items.length : segs[r.i].item + (segs[r.i].item === items.length - 1 ? 1 : 0);
+    for (const id of new Set(items.filter((x) => x.text).map((x) => x.text.id))) if (items.findLastIndex((x) => x.text?.id === id) < now) st.texts[id] = (st.texts[id] || 0) + 1;
+    saveState(st);
     const nHard = [...r.rated.values()].filter((v) => v === 'hard').length; bar.style.width = '100%';
     app.replaceChildren(h('section', { class: 'summary' }, h('h2', {}, '🎧 ' + T('done')),
       h('p', {}, T('doneN', { n: r.heard.size, m: Math.max(1, Math.round(r.played / 60)) })), nHard ? h('p', {}, T('hardN', { n: nHard })) : null,
@@ -133,10 +141,10 @@ function player(P, track) {
   }
   r.finish = finish;
   audio.onplay = () => { r.t0 = Date.now(); playB.textContent = '⏸'; playB.setAttribute('aria-label', T('pauseBtn')); clearInterval(r.tick); r.tick = setInterval(update, 150); };
-  audio.onpause = () => { if (r.over) return; note(); playB.textContent = '▶'; playB.setAttribute('aria-label', T('play')); clearInterval(r.tick); };
+  audio.onpause = () => { if (r.over) return; r.pausedAt = Date.now(); note(); playB.textContent = '▶'; playB.setAttribute('aria-label', T('play')); clearInterval(r.tick); };
   audio.ontimeupdate = () => { if (!r.over && run === r) update(); };
   audio.onended = finish;
-  if ('mediaSession' in navigator) for (const [a, f] of [['play', () => audio.play()], ['pause', () => audio.pause()], ['previoustrack', back], ['nexttrack', forward],
+  if ('mediaSession' in navigator) for (const [a, f] of [['play', resume], ['pause', () => audio.pause()], ['previoustrack', back], ['nexttrack', forward],
     ['seekto', (d) => { audio.currentTime = d.seekTime; update(); }]]) try { navigator.mediaSession.setActionHandler(a, f); } catch { /* not supported */ }
   audio.src = url; r.i = 0; update();
   audio.play().catch(() => { playB.textContent = '▶'; });        // refused: the learner taps play

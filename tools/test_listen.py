@@ -36,7 +36,7 @@ with sync_playwright() as p:
     if args.shots: os.makedirs(args.shots, exist_ok=True); g.screenshot(path=f'{args.shots}/start.png')
     kinds = g.evaluate("[...document.querySelectorAll('input[name=kind]')].map(x=>x.value)"); print('trainings shown:', kinds)
     for kind in kinds:
-        g.goto(URL + f'listen.html?kind={kind}'); g.wait_for_selector('#go'); g.locator('.l-opt', has_text='5 min').first.click(); g.click('#go')
+        g.goto(URL + f'listen.html?kind={kind}'); g.wait_for_selector('#go'); g.locator('.l-opt:has(input[name=len][value="5"])').click(); g.click('#go')
         g.wait_for_selector('.l-card', timeout=60000); g.wait_for_timeout(2500)
         with g.expect_download() as d: g.click('#save')
         f = f'{TMP}/{kind}.mp3'; d.value.save_as(f)

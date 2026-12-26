@@ -45,6 +45,7 @@ of one activity type, export/import of progress.
 
 | Training | What you hear |
 |---|---|
+| 🔀 Everything mixed | a bit of each training below, with a short spoken announcement before each (`mixPlan` in `programs.js`) |
 | 🔁 Sentences | English, a pause to say it, Swedish twice; the sentence comes back later in the session and on day 1, 3, 7, 14 and 30 |
 | 🩹 Your mistakes | the same, with the words and grammar points answered wrong lately in the other exercises |
 | 🧱 Sentence builder | a one-line grammar tip, then longer and longer sentences to say; starts with the weakest grammar point |
@@ -56,6 +57,9 @@ of one activity type, export/import of progress.
 - Sentences are picked like in the exercises: about at the learner's level, hard ones come back sooner.
 - **One session = one MP3 track**, joined in the browser from ready clips (`js/listen/mp3.js`), so nothing has to run between
   sentences while the screen is off. Lock-screen and headphone buttons skip or repeat. *Save as MP3* works in any player.
+- **Bluetooth**: headphones fall asleep between clips and lose the start of the next one. So the exercises (`js/core/audio.js`) play silence
+  after a clip and, when the output may be asleep or the microphone was just used, before it. The voice also waits for the "right answer"
+  tones. In Listen the speed changes only in pauses, and after a longer pause playback goes back 0.8 s.
 - English clips are packed: `audio/en/NN.mp3` with positions in `data/en.json`. A session fetches only the packs it needs. A sentence
   without an English clip is not used here, and a training without its clips is not shown.
 - Files: `js/listen/` (`programs.js` = what is played, `clips.js`, `mp3.js`, `listen.js` = the page), `tools/src/builders.txt`
