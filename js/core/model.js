@@ -57,8 +57,8 @@ export function item(D, key) {
 export function pKnown(D, key, now = Date.now()) {
   const it = model().items[key];
   if (it && it.card) return retrievability(it.card, now);
-  const b = it ? it.b : baseB(D, key);
-  return sig(SLOPE * (model().theta - b));
+  const b = it ? it.b : baseB(D, key); const p = sig(SLOPE * (model().theta - b));
+  return key[0] === 'l' && model().known?.ids[key.slice(2)] ? Math.max(p, 0.9) : p;      // in your list of known words (core/known.js)
 }
 /** Predicted probability of success on an activity for an item. */
 export function predict(D, key, act) {

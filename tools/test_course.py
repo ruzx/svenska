@@ -15,6 +15,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         p = self.path.split('?')[0]; body = None
         if p == '/data/audio.json' and recorded: a = load('data', 'audio.json'); a.setdefault('t', {}).update({c[0][2:]: '0' for c in clips if c[1] == 'sv'}); body = json.dumps(a).encode()
         elif p == '/data/en.json' and recorded: e = load('data', 'en.json'); e['packs'].append({'h': 'x', 'b': len(tone)}); e['clips'].update({c[0]: [len(e['packs']) - 1, 0, len(tone)] for c in clips if c[1] == 'en'}); body = json.dumps(e).encode()
+        elif p == '/data/audio.json': a = load('data', 'audio.json'); a['t'] = {k: v for k, v in a.get('t', {}).items() if not k.startswith('course-')}; body = json.dumps(a).encode()      # and at the end: that none is
         elif p.startswith('/audio/'): body = tone
         if body is None: return super().do_GET()
         self.send_response(200); self.send_header('Content-Length', str(len(body))); self.end_headers(); self.wfile.write(body)
@@ -27,7 +28,7 @@ def check(name, ok, info=''):
 with sync_playwright() as p:
     b = p.chromium.launch(**({'executable_path': args.chrome} if args.chrome else {}))
     g = b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block').new_page(); errors = []; g.set_default_timeout(15000)
-    g.on('pageerror', lambda e: errors.append(str(e))); g.on('response', lambda r: r.status > 399 and errors.append(f'{r.status} {r.url}')); g.on('console', lambda m: m.type == 'error' and errors.append(m.text))
+    g.on('pageerror', lambda e: errors.append(str(e))); g.on('response', lambda r: r.status > 399 and errors.append(f'{r.status} {r.url}')); g.on('console', lambda m: m.type == 'error' and not m.location.get('url', '').startswith('blob:') and errors.append(m.text))      # blob: = a sound that was cut off by the next click
     def shot(n):
         if args.shots: os.makedirs(args.shots, exist_ok=True); g.screenshot(path=f'{args.shots}/{n}.png')
     g.goto(URL + 'settings.html'); g.evaluate("localStorage.setItem('sv:test','1')")

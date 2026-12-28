@@ -19,7 +19,7 @@ for i, (written, fast) in enumerate(S):
     for k, text, voice, speed in (('a', written, 'F2', 1), ('b', fast, 'F2', 1.15), ('c', fast, 'M1', 1.15), ('d', fast, 'F4', 1.15)):
         x, _ = tts.synthesize(text, voice_style=tts.get_voice_style(voice), total_steps=16, speed=speed, lang='sv'); x = np.asarray(x, np.float32).reshape(-1); f = f'{i}{k}.mp3'
         subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(tts.sample_rate), '-ac', '1', '-i', '-', '-b:a', '64k', os.path.join(OUT, f)], input=x.tobytes(), check=True)
-        seg, _ = ear.transcribe(os.path.join(OUT, f), language='sv', beam_size=1); heard = ' '.join(s.text for s in seg).strip()
+        seg, _ = ear.transcribe(np.interp(np.arange(int(len(x) * 16000 / tts.sample_rate)) * tts.sample_rate / 16000, np.arange(len(x)), x).astype(np.float32), language='sv', beam_size=1); heard = ' '.join(s.text for s in seg).strip()
         q = max(difflib.SequenceMatcher(None, bare(heard), bare(t), False).ratio() for t in (written, fast))
         lines.append(f'{q:.2f} {voice} {len(x) / tts.sample_rate:.1f}s {text} | heard: {heard}'); print(lines[-1], flush=True)
         rows.append(f'<tr><td>{voice}</td><td>{html.escape(text)}</td><td><audio controls preload=none src="{f}"></audio></td><td>{html.escape(heard)}</td><td>{q:.2f}</td></tr>')

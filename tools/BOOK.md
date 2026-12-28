@@ -14,6 +14,9 @@ Open the page, press **Open files** and choose all files of the book at once (or
 The names must begin the same way. The files are kept in that browser only (on the phone: open them on the phone). A file longer than 25 minutes becomes several parts.
 Clearing the browser's data removes them, so keep the originals.
 
+**A video or another sound format** (for example `book.mp4` from YouTube, which is only a picture with sound): drag it onto `tools\my_book.bat`.
+It first makes `book.mp3` next to it (mono, 64 kbit/s), then the rest as below. Put `book.srt` (and `book.en.srt`) next to it with the same name.
+
 **No .srt?** Drag `book.mp3` onto `tools\my_book.bat`, or put it into `my-books` and double-click the script. It writes down the text with speech
 recognition, translates it, adds the English voice and makes `my-books\book\book.zip`. It runs by itself; the result is in `my-books\report.txt`.
 The computer translation has mistakes. If you have a `book.srt` or `book.en.srt` next to the MP3, it uses that.
@@ -29,6 +32,21 @@ The computer translation has mistakes. If you have a `book.srt` or `book.en.srt`
     ? question || right || wrong || wrong || question in English || right answer in English
 
 `my-books` is in `.gitignore`: books under copyright must never get into git or onto the site.
+
+## Words before the chapter, English during the story
+
+- **Words before** (on by default): up to 7 words of this part that the learner model thinks you probably do not know (`pKnown < 0.6`), the
+  ones that come often in the part first. Only words of the game's word list, and only those with a recording (the site's word clips, or the
+  `w <id>` clips that `my_book.bat` puts into `book.extra.mp3`). The choice is made again each time you start a part, from what you know then.
+- **English during the story** (off by default, on the book page under the chapters): a line with at least N new words (2, 3, 4 or 5) gets its
+  English after it, or before it. A "new" word is one of the word list with `pKnown < 0.5`, or a word in small letters that the game does not know
+  (words with a capital letter are taken as names). The English voice comes from `book.extra.mp3` (`e<n>` clips made by `my_book.bat`);
+  without it the browser's own English voice reads the line from `book.en.srt`. The number of such lines in the part is shown under the player.
+  For your own MP3 the story pauses at the end of the line, the English plays, the story goes on. "Next" during the English marks that line,
+  "previous" repeats the line with its English. For the site's book the English clips are part of the track.
+  A hard book (many words outside the word list) has many such lines: start with 4+ and go down when it feels easy.
+- A list of known words (Progress & settings → Words I already know, e.g. the AnkiMorphs "known morphs" .csv) makes both choices fit you better:
+  words of the game in it count as known, and its other forms are not counted as new in audiobook lines.
 
 ## The book of the site
 

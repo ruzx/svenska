@@ -52,10 +52,19 @@ function translate(ss, cues, lang) {
     if (best >= 0) ss[best][lang] = [ss[best][lang], q.text].filter(Boolean).join(' ');
   }
 }
+// forms the word list does not have (old, spoken or plural forms), and endings to try when a word is not found
+const ALIAS = { något: 'någon', några: 'någon', inga: 'ingen', inget: 'ingen', dessa: 'denna', detta: 'denna', sådana: 'sådan', sådant: 'sådan', sån: 'sådan', sånt: 'sådan', såna: 'sådan',
+  vilka: 'vilken', vilket: 'vilken', mina: 'min', dina: 'din', sina: 'sin', våra: 'vår', era: 'er', alla: 'all', dom: 'de', mej: 'jag', dej: 'du', sej: 'sig', mera: 'mer', ej: 'inte' };
+const END = ['arnas', 'ernas', 'ornas', 'arna', 'erna', 'orna', 'andes', 'ande', 'ende', 'ades', 'ade', 'ens', 'ets', 'na', 'en', 'et', 'ar', 'er', 'or', 'de', 'te', 'a', 's'];
+function find(D, w) {
+  const hit = D.F.get(w) || D.F.get(ALIAS[w]); if (hit) return hit;
+  for (const e of END) if (w.endsWith(e) && w.length - e.length >= 3) { const r = w.slice(0, -e.length); const x = D.F.get(r) || D.F.get(r + 'a') || D.F.get(r + 'e'); if (x) return x; }
+  return null;
+}
 /** Words of a sentence that the game knows, so they can be tapped: [from, to, word id, form, kind]. */
 export function tokens(D, sv) {
   return [...sv.matchAll(/[\p{L}]+(?:[-:][\p{L}]+)*/gu)].map((m) => {
-    const w = m[0].toLowerCase(); const hit = D.F.get(w) || (w.endsWith('s') && D.F.get(w.slice(0, -1)));
+    const w = m[0].toLowerCase(); const hit = find(D, w);
     const x = hit && [...hit].sort((a, b) => D.L.get(a.id).b - D.L.get(b.id).b)[0]; return [m.index, m.index + m[0].length, x?.id || null, x?.tag || '', x ? 'w' : 'unk'];
   });
 }
@@ -109,6 +118,8 @@ export async function ownSource(D, b, c) {
       for (const s of steps) { out.push(s.k ? await samples(s.k) : null); if (s.k) onProgress?.(++done / n); }        // one by one: a phone has little memory
       return lay(steps, out, length, quiet, wav);
     },
+    /** one clip as its own small WAV (the English of a line, played between the lines of your file) */
+    async one(k) { return wav([await samples(k)]); },
     story() {
       const segs = c.s.map((s, i) => ({ phase: 'story', i, first: true, t: s.t, end: c.s[i + 1]?.t ?? c.t1 }));
       if (segs[0].t > c.t0 + 0.05) segs.unshift({ phase: 'note', quiet: true, t: c.t0, end: segs[0].t });

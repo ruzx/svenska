@@ -344,4 +344,6 @@ if __name__ == '__main__':
              *(f"NOT recorded, the {'Swedish' if l == 'sv' else 'English'} voice could not start: {e}" for l, e in failed.items()),
              *([f'Copy of the old data: {os.path.relpath(saved, ROOT)}'] if saved else []), f'{unused} Tatoeba sentences have no English recording yet (--more-english 500 records some).']
     bad = report(W, res, lines, words); print('\n' + '\n'.join(lines)); print(f'{bad} clips to listen to: tools\\tts\\new_audio_report.html' if bad else 'All clips were understood by speech recognition.' if res else '')
-    print('\nNothing is published. Commit and push when you are happy with it.'); sys.exit(1 if failed else 0)
+    fin = os.path.join(HERE, 'finish.py')          # the last step: checks, version, tests; it waits until this run has ended and writes if the site is ready to push
+    if os.path.exists(fin): lock.close(); subprocess.run([sys.executable, fin, '--start'], stdout=subprocess.DEVNULL)
+    print('\nNothing is published. Whether the site is ready to push: tools\\tts\\new_audio_report.READY.txt (it opens when the last checks are done).'); sys.exit(1 if failed else 0)

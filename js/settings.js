@@ -9,6 +9,7 @@ import { registerSW } from './pwa.js';
 import { pathEl } from './path.js';
 import { offlinePanel } from './core/offline.js';
 import { loadEnglish } from './listen/clips.js';
+import { importKnown, removeKnown, knownInfo } from './core/known.js';
 
 registerSW(); applyI18n();
 const app = document.getElementById('app');
@@ -71,6 +72,7 @@ function render(D) {
       h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.autoNext, onchange: (e) => saveSettings({ autoNext: e.target.checked }) }), h('span', {}, t('autoNext'))),
       h('label', { class: 'field check' }, h('input', { type: 'checkbox', checked: st.fx, onchange: (e) => { saveSettings({ fx: e.target.checked }); sfx.ask(); } }), h('span', {}, t('fxSetting'))),
       h('p', { class: 'muted small' }, `Audio clips: ${D.has.s.size + D.has.t.size} sentences, ${D.has.w.size} words.`)),
+    knownPanel(D),
     offline,
     h('section', { class: 'panel' },
       h('div', { class: 'row wrap' },
@@ -85,6 +87,17 @@ function render(D) {
           h('li', {}, 'Sentences, texts and glosses written for this site: CC BY-SA 4.0. Voice clips: Piper (sv_SE NST voice) / Supertonic, generated offline.'),
           h('li', {}, 'Method: lexical coverage (Hu & Nation 2000; Nation 2006), FSRS spaced repetition, retrieval practice, narrow reading, shadowing — see README.md.')))),
   );
+}
+/** Words I already know: a list from elsewhere (AnkiMorphs "known morphs" .csv, or one word per line) */
+function knownPanel(D) {
+  const k = knownInfo(); const out = h('p', { class: 'small', id: 'knownInfo' }, k ? t('knownHave', { n: k.lemmas, f: k.forms, name: k.name || '', d: new Date(k.at).toLocaleDateString() }) : t('knownNone'));
+  const pick = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    try { const r = importKnown(D, await f.text(), f.name); alert(t('knownDone', { n: r.lemmas, f: r.forms })); render(D); } catch (err) { alert(String(err)); }
+  };
+  return h('section', { class: 'panel', id: 'known' }, h('h3', {}, t('knownH')), h('p', { class: 'muted small' }, t('knownD')), out,
+    h('div', { class: 'row wrap' }, h('label', { class: 'btn' }, '⬆ ' + t('knownImport'), h('input', { type: 'file', id: 'knownFile', accept: '.csv,.txt', hidden: true, onchange: pick })),
+      k ? h('button', { class: 'btn', id: 'knownRemove', onclick: () => { if (confirm(t('knownRemove') + '?')) { removeKnown(); render(D); } } }, t('knownRemove')) : null));
 }
 function exportP() {
   const data = { model: model(), settings: getSettings(), exported: new Date().toISOString(), app: 'svenska' };

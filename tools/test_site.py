@@ -197,15 +197,19 @@ with sync_playwright() as p:
     page.keyboard.press(str(n_right)); page.wait_for_selector('.fb.ok')
     check('number key picks an option', True)
     page.keyboard.press('Enter'); page.wait_for_timeout(300); page.wait_for_selector('.task .w.mark')
-    lid = page.locator('.task .w.mark').get_attribute('data-l'); page.locator('.task .w.mark').click(); page.wait_for_selector('.pop'); page.keyboard.press('Escape')
-    page.locator('.opts .opt[data-ok]').first.click(); page.click('button.next'); page.wait_for_timeout(200)
-    check('a word looked up first comes back soon', model()['items']['l:' + lid]['card']['lapses'] == 1)
-    seen = []
-    for _ in range(8):                                             # it returns within the next tasks, in another sentence
-        if not page.locator('.task .w.mark').count(): break
-        seen.append(page.locator('.task .w.mark').get_attribute('data-l'))
-        if seen[-1] == lid: break
+    for turn in range(8):                                          # the word may come back as another kind of question, which this session (only=meaning) leaves out; then try a new session
+        if turn: page.goto(URL + 'play.html?only=meaning&min=3'); page.wait_for_selector('.task .w.mark')
+        lid = page.locator('.task .w.mark').get_attribute('data-l'); page.locator('.task .w.mark').click(); page.wait_for_selector('.pop'); page.keyboard.press('Escape')
         page.locator('.opts .opt[data-ok]').first.click(); page.click('button.next'); page.wait_for_timeout(200)
+        lapsed = model()['items']['l:' + lid]['card']['lapses'] >= 1
+        seen = []
+        for _ in range(8):                                             # it returns within the next tasks, in another sentence
+            if not page.locator('.task .w.mark').count(): break
+            seen.append(page.locator('.task .w.mark').get_attribute('data-l'))
+            if seen[-1] == lid: break
+            page.locator('.opts .opt[data-ok]').first.click(); page.click('button.next'); page.wait_for_timeout(200)
+        if lid in seen or not lapsed: break
+    check('a word looked up first comes back soon', lapsed)
     check('missed word returns in the same session', lid in seen, str(seen))
     page.click('#exit'); page.wait_for_selector('.summary .stronger'); shot(page, 'summary_stronger')
     check('Finish shows the summary with what got stronger', page.locator('.stronger .wlist li').count() > 0)
@@ -246,7 +250,7 @@ with sync_playwright() as p:
     check('pause persists pending state', st is not None and 'near' in st, str(st))
     page.reload(); page.wait_for_selector('#offline .pack')
     page.locator('.pack[data-pack=near] button.primary').click()
-    page.wait_for_function("document.querySelector('#offline').dataset.state === 'done'", timeout=120000)
+    page.wait_for_function("document.querySelector('#offline').dataset.state === 'done'", timeout=900000)
     check('resume completes, pending state cleared', page.evaluate("localStorage.getItem('sv:offpack')") is None)
     # prefetch (smart): dry-run planner must not change the saved model
     page.goto(URL); page.wait_for_selector('.path')

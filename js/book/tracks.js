@@ -1,6 +1,7 @@
 // What is played around a chapter, as steps. A source (`src`) knows where the sound comes from: SITE = the packs of the site,
 // own.js = your own MP3. src.sv(i) … return a reference or null when there is no such recording; src.join(steps) makes one track.
 import { model, pKnown } from '../core/model.js';
+import { knownForm } from '../core/known.js';
 import { clip, hasEn } from '../listen/clips.js';
 import { silence, seconds, toBlob } from '../listen/mp3.js';
 
@@ -45,13 +46,27 @@ export function wordSteps(src, words) {
     ...words.flatMap((x) => [...sv(x, 'recall', true), { gap: 2.2 }, ...en(x), { gap: 0.8 }]),
     ...play(src.say('say_story'), { phase: 'note' }), { gap: 1.2 }];
 }
-/** The chapter from single clips (books of the site). i = number of the sentence. */
-export function storySteps(src, c, summaries) {
+/** Words of a line that are probably new to you: known to the game but pKnown < 0.5, or not in the game at all (names left out). */
+export function newWords(D, s) {
+  return s.tk.filter((t) => {
+    if (t[4] === 'w' && t[2]) return D.L.has(t[2]) && pKnown(D, 'l:' + t[2]) < 0.5;
+    const w = s.sv.slice(t[0], t[1]); return w.length > 2 && w === w.toLowerCase() && !knownForm(w);     // capitals: a name, or not sure
+  }).length;
+}
+/** "English during the story": the lines with at least `min` new words that have an English voice or text. → Set of i */
+export function helpLines(D, c, src, min) {
+  if (!min) return new Set();
+  return new Set(c.s.map((s, i) => i).filter((i) => (src.en(i) || (c.own && c.s[i].en)) && newWords(D, c.s[i]) >= min));
+}
+/** The chapter from single clips (books of the site). i = number of the sentence. help: lines with English before or after them. */
+export function storySteps(src, c, summaries, help = new Set(), where = 'after') {
   const at = new Map(c.parts.map((p, n) => [p.at, n]));
   return c.s.flatMap((_, i) => {
     const p = at.get(i); const st = [];
     if (p !== undefined) { if (i) st.push({ gap: 1.1 }); if (summaries && src.part(p)) st.push({ k: src.part(p), phase: 'part', p, first: true }, { gap: 0.9 }); }
-    return [...st, { k: src.sv(i), phase: 'story', i, first: true, swedish: true }, { gap: 0.4 }];
+    const en = help.has(i) && src.en(i) ? [{ k: src.en(i), phase: 'help', i }, { gap: 0.5 }] : [];
+    const line = [{ k: src.sv(i), phase: 'story', i, first: true, swedish: true }, { gap: 0.4 }];
+    return [...st, ...(where === 'before' ? [...en, ...line] : [...line, ...en])];
   }).concat({ gap: 1 });
 }
 /** Some sentences slowly, in English, at normal speed. */

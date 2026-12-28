@@ -3,7 +3,7 @@ Swedish clips are replaced by tones; the English packs are the real ones.
 
     pip install playwright && python -m playwright install chromium       (and ffmpeg)
     python tools/test_listen.py [--shots DIR] [--chrome PATH] [--out DIR] [--real]     --real: use the real Swedish clips too"""
-import argparse, http.server, json, os, socketserver, subprocess, tempfile, threading
+import argparse, re, http.server, json, os, socketserver, subprocess, tempfile, threading
 from playwright.sync_api import sync_playwright
 ap = argparse.ArgumentParser()
 for a in ('--shots', '--chrome', '--out'): ap.add_argument(a, default='')
@@ -48,7 +48,7 @@ with sync_playwright() as p:
             g.wait_for_timeout(1500); g.locator('.l-rate .btn').first.click(); g.wait_for_timeout(200)
         g.click('#exit'); g.wait_for_selector('.summary')
         warn = [x for x in subprocess.run(['ffmpeg', '-v', 'warning', '-i', f, '-f', 'null', '-'], capture_output=True, text=True).stderr.splitlines() if 'Estimating' not in x]
-        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
+        dur = [float(h) * 3600 + float(m) * 60 + float(x) for h, m, x in re.findall(r'time=(\d+):(\d+):([\d.]+)', subprocess.run(['ffmpeg', '-i', f, '-f', 'null', '-'], capture_output=True, text=True, encoding='utf-8', errors='replace').stderr)][-1]      # no ffprobe on G's PC
         check(kind + ' file is clean', not warn and 150 < dur < 480, (warn[:2], round(dur)))
     # one tap plays everything; the home screen button (listen.html?go=1) needs no tap, or shows one big button if the browser blocks sound
     was = g.evaluate("JSON.parse(localStorage.getItem('sv:listen')).prefs"); g.goto(URL + 'listen.html'); g.click('#all'); g.wait_for_selector('.l-card', timeout=60000); g.wait_for_timeout(2000)

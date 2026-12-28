@@ -2,6 +2,7 @@
 
     my_book.py book.mp3      makes what is missing next to it: book.srt (speech recognition), book.en.srt (computer translation, unless there is
                              a book.en.srt or book.ru.srt), book.extra.mp3/.srt (an English voice) and book.zip with everything
+    my_book.py book.mp4      the same for other sound or video files (.mp4 .m4a .m4b .webm .ogg .opus .wav .flac .mkv): first made into book.mp3
     my_book.py text.txt      reads a text aloud in Swedish and makes the same files (format: tools/BOOK.md)
     without a file           does all of my-books/ and my-books/src/ that is not done yet
     --no-voice               without the English voice (faster)
@@ -171,7 +172,18 @@ def write_down(mp3):
             if c and (re.search(r'[.!?…]["”»\')]*$', c[2]) or w.start - c[1] > 1.2 or (w.end - c[0] > 12 and c[2].endswith((',', ';', ':')))): cues.append(c); c = None
             c = [c[0], w.end, c[2] + t] if c else [w.start, w.end, t.lstrip()]
     return [tuple(x) for x in cues + ([c] if c else [])]
+OTHER = ('.mp4', '.m4a', '.m4b', '.webm', '.ogg', '.opus', '.wav', '.flac', '.mkv', '.aac')
+def to_mp3(path):
+    """Any sound or video file → book.mp3 next to it (mono, 64 kbit/s: speech needs no more; a picture in a video is dropped)."""
+    out = os.path.splitext(path)[0] + '.mp3'
+    if not os.path.exists(out):
+        import imageio_ffmpeg
+        log(f'{os.path.basename(path)}: making {os.path.basename(out)} (a few minutes for a long book)')
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-y', '-i', path, '-vn', '-ac', '1', '-ar', '24000', '-b:a', '64k', out + '.tmp.mp3'], check=True)
+        os.replace(out + '.tmp.mp3', out)
+    return out
 def from_mp3(path):
+    if path.lower().endswith(OTHER): path = to_mp3(path)
     name = os.path.splitext(os.path.basename(path))[0]; src = os.path.dirname(os.path.abspath(path)); folder = os.path.join(OUT, name); os.makedirs(folder, exist_ok=True); base = os.path.join(folder, name)
     for e in ('.mp3', '.srt', '.sv.srt', '.en.srt', '.ru.srt'):
         f = os.path.join(src, name + e)
@@ -192,7 +204,7 @@ def from_mp3(path):
     z = pack(folder, name); log(f"{name}: made {', '.join(made) or 'nothing new'}. Open this in the game: {z}")
 
 if __name__ == '__main__':
-    todo = args.files or [f for f in glob.glob(os.path.join(OUT, 'src', '*.txt')) + glob.glob(os.path.join(OUT, '*.mp3')) if not os.path.exists(os.path.join(OUT, os.path.splitext(os.path.basename(f))[0], os.path.splitext(os.path.basename(f))[0] + '.zip'))]
+    todo = args.files or [f for f in glob.glob(os.path.join(OUT, 'src', '*.txt')) + [f for f in glob.glob(os.path.join(OUT, '*.*')) if f.lower().endswith(('.mp3',) + OTHER) and not (f.lower().endswith(OTHER) and os.path.exists(os.path.splitext(f)[0] + '.mp3'))] if not os.path.exists(os.path.join(OUT, os.path.splitext(os.path.basename(f))[0], os.path.splitext(os.path.basename(f))[0] + '.zip'))]
     if not todo: log('Nothing to do. Put book.mp3 (and book.srt, book.en.srt if you have them) into my-books, or drag a file onto my_book.bat.')
     for f in todo:
         print(os.path.basename(f), flush=True)

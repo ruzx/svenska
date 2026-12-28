@@ -45,6 +45,16 @@ A conversation in `talks_*.txt` (you are always `J`, the voices are F1-F5 and M1
 A puzzle story in `mysteries_*.txt` has the same lines (without a letter the storyteller reads), and also `---` where a new part starts, `??` for a guess
 that the story answers later, and `W:` with a writing task at the end.
 
+## Is it ready to push?
+
+Open `tools\tts\new_audio_report.READY.txt`. Its first line says *svenska is READY TO PUSH* or what is missing.
+
+The PC writes it by itself after each recording: it checks every clip, sets the version, lists the files for the offline app and runs the page tests in
+a hidden Edge or Chrome. Nothing is published.
+
+**After a restart of the PC, or to check again after any change: double-click `tools\tts\6_record_and_finish.bat`.** It records what is still missing, goes on
+where it stopped, and does all the checks. You may close its window. It writes details in `tools\tts\work\finish.log`.
+
 ## If something is wrong
 
 - **"no translation for ..."**: learners cannot tap that word. Add it to a `lemmas_*.txt` file, or to `names.txt` if it is a name, and run again.

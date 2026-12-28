@@ -18,6 +18,13 @@ EN = json.dumps({'packs': [{'h': 'x', 'b': size}], 'clips': {i: [0, 0, size] for
 # a book of 40 min as 44.1 kHz stereo with a changing bit rate; lines of 2 cues; Latin-1 text; the translation has other times
 def st(t): return f'{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{t % 60:06.3f}'.replace('.', ',')
 tone(f'{TMP}/min bok.mp3', 2400, '-ac', '2', '-ar', '44100', '-q:a', '9')
+# a book with hard lines (even ones: three words the game does not know) and an English voice for them, as my_book.py makes it
+tone(f'{TMP}/svår bok.mp3', 60, '-ac', '1', '-ar', '24000', '-b:a', '48k')
+hard = [(n * 6 + .5, n * 6 + 4, 'Pojken såg en blorf snirp gnask.' if n % 2 == 0 else 'Pojken såg en katt.') for n in range(10)]
+open(f'{TMP}/svår bok.srt', 'w', encoding='utf-8').write('\n'.join(f'{k}\n{st(a)} --> {st(b)}\n{t}\n' for k, (a, b, t) in enumerate(hard, 1)))
+open(f'{TMP}/svår bok.en.srt', 'w', encoding='utf-8').write('\n'.join(f'{n + 1}\n{st(a)} --> {st(b)}\nEnglish {n}.\n' for n, (a, b, _) in enumerate(hard)))
+tone(f'{TMP}/svår bok.extra.mp3', 12, '-ac', '1', '-ar', '24000', '-b:a', '48k')
+open(f'{TMP}/svår bok.extra.srt', 'w', encoding='utf-8').write('\n'.join(f'{k + 1}\n{st(k * 2)} --> {st(k * 2 + 1.5)}\ne{n}\n' for k, n in enumerate(range(0, 10, 2))))
 sv = [x for n in range(400) for x in ((n * 6 + .5, n * 6 + 2, 'Pojken såg en gammal'), (n * 6 + 2, n * 6 + 4, f'spegel på väggen.'))]
 open(f'{TMP}/min bok.srt', 'w', encoding='latin-1').write('\n'.join(f'{k}\n{st(a)} --> {st(b)}\n{t}\n' for k, (a, b, t) in enumerate(sv, 1)))
 open(f'{TMP}/min bok.en.srt', 'w', encoding='utf-8').write('\n'.join(f'{n + 1}\n{st(n * 6 + .3)} --> {st(n * 6 + 4.2)}\nLine {n}: the boy saw an old mirror.\n' for n in range(400)))
@@ -45,7 +52,7 @@ with sync_playwright() as p:
     marks = lambda ch: g.evaluate("(id)=>JSON.parse(localStorage.getItem('sv:model')).book.ch[id].marks", ch)
     jump = lambda phase, i=None, d=1.8: (g.evaluate("([p,i,d])=>{const s=bookTest.run.track.segs.find(x=>x.phase===p&&(i==null||x.i===i));bookTest.audio.currentTime=s.t+Math.min(d,s.end-s.t-0.05)}", [phase, i, d]), g.wait_for_timeout(350))
     press = lambda k: (g.evaluate("(k)=>bookTest.run.media[k]()", k), g.wait_for_timeout(250))
-    until = lambda js, ms=20000: g.wait_for_function(js, timeout=ms)
+    until = lambda js, ms=20000: g.wait_for_function(js, timeout=ms, polling=100)
     # --- the book of the site
     g.locator(site + ' .go').click(); g.wait_for_selector('.l-card'); g.wait_for_timeout(1500)
     n = g.evaluate("new Set(bookTest.run.track.segs.filter(s=>s.x).map(s=>s.x.id)).size"); check('words before the chapter', 5 <= n <= 8, n)
@@ -88,6 +95,44 @@ with sync_playwright() as p:
         if st_()['stage'] == 'words': print('    words:', g.evaluate("[...new Set(bookTest.run.track.segs.filter(s=>s.x).map(s=>s.x.l))].join(', ')+' · '+Math.round(bookTest.run.track.dur)+' s'")); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.2"); until("bookTest.run.stage==='story'")
         jump('story', 12, 2); press('nexttrack'); shot('real-story'); until("bookTest.run.after"); g.wait_for_timeout(2500); g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.3"); until("bookTest.run.stage==='after'"); g.wait_for_timeout(800)
         ph = g.evaluate("bookTest.run.track.segs.filter(s=>!s.quiet).map(s=>s.phase+(s.i??''))"); check('  after it: English voice and questions', any(x.startswith('en') for x in ph) and 'question' in ph, ph); jump('en', None, .5); shot('real-after')
+    # --- English during the story
+    g.goto(URL + 'book.html'); g.wait_for_selector('#files', state='attached'); g.select_option('select[name=help]', '3')
+    g.set_input_files('#files', [f'{TMP}/svår bok.{e}' for e in ('mp3', 'srt', 'en.srt', 'extra.mp3', 'extra.srt')]); g.wait_for_selector('[data-book="own-svår-bok"]', timeout=30000)
+    hb = '[data-book="own-svår-bok"]'
+    def open_hard():
+        g.locator(hb + ' .go').click(); g.wait_for_selector('.l-card', timeout=30000); g.wait_for_timeout(500)
+        if st_()['stage'] == 'words': g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.2"); until("bookTest.run.stage==='story'")
+        g.wait_for_timeout(400)
+    open_hard(); hl = g.evaluate("[...bookTest.run.help].sort((a,b)=>a-b)"); check('help: the hard lines are found', hl == [0, 2, 4, 6, 8] and g.locator('#helpN').count() == 1, hl)
+    side = lambda: g.evaluate("(()=>{const r=bookTest.run;return {side:r.side&&r.side.i,main:bookTest.audio.paused,aside:!bookTest.aside.paused,t:+bookTest.audio.currentTime.toFixed(2),ph:document.querySelector('.l-phase').textContent,en:document.querySelector('.l-en').textContent}})()")
+    g.evaluate("bookTest.audio.currentTime=12.5+3.2"); until("bookTest.run.side&&bookTest.run.side.i===2", 5000); g.wait_for_timeout(300); x = side(); shot('help')
+    check('  after a hard line the story pauses and the English plays', x['side'] == 2 and x['main'] and x['aside'] and 'English 2' in x['en'], x)
+    until("!bookTest.run.side&&!bookTest.audio.paused", 6000); x = side(); check('  then the story goes on where it stopped', 15.9 <= x['t'] < 17.5, x)
+    g.evaluate("bookTest.audio.currentTime=18.5+2"); g.wait_for_timeout(1200); check('  an easy line gets none', side()['side'] is None)
+    g.evaluate("bookTest.audio.currentTime=24.5+3.2"); until("bookTest.run.side&&bookTest.run.side.i===4", 5000); press('nexttrack')
+    check('  "next" during the English marks that line', 4 in marks('own-svår-bok-1'), marks('own-svår-bok-1'))
+    until("!bookTest.run.side&&!bookTest.audio.paused", 6000); g.evaluate("bookTest.run.back()"); g.wait_for_timeout(300); until("bookTest.run.side&&bookTest.run.side.i===4", 5000)
+    check('  "previous" repeats the line, with its English again', True); g.click('#exit'); g.wait_for_selector('.summary'); g.locator('.summary .btn.primary').click()
+    g.wait_for_selector(hb); g.select_option('select[name=helpAt]', 'before'); g.locator(hb + ' .go').click(); g.wait_for_selector('.l-card', timeout=30000); g.wait_for_timeout(500)
+    if st_()['stage'] == 'words': g.evaluate("bookTest.audio.currentTime=bookTest.run.track.dur-0.2"); until("bookTest.run.stage==='story'")
+    until("!bookTest.run.side&&!bookTest.audio.paused", 6000); g.evaluate("bookTest.audio.currentTime=36.5-1"); until("bookTest.run.side&&bookTest.run.side.i===6", 5000); x = side(); check('  "before": the English comes before the line (the first line too)', x['t'] < 36.5, x)
+    g.click('#exit'); g.wait_for_selector('.summary'); g.locator('.summary .btn.primary').click(); g.wait_for_selector(hb); r = g.locator(hb + ' > .link'); r.click(); r.click(); g.wait_for_timeout(600)
+    g.select_option('select[name=helpAt]', 'after'); g.set_input_files('#files', [f'{TMP}/svår bok.{e}' for e in ('mp3', 'srt', 'en.srt')]); g.wait_for_selector(hb, timeout=30000); open_hard()
+    g.evaluate("bookTest.audio.currentTime=12.5+3.2"); until("bookTest.run.helped.has(2)", 5000); until("!bookTest.run.side&&!bookTest.audio.paused", 12000)
+    check('  without an English voice file: the browser voice (or nothing), then the story goes on', 15.9 <= side()['t'] < 18, side())
+    g.click('#exit'); g.wait_for_selector('.summary'); g.locator('.summary .btn.primary').click(); g.wait_for_selector(hb); r = g.locator(hb + ' > .link'); r.click(); r.click(); g.wait_for_timeout(600)
+    # the book of the site: the English clips go into the track
+    g.select_option('select[name=help]', '2'); g.select_option('select[name=helpAt]', 'after'); g.locator(site + ' .go').click(); g.wait_for_selector('.l-card'); g.wait_for_timeout(1500)
+    ph = g.evaluate("bookTest.run.track.segs.filter(s=>s.phase==='story'||s.phase==='help'&&!s.quiet).map(s=>s.phase[0]+s.i)")
+    hs = [p for p in ph if p[0] == 'h']; check('  site book: English clips after the hard lines', hs and all(ph[ph.index(p) - 1] == 's' + p[1:] for p in hs), f'{len(hs)} of {ph.count("s" + "") or len([p for p in ph if p[0]=="s"])}')
+    g.click('#exit'); g.wait_for_selector('.summary'); g.locator('.summary .btn.primary').click(); g.wait_for_selector(site); g.select_option('select[name=help]', '0')
     g.goto(URL + 'book.html'); g.wait_for_selector('[data-book="own-min-bok"]'); r = g.locator('[data-book="own-min-bok"] > .link'); r.click(); r.click(); g.wait_for_timeout(600); check('own book removed', g.locator('[data-book="own-min-bok"]').count() == 0)
+    # --- a list of known words (settings): known lemmas and other forms
+    open(f'{TMP}/known.csv', 'w', encoding='utf-8').write('Morph-Lemma,Morph-Inflection\nbil,bilen\nblorf,blorf\nhello,hello\n')
+    g.on('dialog', lambda d: d.accept()); g.goto(URL + 'settings.html'); g.wait_for_selector('#knownFile', state='attached'); g.set_input_files('#knownFile', f'{TMP}/known.csv'); g.wait_for_timeout(800)
+    k = g.locator('#knownInfo').inner_text(); check('known words: imported', '1 words of the game' in k and '4 forms' in k, k)
+    x = g.evaluate("(async()=>{const {loadData}=await import('./js/core/data.js');const M=await import('./js/core/model.js');const tr=await import('./js/book/tracks.js');const own=await import('./js/book/own.js');const D=await loadData();const s={sv:'Pojken såg en blorf snirp gnask.'};s.tk=own.tokens(D,s.sv);return [M.pKnown(D,'l:bil_n'),tr.newWords(D,s)]})()")
+    check('  a known lemma is known, a known form is not new', x[0] >= 0.9 and x[1] == 2, x)
+    g.click('#knownRemove'); g.wait_for_timeout(400); check('  and the list can be removed', g.locator('#knownRemove').count() == 0)
     check('no errors', not errors, errors[:4]); b.close()
 print('ALL PASSED' if not fails else f'{fails} FAILED'); raise SystemExit(bool(fails))

@@ -54,7 +54,14 @@ exercises, and days later say it yourself), plus **grammar by ear**: hear a sent
 **Audiobook** (`book.html`) is for longer listening: a minute of words before the chapter, then the story without interruptions, where you only mark
 the places you did not follow ("next" on the headphones), then those places slowly with English, and questions. Good lines return on later days.
 It has chapter 1 of *Nils Holgersson* (Selma Lagerlöf, public domain) and opens **your own books** from your device: `book.mp3` + `book.srt` +
-`book.en.srt`. Those stay in the browser and are never uploaded. Guide: `tools/BOOK.md`. Test: `python tools/test_book.py`.
+`book.en.srt`. Those stay in the browser and are never uploaded. Optional **English during the story**: lines with 2+/3+/4+/5+ words that the
+learner model thinks are new get their English voiced right after (or before) them, so there are fewer as you learn.
+Guide: `tools/BOOK.md`. Test: `python tools/test_book.py`.
+
+**Words I already know** (Progress & settings): import a list of words you understand from elsewhere, for example the "known morphs" .csv of
+the Anki add-on AnkiMorphs (`Morph-Lemma,Morph-Inflection`), or a .txt with one word per line; other languages in it do no harm. Words of the
+game in the list start as known (`pKnown` at least 0.9 until they are practised, `js/core/known.js`); all forms in it also count as known in
+audiobook lines ("English during the story" and the words before a chapter). The list is part of the learner model, so Export keeps it.
 
 **Listen** (`listen.html`) is the hands-free part: 5–30 minutes to play while washing dishes or walking.
 

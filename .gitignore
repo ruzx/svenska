@@ -9,3 +9,4 @@ tools/tts/last_voice.json
 tools/cache/
 *.wav
 my-books/
+.backup/

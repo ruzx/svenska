@@ -32,8 +32,12 @@ with sync_playwright() as p:
     g.wait_for_timeout(5000); g.goto(URL); g.wait_for_selector('.path'); keys, _ = state(g); check('old version is installed', old in keys, str(keys))
     current[0] = ROOT; g.close(); g = tab(); g.goto(URL)
     try: g.wait_for_selector('.newver', timeout=6000)
-    except Exception: g.goto('about:blank'); g.goto(URL); g.wait_for_selector('.newver', timeout=6000)
-    g.click('.newver button'); g.wait_for_timeout(3000); g.wait_for_selector('.path')
+    except Exception:
+        g.goto('about:blank'); g.goto(URL)
+        try: g.wait_for_selector('.newver', timeout=6000)
+        except Exception: print('the note was not shown: the browser installed the update by itself while no page was open')      # checked below
+    if g.locator('.newver').count(): g.click('.newver button')
+    g.wait_for_timeout(3000); g.wait_for_selector('.path')
     keys, s = state(g); check('update is installed', new in keys and old not in keys, str(keys)); check('progress is kept after the update', s == 20)
     f = os.path.join(OLD, 'sw.js'); text = open(f, encoding='utf-8').read(); back = 'svenska-core-v9999'
     open(f, 'w', encoding='utf-8').write(text.replace(old, back)); current[0] = OLD       # what "git revert" and list_files.py give
