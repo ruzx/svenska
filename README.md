@@ -55,7 +55,8 @@ exercises, and days later say it yourself), plus **grammar by ear**: hear a sent
 the places you did not follow ("next" on the headphones), then those places slowly with English, and questions. Good lines return on later days.
 It has chapter 1 of *Nils Holgersson* (Selma Lagerlöf, public domain) and opens **your own books** from your device: `book.mp3` + `book.srt` +
 `book.en.srt`. Those stay in the browser and are never uploaded. Optional **English during the story**: lines with 2+/3+/4+/5+ words that the
-learner model thinks are new get their English voiced right after (or before) them, so there are fewer as you learn.
+learner model thinks are new get their English voiced right after (or before) them, so there are fewer as you learn (own speed for the
+English). **Reading mode** (📖) shows the text with meanings on tap, English per line, and ▶ to listen from any line.
 Guide: `tools/BOOK.md`. Test: `python tools/test_book.py`.
 
 **Words I already know** (Progress & settings): import a list of words you understand from elsewhere, for example the "known morphs" .csv of

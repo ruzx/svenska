@@ -14,6 +14,7 @@ import { silence, toBlob } from '../listen/mp3.js';
 import { loadBooks, recorded } from './shared.js';
 import { siteSource, wordsFor, wordSteps, storySteps, afterSteps, reviewSteps, goodSentences, helpLines } from './tracks.js';
 import { listOwn, openFiles, ownSource, removeOwn, addWord } from './own.js';
+import { reader } from './reader.js';
 import { T, title } from './strings.js';
 
 registerSW(); applyI18n();
@@ -43,7 +44,7 @@ const tick = (() => {
 let said = null;                                       // what happened to the files that were opened
 function start() {
   run = null; bar.style.width = '0%';
-  const P = { words: true, summaries: false, speed: 1, help: 0, helpAt: 'after', ...mem().prefs };
+  const P = { words: true, summaries: false, speed: 1, help: 0, helpAt: 'after', enSpeed: 1, readEn: 'hard', ...mem().prefs };
   const check = (k) => h('label', { class: 'b-check' }, h('input', { type: 'checkbox', name: k, checked: P[k], onchange: (e) => { P[k] = e.target.checked; mem().prefs = { ...P }; save(); } }), h('span', {}, h('b', {}, T(k)), h('br'), h('small', { class: 'muted' }, T(k + 'D'))));
   const input = h('input', { type: 'file', id: 'files', multiple: true, hidden: true, onchange: async () => { if (!input.files.length) return; openB.disabled = true; openB.textContent = T('opening');
     try { said = await openFiles(D, [...input.files]); } catch (e) { console.warn('open', e); said = { added: [], problems: [{ key: 'openFailed', name: '' }] }; } await load(); start(); } });
@@ -53,14 +54,16 @@ function start() {
     return h('div', { class: 'b-chapter', 'data-ch': c.id }, h('div', { class: 'b-ch' }, shown ? h('h3', {}, c.own ? T('part', { n: n + 1 }) : [`${n + 1}. `, h('span', { lang: 'sv' }, c.title)]) : null,
       h('span', { class: 'muted small' }, [c.own ? T('min', { m: Math.max(1, Math.round((c.t1 - c.t0) / 60)) }) : title(c), c.lv, m.done ? T('heardN', { n: m.done }) : null].filter(Boolean).join(' · '))),
       ok ? h('div', { class: 'row end' }, due.length ? h('button', { class: 'btn review', onclick: () => prepare(b, c, P, { review: due }) }, '🔁 ' + T('review', { n: due.length })) : null,
+        h('button', { class: 'btn read', onclick: () => reader(app, D, b, c, P, { at: m.at, listen: (i) => prepare(b, c, P, i > 0 ? { at: i } : {}), back: start, remember: () => { mem().prefs = { ...P }; save(); } }) }, '📖 ' + T('readIt')),
         m.at > 0 ? h('button', { class: 'btn go-on', onclick: () => prepare(b, c, P, { at: m.at }) }, '▶ ' + T('goOn')) : null,
         h('button', { class: 'btn primary go', onclick: () => { m.marks = []; m.at = 0; prepare(b, c, P, {}); } }, '▶ ' + T(m.at > 0 ? 'fromStart' : 'play')))
         : h('p', { class: 'muted' }, T('noAudio')));
   };
-  const pick = (k, opts) => h('select', { name: k, 'aria-label': T(k), onchange: (e) => { const v = e.target.value; P[k] = /^\d+$/.test(v) ? +v : v; mem().prefs = { ...P }; save(); } },
+  const pick = (k, opts) => h('select', { name: k, 'aria-label': T(k), onchange: (e) => { const v = e.target.value; P[k] = /^\d+(\.\d+)?$/.test(v) ? +v : v; mem().prefs = { ...P }; save(); } },
     opts.map(([v, t]) => h('option', { value: v, selected: P[k] === v }, t)));
   const help = h('div', { class: 'b-help' }, h('b', {}, T('help')), h('br'), h('small', { class: 'muted' }, T('helpD')),
-    h('div', { class: 'row' }, pick('help', [[0, T('helpOff')], ...[2, 3, 4, 5].map((n) => [n, T('helpN', { n })])]), pick('helpAt', [['after', T('helpAfter')], ['before', T('helpBefore')]])));
+    h('div', { class: 'row' }, pick('help', [[0, T('helpOff')], ...[2, 3, 4, 5].map((n) => [n, T('helpN', { n })])]), pick('helpAt', [['after', T('helpAfter')], ['before', T('helpBefore')]]),
+      h('label', { class: 'muted small' }, T('enSpeed') + ' ', pick('enSpeed', [1, 1.15, 1.3, 1.5].map((x) => [x, x + '×'])))));
   const remove = (b) => { const x = h('button', { class: 'link small', onclick: async () => { if (!x.dataset.sure) { x.dataset.sure = 1; x.textContent = T('sure'); return; } await removeOwn(b); await load(); start(); } }, T('remove')); return x; };
   app.replaceChildren(h('section', { class: 'l-start' }, h('h2', {}, '🎧 ' + T('title')), h('p', { class: 'muted' }, T('intro')),
     h('ol', { class: 'b-steps' }, [1, 2, 3, 4].map((n) => h('li', {}, T('step' + n)))),
@@ -82,9 +85,13 @@ async function prepare(b, c, P, { at, review }) {
   const onProgress = (x) => { fill.style.width = Math.round(x * 100) + '%'; };
   try {
     const src = await source(b, c); const words = P.words && !review ? wordsFor(D, c, src) : []; const before = at > 0 ? [] : wordSteps(src, words); const lead = { gap: 0.8, phase: 'note' };
-    const help = review ? new Set() : helpLines(D, c, src, P.help); const tracks = {};
+    let help = review ? new Set() : helpLines(D, c, src, P.help); const tracks = {};
     if (review) tracks.review = await src.join([lead, ...reviewSteps(src, review.slice(0, 15))], onProgress);
-    else if (c.own) { if (before.length) tracks.words = await src.join([lead, ...before], onProgress); tracks.story = src.story(); }
+    else if (c.own) {
+      if (before.length) tracks.words = await src.join([lead, ...before], onProgress);
+      const voiced = new Set([...help].filter((i) => src.en(i)));                                // English clips from my_book.bat: one track with them
+      if (voiced.size) { help = voiced; tracks.story = await src.storyWith(voiced, P.helpAt, onProgress); } else tracks.story = src.story();
+    }
     else tracks.story = await src.join([lead, ...before, ...storySteps(src, c, P.summaries, help, P.helpAt)], onProgress);
     player(b, c, src, P, words, tracks, at, help);
   } catch (e) { console.warn('book', e); app.replaceChildren(h('p', { class: 'card note' }, T('failed')), h('div', { class: 'row center' }, h('button', { class: 'btn primary', onclick: start }, '↺'))); }
@@ -110,7 +117,7 @@ function player(b, c, src, P, words, tracks, at, help = new Set()) {
   const seg = () => r.track.segs[r.i]; const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
   // the speed changes in a pause, not in the first word of a slow sentence
-  function rate() { const g = seg(); const n = r.track.segs[r.i + 1]; const want = P.speed * ((g.quiet && n || g).slow ? 0.8 : 1); if (Math.abs(audio.playbackRate - want) > 0.01) audio.playbackRate = want; }
+  function rate() { const g = seg(); const n = r.track.segs[r.i + 1]; const want = P.speed * ((g.quiet && n || g).slow ? 0.8 : 1) * (g.phase === 'help' ? P.enSpeed || 1 : 1); if (Math.abs(audio.playbackRate - want) > 0.01) audio.playbackRate = want; }
   function locate() { const t = audio.currentTime; const S = r.track.segs; let i = t < S[r.i].t ? 0 : r.i; while (i < S.length - 1 && t >= S[i].end - 0.002) i++; r.i = i; }
   const seek = (i) => { audio.currentTime = r.track.segs[i].t + 0.003; update(); };
   const firstOf = (i) => { while (i > 0 && !r.track.segs[i].first) i--; return i; };
@@ -199,9 +206,9 @@ function player(b, c, src, P, words, tracks, at, help = new Set()) {
     phase.textContent = T('ph_help'); phase.className = 'l-phase'; sv.replaceChildren(sentenceEl(D, ss[i])); en.textContent = ss[i].en || L1(ss[i]) || ''; r.shown = null; markB.disabled = false;
     const url = await enUrl(i); if (r.side !== side) return;
     const done = () => endAside(side);
-    if (url) { aside.src = url; aside.onended = aside.onerror = done; aside.play().catch(done); return; }
+    if (url) { aside.src = url; aside.playbackRate = P.enSpeed || 1; aside.preservesPitch = true; aside.onended = aside.onerror = done; aside.play().catch(done); return; }
     const text = ss[i].en; if (!text || !('speechSynthesis' in window)) { done(); return; }          // no English voice in the files: the browser's voice
-    side.speech = true; const u = new SpeechSynthesisUtterance(text); const v = speechSynthesis.getVoices().find((x) => /^en[-_]/i.test(x.lang)); u.lang = v?.lang || 'en-GB'; if (v) u.voice = v;
+    side.speech = true; const u = new SpeechSynthesisUtterance(text); const v = speechSynthesis.getVoices().find((x) => /^en[-_]/i.test(x.lang)); u.lang = v?.lang || 'en-GB'; if (v) u.voice = v; u.rate = P.enSpeed || 1;
     u.onend = u.onerror = done; speechSynthesis.cancel(); speechSynthesis.speak(u); side.safety = setTimeout(done, 4000 + text.length * 120);
   }
   function endAside(side) {
@@ -237,7 +244,7 @@ function player(b, c, src, P, words, tracks, at, help = new Set()) {
   // Headphones: "next" marks during the story. One button only: pause, then play again at once, marks too. A plain pause stays a pause.
   let keyPause = 0;
   const on = { play: () => { if (keyPause && Date.now() - keyPause < QUICK) mark(); keyPause = 0; if (r.side) holdAside(false); else resume(); }, pause: () => { keyPause = Date.now(); if (r.side) holdAside(true); else audio.pause(); },
-    nexttrack: () => (r.stage === 'story' && seg().phase === 'story' ? mark() : forward()), previoustrack: back, seekto: (d) => { if (stopAside()) audio.play().catch(() => {}); audio.currentTime = d.seekTime + (r.track.t0 || 0); update(); } };
+    nexttrack: () => (r.stage === 'story' && (seg().phase === 'story' || seg().phase === 'help') ? mark() : forward()), previoustrack: back, seekto: (d) => { if (stopAside()) audio.play().catch(() => {}); audio.currentTime = d.seekTime + (r.track.t0 || 0); update(); } };
   if ('mediaSession' in navigator) for (const [a, f] of Object.entries(on)) try { navigator.mediaSession.setActionHandler(a, f); } catch { /* not supported */ }
   r.media = on;
   const from = at > 0 ? tracks.story?.segs.find((g) => g.i === at)?.t : undefined;

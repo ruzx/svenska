@@ -9,3 +9,9 @@
 .page-book .l-sv .sv { font-size: 1.3rem; } .page-book .l-card { min-height: 200px; }
 .page-book .l-start .row.dock { gap: 8px; }
 .b-help { padding: 10px 0; } .b-help .row { gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.rd-head { align-items: center; gap: 10px; flex-wrap: wrap; } .rd-head h2 { flex: 1; margin: 0; font-size: 1.15rem; }
+.rd-text { margin-top: 8px; } .rd-p { margin: 0 0 18px; } .rd-s { padding: 3px 0; }
+.rd-line { display: flex; align-items: flex-start; gap: 6px; } .rd-line .sv { flex: 1; margin: 0; font-size: 1.12rem; line-height: 1.6; }
+.rd-tools { display: flex; gap: 2px; opacity: .55; } .rd-s:hover .rd-tools, .rd-s:focus-within .rd-tools { opacity: 1; }
+.rd-b { font-size: .8rem; min-width: 2.2em; padding: 2px 6px; } .rd-en { margin: 2px 0 6px; color: var(--muted, #666); font-size: .95rem; }
+.rd-s.hard .rd-line .sv { border-left: 3px solid var(--accent, #c90); padding-left: 6px; }

@@ -3,7 +3,7 @@
 // Everything stays in this browser (IndexedDB 'svenska-books'); nothing is uploaded.
 import { parseSubs } from '../desk/srt.js';
 import { clip } from '../listen/clips.js';
-import { cutter, decode, quiet, length, wav } from './pcm.js';
+import { cutter, decode, quiet, length, wav, i16, RATE } from './pcm.js';
 import { lay, say } from './tracks.js';
 
 const LONG = 25 * 60, CUT = [12 * 60, 22 * 60], HARD = 6.9;
@@ -117,6 +117,29 @@ export async function ownSource(D, b, c) {
       const out = []; const n = steps.filter((s) => s.k).length; let done = 0;
       for (const s of steps) { out.push(s.k ? await samples(s.k) : null); if (s.k) onProgress?.(++done / n); }        // one by one: a phone has little memory
       return lay(steps, out, length, quiet, wav);
+    },
+    /** The part with the English of the hard lines in it, as one track: it plays on with the screen off (a second player that
+     *  starts while the screen is off is often not allowed). help: the lines with an English clip; where: 'after' | 'before'. */
+    async storyWith(help, where, onProgress) {
+      const ss = c.s; const ends = ss.map((s, i) => ss[i + 1]?.t ?? c.t1); const parts = []; const segs = []; let t = 0;
+      const push = (x, seg) => { const d = x.length / RATE; if (!d) return; parts.push(i16(x)); segs.push({ ...seg, t, end: t + d }); t += d; };
+      if (ss[0].t > c.t0 + 0.05) push(await main.cut(c.t0, ss[0].t), { phase: 'note', quiet: true });
+      const block = async (a, z) => {                          // sentences a..z-1 cut at once, then split where each one starts
+        if (z <= a) return; const x = await main.cut(ss[a].t, ends[z - 1]);
+        for (let i = a; i < z; i++) { const p = Math.round((ss[i].t - ss[a].t) * RATE); const q = i === z - 1 ? x.length : Math.round((ss[i + 1].t - ss[a].t) * RATE); push(x.subarray(p, q), { phase: 'story', i, first: true, swedish: true }); }
+      };
+      const english = async (i) => {
+        const y = await samples(this.en(i)); push(quiet(0.3), { phase: 'help', i, quiet: true }); push(y, { phase: 'help', i }); push(quiet(0.45), { phase: 'help', i, quiet: true });
+      };
+      let a = 0;
+      for (let i = 0; i < ss.length; i++) {
+        if (where === 'before' && help.has(i)) { await block(a, i); a = i; await english(i); }
+        if (ends[i] - ss[a].t > 150) { await block(a, i + 1); a = i + 1; }                     // pieces of at most 2½ minutes
+        if (where !== 'before' && help.has(i)) { await block(a, i + 1); a = i + 1; await english(i); }
+        onProgress?.(i / ss.length);
+      }
+      await block(a, ss.length);
+      return { blob: wav(parts), segs, dur: t };
     },
     /** one clip as its own small WAV (the English of a line, played between the lines of your file) */
     async one(k) { return wav([await samples(k)]); },

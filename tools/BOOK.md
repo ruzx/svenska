@@ -42,11 +42,18 @@ The computer translation has mistakes. If you have a `book.srt` or `book.en.srt`
   English after it, or before it. A "new" word is one of the word list with `pKnown < 0.5`, or a word in small letters that the game does not know
   (words with a capital letter are taken as names). The English voice comes from `book.extra.mp3` (`e<n>` clips made by `my_book.bat`);
   without it the browser's own English voice reads the line from `book.en.srt`. The number of such lines in the part is shown under the player.
-  For your own MP3 the story pauses at the end of the line, the English plays, the story goes on. "Next" during the English marks that line,
+  With English clips (from `my_book.bat`) the part is built as one track with the English in it, so it plays on with the screen off
+  ("English speed" makes those pieces faster). Without them the story pauses, the browser's voice reads the line, the story goes on;
+  that may stop with the screen off. "Next" during the English marks that line,
   "previous" repeats the line with its English. For the site's book the English clips are part of the track.
   A hard book (many words outside the word list) has many such lines: start with 4+ and go down when it feels easy.
 - A list of known words (Progress & settings → Words I already know, e.g. the AnkiMorphs "known morphs" .csv) makes both choices fit you better:
   words of the game in it count as known, and its other forms are not counted as new in audiobook lines.
+
+## Reading mode
+
+📖 Read (next to ▶ for every chapter or part): the whole text, a word's meaning on tap, the English under every line, under the hard
+lines or nowhere, "EN" for one line, and ▶ to listen from that line.
 
 ## The book of the site
 
