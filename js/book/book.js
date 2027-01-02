@@ -54,7 +54,8 @@ function start() {
     return h('div', { class: 'b-chapter', 'data-ch': c.id }, h('div', { class: 'b-ch' }, shown ? h('h3', {}, c.own ? T('part', { n: n + 1 }) : [`${n + 1}. `, h('span', { lang: 'sv' }, c.title)]) : null,
       h('span', { class: 'muted small' }, [c.own ? T('min', { m: Math.max(1, Math.round((c.t1 - c.t0) / 60)) }) : title(c), c.lv, m.done ? T('heardN', { n: m.done }) : null].filter(Boolean).join(' · '))),
       ok ? h('div', { class: 'row end' }, due.length ? h('button', { class: 'btn review', onclick: () => prepare(b, c, P, { review: due }) }, '🔁 ' + T('review', { n: due.length })) : null,
-        h('button', { class: 'btn read', onclick: () => reader(app, D, b, c, P, { at: m.at, listen: (i) => prepare(b, c, P, i > 0 ? { at: i } : {}), back: start, remember: () => { mem().prefs = { ...P }; save(); } }) }, '📖 ' + T('readIt')),
+        h('button', { class: 'btn read', onclick: () => reader(app, D, b, c, P, { at: m.at, listen: (i) => prepare(b, c, P, i > 0 ? { at: i } : {}), back: start, remember: () => { mem().prefs = { ...P }; save(); },
+          track: async () => { const src = await source(b, c); return c.own ? src.story() : src.join([{ gap: 0.3, phase: 'note' }, ...storySteps(src, c, false)]); } }) }, '📖 ' + T('readIt')),
         m.at > 0 ? h('button', { class: 'btn go-on', onclick: () => prepare(b, c, P, { at: m.at }) }, '▶ ' + T('goOn')) : null,
         h('button', { class: 'btn primary go', onclick: () => { m.marks = []; m.at = 0; prepare(b, c, P, {}); } }, '▶ ' + T(m.at > 0 ? 'fromStart' : 'play')))
         : h('p', { class: 'muted' }, T('noAudio')));
